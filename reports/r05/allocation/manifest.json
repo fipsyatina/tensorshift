@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "audit.json": "2d7c8800815e391a74f752378d6fc054b52820beec60c1d29f5ae3e5b8eb98f1",
+    "data.json": "1d58f88e7fd68aa6bea3824842fac387379950b9371472e20e20dac18db33803",
+    "events.jsonl.gz": "bfd4fafa8bc53c537df2ed04216d8bca4891adb753096e740d6efc8a5e65ef83",
+    "freeze.json": "6df444573dfc23f0a8d23a21a66f8d6e5462df9443764ad3a1995167a9e5023c",
+    "report.md": "0de97826d27832eb3e0df63a7d63de93e9e7da5598cc263b8452c1fbec28e763",
+    "summary.json": "1483a05fe206eb11af34e64d0399e05ec34e459eb488eabd085944a1b01943cf"
+  },
+  "study": "allocation"
+}

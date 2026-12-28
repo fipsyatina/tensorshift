@@ -1,0 +1,1593 @@
+{
+  "evidence": "actual local inference",
+  "model": "qwen2.5:0.5b",
+  "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+  "runtime": "0.40.26",
+  "options": {
+    "num_ctx": 2048,
+    "temperature": 0,
+    "seed": 13217
+  },
+  "platform": "Apple M6 arm64",
+  "host_bytes": 25769803776,
+  "summary": {
+    "cold": {
+      "jobs": 20,
+      "verified": 20,
+      "median_ms": 455.5,
+      "p95_ms": 460,
+      "estimate_nusd": 911200,
+      "estimate_per_verified_nusd": 45560.0
+    },
+    "warm": {
+      "jobs": 20,
+      "verified": 20,
+      "median_ms": 158.0,
+      "p95_ms": 162,
+      "estimate_nusd": 316900,
+      "estimate_per_verified_nusd": 15845.0
+    }
+  },
+  "observations": [
+    {
+      "case": 0,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 467,
+      "estimate_nusd": 46700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 266926750,
+        "total_duration": 456054792,
+        "eval_duration": 155327000,
+        "prompt_eval_duration": 32433999
+      },
+      "before": {
+        "observed_at": 1798419552.581399,
+        "available_at": 1798419552.581419,
+        "cpu_pct": 0.0,
+        "available_bytes": 7121715200,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419553.047561,
+        "available_at": 1798419553.047584,
+        "cpu_pct": 0.0,
+        "available_bytes": 7119945728,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 0,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 1122125,
+        "total_duration": 153458792,
+        "eval_duration": 143630000,
+        "prompt_eval_duration": 7796000
+      },
+      "before": {
+        "observed_at": 1798419553.048203,
+        "available_at": 1798419553.04822,
+        "cpu_pct": 0.0,
+        "available_bytes": 7119945728,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419553.204965,
+        "available_at": 1798419553.2049851,
+        "cpu_pct": 0.0,
+        "available_bytes": 7119945728,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 1,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 456,
+      "estimate_nusd": 45600,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268032000,
+        "total_duration": 451569000,
+        "eval_duration": 149567000,
+        "prompt_eval_duration": 32603000
+      },
+      "before": {
+        "observed_at": 1798419553.210218,
+        "available_at": 1798419553.2102349,
+        "cpu_pct": 0.0,
+        "available_bytes": 7119945728,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419553.665309,
+        "available_at": 1798419553.665333,
+        "cpu_pct": 7.7,
+        "available_bytes": 6820610048,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 1,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 698667,
+        "total_duration": 153085000,
+        "eval_duration": 143522000,
+        "prompt_eval_duration": 7922000
+      },
+      "before": {
+        "observed_at": 1798419553.665955,
+        "available_at": 1798419553.665969,
+        "cpu_pct": 0.0,
+        "available_bytes": 6820593664,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419553.822171,
+        "available_at": 1798419553.8221939,
+        "cpu_pct": 3.7,
+        "available_bytes": 6820577280,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 2,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 458,
+      "estimate_nusd": 45800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268669125,
+        "total_duration": 454943000,
+        "eval_duration": 152187000,
+        "prompt_eval_duration": 32813000
+      },
+      "before": {
+        "observed_at": 1798419553.827456,
+        "available_at": 1798419553.8274739,
+        "cpu_pct": 20.0,
+        "available_bytes": 6957416448,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419554.2854762,
+        "available_at": 1798419554.2854989,
+        "cpu_pct": 5.9,
+        "available_bytes": 6829359104,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 2,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 701042,
+        "total_duration": 153205792,
+        "eval_duration": 143670000,
+        "prompt_eval_duration": 7946000
+      },
+      "before": {
+        "observed_at": 1798419554.286135,
+        "available_at": 1798419554.286148,
+        "cpu_pct": 0.0,
+        "available_bytes": 6829424640,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419554.442483,
+        "available_at": 1798419554.442507,
+        "cpu_pct": 3.2,
+        "available_bytes": 6829293568,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 3,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 456,
+      "estimate_nusd": 45600,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268280416,
+        "total_duration": 452023875,
+        "eval_duration": 149807000,
+        "prompt_eval_duration": 32703000
+      },
+      "before": {
+        "observed_at": 1798419554.447716,
+        "available_at": 1798419554.447735,
+        "cpu_pct": 0.0,
+        "available_bytes": 6964314112,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419554.902883,
+        "available_at": 1798419554.9029062,
+        "cpu_pct": 6.9,
+        "available_bytes": 6826835968,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 3,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 700208,
+        "total_duration": 153526875,
+        "eval_duration": 144044000,
+        "prompt_eval_duration": 7874000
+      },
+      "before": {
+        "observed_at": 1798419554.9035258,
+        "available_at": 1798419554.9035368,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419555.060261,
+        "available_at": 1798419555.060281,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 4,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 454,
+      "estimate_nusd": 45400,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 266261792,
+        "total_duration": 450398750,
+        "eval_duration": 150408000,
+        "prompt_eval_duration": 32475000
+      },
+      "before": {
+        "observed_at": 1798419555.065484,
+        "available_at": 1798419555.065505,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419555.51904,
+        "available_at": 1798419555.519062,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 4,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 683791,
+        "total_duration": 154106958,
+        "eval_duration": 144635000,
+        "prompt_eval_duration": 7877000
+      },
+      "before": {
+        "observed_at": 1798419555.519637,
+        "available_at": 1798419555.5196512,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419555.677398,
+        "available_at": 1798419555.677418,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 5,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 454,
+      "estimate_nusd": 45400,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268466667,
+        "total_duration": 450090250,
+        "eval_duration": 147490000,
+        "prompt_eval_duration": 32923000
+      },
+      "before": {
+        "observed_at": 1798419555.682656,
+        "available_at": 1798419555.682674,
+        "cpu_pct": 0.0,
+        "available_bytes": 6826786816,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419556.135902,
+        "available_at": 1798419556.135926,
+        "cpu_pct": 6.0,
+        "available_bytes": 6842007552,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 5,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 678875,
+        "total_duration": 153460792,
+        "eval_duration": 144070000,
+        "prompt_eval_duration": 7807000
+      },
+      "before": {
+        "observed_at": 1798419556.1365619,
+        "available_at": 1798419556.136576,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419556.294347,
+        "available_at": 1798419556.294368,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 6,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 454,
+      "estimate_nusd": 45400,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267786542,
+        "total_duration": 450876042,
+        "eval_duration": 149651000,
+        "prompt_eval_duration": 32211000
+      },
+      "before": {
+        "observed_at": 1798419556.299482,
+        "available_at": 1798419556.299498,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419556.7534652,
+        "available_at": 1798419556.7534888,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 6,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 162,
+      "estimate_nusd": 16200,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 706041,
+        "total_duration": 158046541,
+        "eval_duration": 148581000,
+        "prompt_eval_duration": 7819000
+      },
+      "before": {
+        "observed_at": 1798419556.754082,
+        "available_at": 1798419556.754092,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419556.915188,
+        "available_at": 1798419556.915209,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 7,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 451,
+      "estimate_nusd": 45100,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268133791,
+        "total_duration": 446997583,
+        "eval_duration": 148618000,
+        "prompt_eval_duration": 29228000
+      },
+      "before": {
+        "observed_at": 1798419556.920529,
+        "available_at": 1798419556.920547,
+        "cpu_pct": 0.0,
+        "available_bytes": 6841925632,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419557.3707452,
+        "available_at": 1798419557.37077,
+        "cpu_pct": 10.1,
+        "available_bytes": 6835404800,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 7,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 162,
+      "estimate_nusd": 16200,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 676583,
+        "total_duration": 158210208,
+        "eval_duration": 148587000,
+        "prompt_eval_duration": 7958000
+      },
+      "before": {
+        "observed_at": 1798419557.3714402,
+        "available_at": 1798419557.371454,
+        "cpu_pct": 0.0,
+        "available_bytes": 6835404800,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419557.5329149,
+        "available_at": 1798419557.532939,
+        "cpu_pct": 17.1,
+        "available_bytes": 6782582784,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 8,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 460,
+      "estimate_nusd": 46000,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 270292167,
+        "total_duration": 455651083,
+        "eval_duration": 152073000,
+        "prompt_eval_duration": 32009000
+      },
+      "before": {
+        "observed_at": 1798419557.538391,
+        "available_at": 1798419557.538413,
+        "cpu_pct": 40.0,
+        "available_bytes": 6896287744,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419557.9975522,
+        "available_at": 1798419557.9975748,
+        "cpu_pct": 12.5,
+        "available_bytes": 6864257024,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 8,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 773000,
+        "total_duration": 154172667,
+        "eval_duration": 144527000,
+        "prompt_eval_duration": 7898000
+      },
+      "before": {
+        "observed_at": 1798419557.998188,
+        "available_at": 1798419557.9982028,
+        "cpu_pct": 0.0,
+        "available_bytes": 6864289792,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419558.155521,
+        "available_at": 1798419558.155544,
+        "cpu_pct": 4.8,
+        "available_bytes": 6864289792,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 9,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 455,
+      "estimate_nusd": 45500,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268389667,
+        "total_duration": 451869958,
+        "eval_duration": 148833000,
+        "prompt_eval_duration": 33320999
+      },
+      "before": {
+        "observed_at": 1798419558.1610649,
+        "available_at": 1798419558.161083,
+        "cpu_pct": 16.7,
+        "available_bytes": 6864289792,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419558.61609,
+        "available_at": 1798419558.616114,
+        "cpu_pct": 6.9,
+        "available_bytes": 6838239232,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 9,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 695167,
+        "total_duration": 154393500,
+        "eval_duration": 145029000,
+        "prompt_eval_duration": 7745000
+      },
+      "before": {
+        "observed_at": 1798419558.616727,
+        "available_at": 1798419558.6167412,
+        "cpu_pct": 0.0,
+        "available_bytes": 6838239232,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419558.774247,
+        "available_at": 1798419558.7742689,
+        "cpu_pct": 3.2,
+        "available_bytes": 6837993472,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 10,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 456,
+      "estimate_nusd": 45600,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267851375,
+        "total_duration": 452763292,
+        "eval_duration": 151080000,
+        "prompt_eval_duration": 32546000
+      },
+      "before": {
+        "observed_at": 1798419558.779862,
+        "available_at": 1798419558.7798789,
+        "cpu_pct": 28.6,
+        "available_bytes": 6958596096,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419559.235761,
+        "available_at": 1798419559.235785,
+        "cpu_pct": 6.1,
+        "available_bytes": 6839123968,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 10,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 680750,
+        "total_duration": 153103458,
+        "eval_duration": 143630000,
+        "prompt_eval_duration": 7864000
+      },
+      "before": {
+        "observed_at": 1798419559.236341,
+        "available_at": 1798419559.236361,
+        "cpu_pct": 0.0,
+        "available_bytes": 6839058432,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419559.392688,
+        "available_at": 1798419559.392711,
+        "cpu_pct": 4.3,
+        "available_bytes": 6838992896,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 11,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 454,
+      "estimate_nusd": 45400,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267469459,
+        "total_duration": 450072000,
+        "eval_duration": 148233000,
+        "prompt_eval_duration": 33116999
+      },
+      "before": {
+        "observed_at": 1798419559.399662,
+        "available_at": 1798419559.3996851,
+        "cpu_pct": 0.0,
+        "available_bytes": 6960807936,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419559.852842,
+        "available_at": 1798419559.8528671,
+        "cpu_pct": 6.6,
+        "available_bytes": 6840827904,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 11,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 671833,
+        "total_duration": 154536000,
+        "eval_duration": 145060000,
+        "prompt_eval_duration": 7863000
+      },
+      "before": {
+        "observed_at": 1798419559.853475,
+        "available_at": 1798419559.8535,
+        "cpu_pct": 0.0,
+        "available_bytes": 6840827904,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419560.011137,
+        "available_at": 1798419560.011159,
+        "cpu_pct": 0.0,
+        "available_bytes": 6840221696,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 12,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 453,
+      "estimate_nusd": 45300,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267501333,
+        "total_duration": 449463583,
+        "eval_duration": 148480000,
+        "prompt_eval_duration": 32186999
+      },
+      "before": {
+        "observed_at": 1798419560.016441,
+        "available_at": 1798419560.01646,
+        "cpu_pct": 0.0,
+        "available_bytes": 6963642368,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419560.469043,
+        "available_at": 1798419560.469064,
+        "cpu_pct": 0.0,
+        "available_bytes": 6838697984,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 12,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 671667,
+        "total_duration": 154248042,
+        "eval_duration": 144816000,
+        "prompt_eval_duration": 7884000
+      },
+      "before": {
+        "observed_at": 1798419560.469633,
+        "available_at": 1798419560.469656,
+        "cpu_pct": 0.0,
+        "available_bytes": 6838697984,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419560.6270301,
+        "available_at": 1798419560.627052,
+        "cpu_pct": 0.0,
+        "available_bytes": 6839631872,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 13,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 457,
+      "estimate_nusd": 45700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268362792,
+        "total_duration": 452946459,
+        "eval_duration": 150378000,
+        "prompt_eval_duration": 32957000
+      },
+      "before": {
+        "observed_at": 1798419560.632295,
+        "available_at": 1798419560.6323142,
+        "cpu_pct": 0.0,
+        "available_bytes": 6961512448,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419561.0883892,
+        "available_at": 1798419561.088414,
+        "cpu_pct": 7.9,
+        "available_bytes": 6839091200,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 13,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 664167,
+        "total_duration": 153745042,
+        "eval_duration": 144272000,
+        "prompt_eval_duration": 7861000
+      },
+      "before": {
+        "observed_at": 1798419561.089022,
+        "available_at": 1798419561.089036,
+        "cpu_pct": 0.0,
+        "available_bytes": 6839091200,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419561.245887,
+        "available_at": 1798419561.2459111,
+        "cpu_pct": 3.2,
+        "available_bytes": 6839091200,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 14,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 453,
+      "estimate_nusd": 45300,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267945209,
+        "total_duration": 449846667,
+        "eval_duration": 147843000,
+        "prompt_eval_duration": 32756999
+      },
+      "before": {
+        "observed_at": 1798419561.251145,
+        "available_at": 1798419561.251165,
+        "cpu_pct": 20.0,
+        "available_bytes": 6961397760,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419561.704057,
+        "available_at": 1798419561.7040799,
+        "cpu_pct": 6.8,
+        "available_bytes": 6961397760,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 14,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 666083,
+        "total_duration": 153433416,
+        "eval_duration": 143934000,
+        "prompt_eval_duration": 7898000
+      },
+      "before": {
+        "observed_at": 1798419561.704743,
+        "available_at": 1798419561.7047548,
+        "cpu_pct": 0.0,
+        "available_bytes": 6961397760,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419561.8612218,
+        "available_at": 1798419561.8612428,
+        "cpu_pct": 3.7,
+        "available_bytes": 6961397760,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 15,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 459,
+      "estimate_nusd": 45900,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268428167,
+        "total_duration": 455567292,
+        "eval_duration": 152413000,
+        "prompt_eval_duration": 33445000
+      },
+      "before": {
+        "observed_at": 1798419561.866488,
+        "available_at": 1798419561.866509,
+        "cpu_pct": 0.0,
+        "available_bytes": 6961397760,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419562.325195,
+        "available_at": 1798419562.32522,
+        "cpu_pct": 6.0,
+        "available_bytes": 6829096960,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 15,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 165,
+      "estimate_nusd": 16500,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 694416,
+        "total_duration": 161705916,
+        "eval_duration": 152240000,
+        "prompt_eval_duration": 7813000
+      },
+      "before": {
+        "observed_at": 1798419562.325835,
+        "available_at": 1798419562.325846,
+        "cpu_pct": 0.0,
+        "available_bytes": 6829096960,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419562.490709,
+        "available_at": 1798419562.4907362,
+        "cpu_pct": 9.7,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 16,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 447,
+      "estimate_nusd": 44700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 265834167,
+        "total_duration": 443176625,
+        "eval_duration": 146266000,
+        "prompt_eval_duration": 29797000
+      },
+      "before": {
+        "observed_at": 1798419562.496634,
+        "available_at": 1798419562.4966578,
+        "cpu_pct": 42.9,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419562.943132,
+        "available_at": 1798419562.943156,
+        "cpu_pct": 16.1,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 16,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 159,
+      "estimate_nusd": 15900,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 713708,
+        "total_duration": 153781875,
+        "eval_duration": 144033000,
+        "prompt_eval_duration": 8080000
+      },
+      "before": {
+        "observed_at": 1798419562.943775,
+        "available_at": 1798419562.943796,
+        "cpu_pct": 50.0,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419563.102535,
+        "available_at": 1798419563.102559,
+        "cpu_pct": 5.9,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 17,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 457,
+      "estimate_nusd": 45700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 268501166,
+        "total_duration": 453057625,
+        "eval_duration": 150529000,
+        "prompt_eval_duration": 32772000
+      },
+      "before": {
+        "observed_at": 1798419563.109303,
+        "available_at": 1798419563.1093209,
+        "cpu_pct": 22.2,
+        "available_bytes": 6828081152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419563.565456,
+        "available_at": 1798419563.56548,
+        "cpu_pct": 6.2,
+        "available_bytes": 6848774144,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 17,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 157,
+      "estimate_nusd": 15700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 697333,
+        "total_duration": 153697250,
+        "eval_duration": 144283000,
+        "prompt_eval_duration": 7779000
+      },
+      "before": {
+        "observed_at": 1798419563.566058,
+        "available_at": 1798419563.566083,
+        "cpu_pct": 0.0,
+        "available_bytes": 6848806912,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419563.7229052,
+        "available_at": 1798419563.722927,
+        "cpu_pct": 4.3,
+        "available_bytes": 6848561152,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 18,
+      "mode": "cold",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 454,
+      "estimate_nusd": 45400,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267118833,
+        "total_duration": 450110000,
+        "eval_duration": 149523000,
+        "prompt_eval_duration": 32247999
+      },
+      "before": {
+        "observed_at": 1798419563.728034,
+        "available_at": 1798419563.728053,
+        "cpu_pct": 0.0,
+        "available_bytes": 6989365248,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419564.181244,
+        "available_at": 1798419564.1812649,
+        "cpu_pct": 5.9,
+        "available_bytes": 6989365248,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 18,
+      "mode": "warm",
+      "stratum": "single",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 158,
+      "estimate_nusd": 15800,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 78,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 650875,
+        "total_duration": 154391000,
+        "eval_duration": 145040000,
+        "prompt_eval_duration": 7791000
+      },
+      "before": {
+        "observed_at": 1798419564.181875,
+        "available_at": 1798419564.181887,
+        "cpu_pct": 0.0,
+        "available_bytes": 6989365248,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419564.339351,
+        "available_at": 1798419564.339373,
+        "cpu_pct": 3.7,
+        "available_bytes": 6989365248,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 19,
+      "mode": "cold",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 457,
+      "estimate_nusd": 45700,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 267926583,
+        "total_duration": 453942541,
+        "eval_duration": 152109000,
+        "prompt_eval_duration": 32671999
+      },
+      "before": {
+        "observed_at": 1798419564.344558,
+        "available_at": 1798419564.344576,
+        "cpu_pct": 25.0,
+        "available_bytes": 6989365248,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419564.8016372,
+        "available_at": 1798419564.801662,
+        "cpu_pct": 6.0,
+        "available_bytes": 6852198400,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    },
+    {
+      "case": 19,
+      "mode": "warm",
+      "stratum": "multi",
+      "status": "succeeded",
+      "verified": true,
+      "elapsed_ms": 159,
+      "estimate_nusd": 15900,
+      "invoice_nusd": null,
+      "energy_j": null,
+      "prompt_tokens": 89,
+      "output_tokens": 35,
+      "runtime_ns": {
+        "load_duration": 691709,
+        "total_duration": 154991542,
+        "eval_duration": 145280000,
+        "prompt_eval_duration": 8042999
+      },
+      "before": {
+        "observed_at": 1798419564.8022652,
+        "available_at": 1798419564.802281,
+        "cpu_pct": 0.0,
+        "available_bytes": 6852182016,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "after": {
+        "observed_at": 1798419564.960446,
+        "available_at": 1798419564.96047,
+        "cpu_pct": 0.0,
+        "available_bytes": 6851690496,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0
+      },
+      "vram_bytes": 452691229,
+      "runtime_context": 2048
+    }
+  ]
+}

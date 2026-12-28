@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Evaluation"
+  short_description: "Audit splits, replay and paired policy results"
+  default_prompt: "Use $tensorshift-evaluation to audit the benchmark denominator and decide whether the evidence supports promotion."

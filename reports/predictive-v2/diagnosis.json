@@ -1,0 +1,951 @@
+{
+  "counts": {
+    "burst": {
+      "predictive": {
+        "api": 6,
+        "api_timely": 6,
+        "attempts": 9264,
+        "denied": 133,
+        "gpu": 2501,
+        "gpu_timely": 2454,
+        "hidden": 2640,
+        "mac": 6757,
+        "mac_capacity_bound": 7839,
+        "mac_timely": 6512,
+        "paid_failures": 292,
+        "private": 1852,
+        "private_denied": 133,
+        "private_timely": 1676,
+        "service_ms": 4442480,
+        "spend_nusd": 11783000000,
+        "submitted": 9397,
+        "switches": 1400,
+        "timely": 8972,
+        "wait_ms": 6161453
+      },
+      "reactive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 9078,
+        "denied": 319,
+        "gpu": 1239,
+        "gpu_timely": 1218,
+        "hidden": 1558,
+        "mac": 7839,
+        "mac_capacity_bound": 7839,
+        "mac_timely": 7550,
+        "paid_failures": 310,
+        "private": 1852,
+        "private_denied": 319,
+        "private_timely": 1491,
+        "service_ms": 4670760,
+        "spend_nusd": 10317000000,
+        "submitted": 9397,
+        "switches": 1362,
+        "timely": 8768,
+        "wait_ms": 8124266
+      }
+    },
+    "overload": {
+      "predictive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 17082,
+        "denied": 212,
+        "gpu": 9137,
+        "gpu_timely": 8939,
+        "hidden": 9349,
+        "mac": 7945,
+        "mac_capacity_bound": 13130,
+        "mac_timely": 7660,
+        "paid_failures": 483,
+        "private": 3534,
+        "private_denied": 212,
+        "private_timely": 3196,
+        "service_ms": 7019480,
+        "spend_nusd": 26219000000,
+        "submitted": 17294,
+        "switches": 4579,
+        "timely": 16599,
+        "wait_ms": 16461583
+      },
+      "reactive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 16474,
+        "denied": 820,
+        "gpu": 3344,
+        "gpu_timely": 3281,
+        "hidden": 4164,
+        "mac": 13130,
+        "mac_capacity_bound": 13130,
+        "mac_timely": 12659,
+        "paid_failures": 534,
+        "private": 3534,
+        "private_denied": 820,
+        "private_timely": 2609,
+        "service_ms": 8191260,
+        "spend_nusd": 19818000000,
+        "submitted": 17294,
+        "switches": 4798,
+        "timely": 15940,
+        "wait_ms": 46171199
+      }
+    },
+    "pooled": {
+      "predictive": {
+        "api": 6,
+        "api_timely": 6,
+        "attempts": 33702,
+        "denied": 345,
+        "gpu": 12147,
+        "gpu_timely": 11895,
+        "hidden": 12498,
+        "mac": 21549,
+        "mac_capacity_bound": 28323,
+        "mac_timely": 20795,
+        "paid_failures": 1006,
+        "private": 6911,
+        "private_denied": 345,
+        "private_timely": 6345,
+        "service_ms": 15375420,
+        "spend_nusd": 45867000000,
+        "submitted": 34047,
+        "switches": 6240,
+        "timely": 32696,
+        "wait_ms": 24942101
+      },
+      "reactive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 32908,
+        "denied": 1139,
+        "gpu": 4585,
+        "gpu_timely": 4501,
+        "hidden": 5724,
+        "mac": 28323,
+        "mac_capacity_bound": 28323,
+        "mac_timely": 27327,
+        "paid_failures": 1080,
+        "private": 6911,
+        "private_denied": 1139,
+        "private_timely": 5573,
+        "service_ms": 16907300,
+        "spend_nusd": 37493000000,
+        "submitted": 34047,
+        "switches": 6164,
+        "timely": 31828,
+        "wait_ms": 56964486
+      }
+    },
+    "steady": {
+      "predictive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 7356,
+        "denied": 0,
+        "gpu": 509,
+        "gpu_timely": 502,
+        "hidden": 509,
+        "mac": 6847,
+        "mac_capacity_bound": 7354,
+        "mac_timely": 6623,
+        "paid_failures": 231,
+        "private": 1525,
+        "private_denied": 0,
+        "private_timely": 1473,
+        "service_ms": 3913460,
+        "spend_nusd": 7865000000,
+        "submitted": 7356,
+        "switches": 261,
+        "timely": 7125,
+        "wait_ms": 2319065
+      },
+      "reactive": {
+        "api": 0,
+        "api_timely": 0,
+        "attempts": 7356,
+        "denied": 0,
+        "gpu": 2,
+        "gpu_timely": 2,
+        "hidden": 2,
+        "mac": 7354,
+        "mac_capacity_bound": 7354,
+        "mac_timely": 7118,
+        "paid_failures": 236,
+        "private": 1525,
+        "private_denied": 0,
+        "private_timely": 1473,
+        "service_ms": 4045280,
+        "spend_nusd": 7358000000,
+        "submitted": 7356,
+        "switches": 4,
+        "timely": 7120,
+        "wait_ms": 2669021
+      }
+    }
+  },
+  "economics": {
+    "burst": {
+      "delta": {
+        "api": 6,
+        "attempts": 186,
+        "denied": -186,
+        "gpu": 1262,
+        "mac": -1082,
+        "paid_failures": -18,
+        "private_timely": 185,
+        "spend_nusd": 1466000000,
+        "timely": 204
+      },
+      "extra_nusd_per_additional_timely": 7186274.509803922,
+      "fixed_routes_break_even_gpu_nusd": 1005848.8077643756,
+      "min_spend_at_reactive_attempts_nusd": 10317000000,
+      "predictive_cost_per_success": 1313308.0695497103,
+      "predictive_cost_per_success_if_all_attempts_correct": 1271912.780656304,
+      "reactive_cost_per_success": 1176665.1459854015
+    },
+    "equal_profile_per_submission": {
+      "delta": {
+        "api": 0.00021283388315419816,
+        "attempts": 0.018316750959870287,
+        "denied": -0.018316750959870273,
+        "gpu": 0.17939772487993866,
+        "mac": -0.16129380780322267,
+        "paid_failures": -0.0018480739463585978,
+        "private_timely": 0.017876513987748255,
+        "spend_nusd": 198352.97748927167,
+        "timely": 0.02016482490622884
+      },
+      "extra_nusd_per_additional_timely": 9836583.179455288,
+      "fixed_routes_break_even_gpu_nusd": 1010701.9494399066,
+      "min_spend_at_reactive_attempts_nusd": 1081374.0147370307,
+      "predictive_cost_per_success": 1331577.5038133424,
+      "predictive_cost_per_success_if_all_attempts_correct": 1291093.799259405,
+      "reactive_cost_per_success": 1149302.3662700711
+    },
+    "overload": {
+      "delta": {
+        "api": 0,
+        "attempts": 608,
+        "denied": -608,
+        "gpu": 5793,
+        "mac": -5185,
+        "paid_failures": -51,
+        "private_timely": 587,
+        "spend_nusd": 6401000000,
+        "timely": 659
+      },
+      "extra_nusd_per_additional_timely": 9713201.820940819,
+      "fixed_routes_break_even_gpu_nusd": 1012923.101132453,
+      "min_spend_at_reactive_attempts_nusd": 19818000000,
+      "predictive_cost_per_success": 1579552.9851195854,
+      "predictive_cost_per_success_if_all_attempts_correct": 1534890.528041213,
+      "reactive_cost_per_success": 1243287.3274780426
+    },
+    "pooled": {
+      "delta": {
+        "api": 6,
+        "attempts": 794,
+        "denied": -794,
+        "gpu": 7562,
+        "mac": -6774,
+        "paid_failures": -74,
+        "private_timely": 772,
+        "spend_nusd": 8374000000,
+        "timely": 868
+      },
+      "extra_nusd_per_additional_timely": 9647465.437788019,
+      "fixed_routes_break_even_gpu_nusd": 1011490.3554723107,
+      "min_spend_at_reactive_attempts_nusd": 37493000000,
+      "predictive_cost_per_success": 1402832.1507218007,
+      "predictive_cost_per_success_if_all_attempts_correct": 1360957.8066583585,
+      "reactive_cost_per_success": 1177987.935151439
+    },
+    "steady": {
+      "delta": {
+        "api": 0,
+        "attempts": 0,
+        "denied": 0,
+        "gpu": 507,
+        "mac": -507,
+        "paid_failures": -5,
+        "private_timely": 0,
+        "spend_nusd": 507000000,
+        "timely": 5
+      },
+      "extra_nusd_per_additional_timely": 101400000.0,
+      "fixed_routes_break_even_gpu_nusd": 1010188.8454580964,
+      "min_spend_at_reactive_attempts_nusd": 7358000000,
+      "predictive_cost_per_success": 1103859.649122807,
+      "predictive_cost_per_success_if_all_attempts_correct": 1069195.2147906472,
+      "reactive_cost_per_success": 1033426.9662921348
+    }
+  },
+  "evidence": "Historical simulated development only",
+  "mixture": {
+    "predictive": {
+      "attempts": 33702,
+      "cap_violations": 0,
+      "cost_per_timely_nusd": 1331577.5038133422,
+      "denial_rate": 0.00880401334095387,
+      "denied": 345,
+      "energy_coverage": 0.0,
+      "energy_per_timely_j": null,
+      "energy_scope": null,
+      "known_nusd": 45867000000,
+      "late": 0,
+      "p95_ms": 4221,
+      "privacy_violations": 0,
+      "submitted": 34047,
+      "switch_rate": 0.14974628934625966,
+      "switches": 6240,
+      "timely_p95_ms": 4231,
+      "timely_rate": 0.9610608384126711,
+      "timely_verified": 32696,
+      "unknown_charges": 0,
+      "verified_coverage": 1.0
+    },
+    "reactive": {
+      "attempts": 32908,
+      "cap_violations": 0,
+      "cost_per_timely_nusd": 1149302.366270071,
+      "denial_rate": 0.027120764300824142,
+      "denied": 1139,
+      "energy_coverage": 0.0,
+      "energy_per_timely_j": null,
+      "energy_scope": null,
+      "known_nusd": 37493000000,
+      "late": 0,
+      "p95_ms": 4867,
+      "privacy_violations": 0,
+      "submitted": 34047,
+      "switch_rate": 0.1409736365653605,
+      "switches": 6164,
+      "timely_p95_ms": 4870,
+      "timely_rate": 0.9408960135064421,
+      "timely_verified": 31828,
+      "unknown_charges": 0,
+      "verified_coverage": 1.0
+    }
+  },
+  "paired_differences": {
+    "burst": {
+      "cost_per_timely_nusd": {
+        "ci95": [
+          114607.85287432815,
+          158638.0690528967
+        ],
+        "estimate": 136642.9235643088,
+        "undefined": 0
+      },
+      "denial_rate": {
+        "ci95": [
+          -0.023199664077,
+          -0.016536861197
+        ],
+        "estimate": -0.019793551133,
+        "undefined": 0
+      },
+      "timely_rate": {
+        "ci95": [
+          0.018082422204,
+          0.025393115172
+        ],
+        "estimate": 0.021709056082,
+        "undefined": 0
+      }
+    },
+    "mix": {
+      "cost_per_timely_nusd": {
+        "ci95": [
+          168941.1336170917,
+          195388.07541745552
+        ],
+        "estimate": 182275.1375432713,
+        "undefined": 0
+      },
+      "denial_rate": {
+        "ci95": [
+          -0.019749059502,
+          -0.016781158179
+        ],
+        "estimate": -0.01831675096,
+        "undefined": 0
+      },
+      "timely_rate": {
+        "ci95": [
+          0.018490277415,
+          0.02179589907
+        ],
+        "estimate": 0.020164824906,
+        "undefined": 0
+      }
+    },
+    "overload": {
+      "cost_per_timely_nusd": {
+        "ci95": [
+          326972.48771355837,
+          346698.98335834895
+        ],
+        "estimate": 336265.65764154284,
+        "undefined": 0
+      },
+      "denial_rate": {
+        "ci95": [
+          -0.037877043518,
+          -0.031949626866
+        ],
+        "estimate": -0.035156701746,
+        "undefined": 0
+      },
+      "timely_rate": {
+        "ci95": [
+          0.034721002401,
+          0.041130206816
+        ],
+        "estimate": 0.038105701399,
+        "undefined": 0
+      }
+    },
+    "steady": {
+      "cost_per_timely_nusd": {
+        "ci95": [
+          37048.05758421193,
+          100669.85628588358
+        ],
+        "estimate": 70432.68283067213,
+        "undefined": 0
+      },
+      "denial_rate": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "undefined": 0
+      },
+      "timely_rate": {
+        "ci95": [
+          0.000137475942,
+          0.001336541032
+        ],
+        "estimate": 0.000679717238,
+        "undefined": 0
+      }
+    }
+  },
+  "paired_transitions": {
+    "burst": {
+      "denied_to_denied": 118,
+      "denied_to_mac": 201,
+      "gpu_to_api": 6,
+      "gpu_to_gpu": 1091,
+      "gpu_to_mac": 142,
+      "mac_to_denied": 15,
+      "mac_to_gpu": 1410,
+      "mac_to_mac": 6414
+    },
+    "overload": {
+      "denied_to_denied": 177,
+      "denied_to_mac": 643,
+      "gpu_to_gpu": 2616,
+      "gpu_to_mac": 728,
+      "mac_to_denied": 35,
+      "mac_to_gpu": 6521,
+      "mac_to_mac": 6574
+    },
+    "steady": {
+      "gpu_to_gpu": 2,
+      "mac_to_gpu": 507,
+      "mac_to_mac": 6847
+    }
+  },
+  "pressure": {
+    "burst": {
+      "diversions": {
+        "memory": 290,
+        "queue+memory": 755,
+        "recovered": 993
+      },
+      "entries": {
+        "memory": 22,
+        "queue+memory": 24
+      },
+      "shortest_completed_dwell": {
+        "entry_clock_s": 1800576195,
+        "entry_ms": 195945,
+        "exit_clock_s": 1800576225,
+        "exit_ms": 225037,
+        "run": "burst-9-predictive"
+      },
+      "state": {
+        "censored_at_600s": 2,
+        "exits": 44,
+        "exits_under_30000_ms": 14,
+        "min_exit_ms": 29092,
+        "offering_ms": 7200000,
+        "pressure_jobs": 2559,
+        "pressure_ms": 1377884
+      }
+    },
+    "overload": {
+      "diversions": {
+        "between": 30,
+        "memory": 2164,
+        "queue": 188,
+        "queue+memory": 1904,
+        "queue+memory+spend": 77,
+        "recovered": 4087
+      },
+      "entries": {
+        "memory": 75,
+        "queue": 6,
+        "queue+memory": 67,
+        "queue+memory+spend": 3
+      },
+      "shortest_completed_dwell": {
+        "entry_clock_s": 1801526895,
+        "entry_ms": 495831,
+        "exit_clock_s": 1801526925,
+        "exit_ms": 525005,
+        "run": "overload-8-predictive"
+      },
+      "state": {
+        "censored_at_600s": 8,
+        "diversions_after_minimum_dwell": 30,
+        "exits": 143,
+        "exits_under_30000_ms": 59,
+        "min_exit_ms": 29174,
+        "offering_ms": 7200000,
+        "pressure_jobs": 10642,
+        "pressure_ms": 4452806
+      }
+    },
+    "steady": {
+      "diversions": {
+        "memory": 143,
+        "queue+memory": 118,
+        "recovered": 248
+      },
+      "entries": {
+        "memory": 13,
+        "queue+memory": 8
+      },
+      "shortest_completed_dwell": {
+        "entry_clock_s": 1799107680,
+        "entry_ms": 480629,
+        "exit_clock_s": 1799107710,
+        "exit_ms": 510197,
+        "run": "steady-4-predictive"
+      },
+      "state": {
+        "censored_at_600s": 1,
+        "exits": 20,
+        "exits_under_30000_ms": 5,
+        "min_exit_ms": 29568,
+        "offering_ms": 7200000,
+        "pressure_jobs": 650,
+        "pressure_ms": 625176
+      }
+    }
+  },
+  "r02": {
+    "calibration": {
+      "persistence-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 28,
+          "current_fp": 1,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -8.156862745098039,
+        "queue_mae": 8.470588235294118,
+        "scheduled": 54,
+        "spend_bias_nusd": -658333.3333333334,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 3145833.3333333335
+      },
+      "trend-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 28,
+          "current_tn": 1,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -7.019607843137255,
+        "queue_mae": 8.901960784313726,
+        "scheduled": 54,
+        "spend_bias_nusd": -574999.7083333334,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 2469444.4166666665
+      }
+    },
+    "test": {
+      "persistence-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 27,
+          "current_fp": 2,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -8.0,
+        "queue_mae": 8.549019607843137,
+        "scheduled": 54,
+        "spend_bias_nusd": -775000.0,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 3691666.6666666665
+      },
+      "trend-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 27,
+          "current_tn": 2,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -6.705882352941177,
+        "queue_mae": 9.254901960784315,
+        "scheduled": 54,
+        "spend_bias_nusd": -372221.875,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 2638888.875
+      }
+    },
+    "validation": {
+      "persistence-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 27,
+          "current_fp": 2,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -7.450980392156863,
+        "queue_mae": 8.03921568627451,
+        "scheduled": 54,
+        "spend_bias_nusd": -366666.6666666667,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 3508333.3333333335
+      },
+      "trend-v1": {
+        "comparable": 51,
+        "counts": {
+          "below_fn": 19,
+          "below_tn": 27,
+          "current_fp": 1,
+          "current_tn": 1,
+          "current_tp": 3,
+          "other_excluded": 3
+        },
+        "mean_lead_below_s": null,
+        "queue_bias": -6.352941176470588,
+        "queue_mae": 8.666666666666666,
+        "scheduled": 54,
+        "spend_bias_nusd": -227777.47916666666,
+        "spend_comparable": 48,
+        "spend_mae_nusd": 2586111.1041666665
+      }
+    }
+  },
+  "r03_forecasts": {
+    "predictive": {
+      "comparable": 360,
+      "counts": {
+        "below_fn": 1,
+        "below_tn": 359,
+        "intervened": 972,
+        "other_excluded": 72
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.2833333333333333,
+      "queue_mae": 1.2777777777777777,
+      "scheduled": 1404,
+      "spend_bias_nusd": 119396296.61666666,
+      "spend_comparable": 360,
+      "spend_mae_nusd": 137290740.95
+    },
+    "predictive_burst_drain": {
+      "comparable": 122,
+      "counts": {
+        "below_tn": 122,
+        "intervened": 106
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": 0.040983606557377046,
+      "queue_mae": 1.1557377049180328,
+      "scheduled": 228,
+      "spend_bias_nusd": 150997268.0819672,
+      "spend_comparable": 122,
+      "spend_mae_nusd": 158915300.83606556
+    },
+    "predictive_burst_full": {
+      "comparable": 10,
+      "counts": {
+        "below_tn": 10,
+        "intervened": 206,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.9,
+      "queue_mae": 1.9,
+      "scheduled": 240,
+      "spend_bias_nusd": -18533332.9,
+      "spend_comparable": 10,
+      "spend_mae_nusd": 61533333.3
+    },
+    "predictive_drain": {
+      "comparable": 273,
+      "counts": {
+        "below_fn": 1,
+        "below_tn": 272,
+        "intervened": 411
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.16483516483516483,
+      "queue_mae": 1.2344322344322345,
+      "scheduled": 684,
+      "spend_bias_nusd": 158675213.996337,
+      "spend_comparable": 273,
+      "spend_mae_nusd": 165630036.9047619
+    },
+    "predictive_full": {
+      "comparable": 87,
+      "counts": {
+        "below_tn": 87,
+        "intervened": 561,
+        "other_excluded": 72
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.6551724137931034,
+      "queue_mae": 1.4137931034482758,
+      "scheduled": 720,
+      "spend_bias_nusd": -3858237.2298850575,
+      "spend_comparable": 87,
+      "spend_mae_nusd": 48363984.67816092
+    },
+    "predictive_overload_drain": {
+      "comparable": 4,
+      "counts": {
+        "below_fn": 1,
+        "below_tn": 3,
+        "intervened": 224
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -5.5,
+      "queue_mae": 5.5,
+      "scheduled": 228,
+      "spend_bias_nusd": 310250000.25,
+      "spend_comparable": 4,
+      "spend_mae_nusd": 310250000.25
+    },
+    "predictive_overload_full": {
+      "comparable": 0,
+      "counts": {
+        "intervened": 216,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": null,
+      "queue_mae": null,
+      "scheduled": 240,
+      "spend_bias_nusd": null,
+      "spend_comparable": 0,
+      "spend_mae_nusd": null
+    },
+    "predictive_steady_drain": {
+      "comparable": 147,
+      "counts": {
+        "below_tn": 147,
+        "intervened": 81
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.19047619047619047,
+      "queue_mae": 1.183673469387755,
+      "scheduled": 228,
+      "spend_bias_nusd": 160922902.81632653,
+      "spend_comparable": 147,
+      "spend_mae_nusd": 167267573.95918366
+    },
+    "predictive_steady_full": {
+      "comparable": 77,
+      "counts": {
+        "below_tn": 77,
+        "intervened": 139,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.6233766233766234,
+      "queue_mae": 1.3506493506493507,
+      "scheduled": 240,
+      "spend_bias_nusd": -1952380.6493506494,
+      "spend_comparable": 77,
+      "spend_mae_nusd": 46653679.66233766
+    },
+    "reactive": {
+      "comparable": 1332,
+      "counts": {
+        "below_fn": 326,
+        "below_fp": 24,
+        "below_tn": 736,
+        "below_tp": 94,
+        "current_fp": 18,
+        "current_tp": 134,
+        "other_excluded": 72
+      },
+      "mean_lead_below_s": 45.95744680851064,
+      "queue_bias": -0.7920420420420421,
+      "queue_mae": 2.9917417417417416,
+      "scheduled": 1404,
+      "spend_bias_nusd": 104091842.15615615,
+      "spend_comparable": 1332,
+      "spend_mae_nusd": 124878628.78078078
+    },
+    "reactive_burst_drain": {
+      "comparable": 228,
+      "counts": {
+        "below_fp": 2,
+        "below_tn": 226
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.4342105263157895,
+      "queue_mae": 1.7763157894736843,
+      "scheduled": 228,
+      "spend_bias_nusd": 147213450.59210527,
+      "spend_comparable": 228,
+      "spend_mae_nusd": 149812865.77631578
+    },
+    "reactive_burst_full": {
+      "comparable": 216,
+      "counts": {
+        "below_fn": 118,
+        "below_fp": 1,
+        "below_tn": 53,
+        "below_tp": 13,
+        "current_fp": 12,
+        "current_tp": 19,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": 30.0,
+      "queue_bias": -1.9768518518518519,
+      "queue_mae": 6.24537037037037,
+      "scheduled": 240,
+      "spend_bias_nusd": 33395062.050925925,
+      "spend_comparable": 216,
+      "spend_mae_nusd": 96777777.74537037
+    },
+    "reactive_drain": {
+      "comparable": 684,
+      "counts": {
+        "below_fn": 97,
+        "below_fp": 20,
+        "below_tn": 470,
+        "below_tp": 35,
+        "current_fp": 6,
+        "current_tp": 56
+      },
+      "mean_lead_below_s": 34.285714285714285,
+      "queue_bias": -0.2880116959064328,
+      "queue_mae": 1.9926900584795322,
+      "scheduled": 684,
+      "spend_bias_nusd": 193147173.7982456,
+      "spend_comparable": 684,
+      "spend_mae_nusd": 195378167.93274853
+    },
+    "reactive_full": {
+      "comparable": 648,
+      "counts": {
+        "below_fn": 229,
+        "below_fp": 4,
+        "below_tn": 266,
+        "below_tp": 59,
+        "current_fp": 12,
+        "current_tp": 78,
+        "other_excluded": 72
+      },
+      "mean_lead_below_s": 52.88135593220339,
+      "queue_bias": -1.3240740740740742,
+      "queue_mae": 4.046296296296297,
+      "scheduled": 720,
+      "spend_bias_nusd": 10088992.089506174,
+      "spend_comparable": 648,
+      "spend_mae_nusd": 50462448.56481481
+    },
+    "reactive_overload_drain": {
+      "comparable": 228,
+      "counts": {
+        "below_fn": 97,
+        "below_fp": 12,
+        "below_tn": 22,
+        "below_tp": 35,
+        "current_fp": 6,
+        "current_tp": 56
+      },
+      "mean_lead_below_s": 34.285714285714285,
+      "queue_bias": -0.06140350877192982,
+      "queue_mae": 2.3508771929824563,
+      "scheduled": 228,
+      "spend_bias_nusd": 272592105.5745614,
+      "spend_comparable": 228,
+      "spend_mae_nusd": 272592105.5745614
+    },
+    "reactive_overload_full": {
+      "comparable": 216,
+      "counts": {
+        "below_fn": 111,
+        "below_tp": 46,
+        "current_tp": 59,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": 59.34782608695652,
+      "queue_bias": 0.046296296296296294,
+      "queue_mae": 3.009259259259259,
+      "scheduled": 240,
+      "spend_bias_nusd": 1257716.375,
+      "spend_comparable": 216,
+      "spend_mae_nusd": 14859567.976851853
+    },
+    "reactive_steady_drain": {
+      "comparable": 228,
+      "counts": {
+        "below_fp": 6,
+        "below_tn": 222
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -0.3684210526315789,
+      "queue_mae": 1.8508771929824561,
+      "scheduled": 228,
+      "spend_bias_nusd": 159635965.22807017,
+      "spend_comparable": 228,
+      "spend_mae_nusd": 163729532.4473684
+    },
+    "reactive_steady_full": {
+      "comparable": 216,
+      "counts": {
+        "below_fp": 3,
+        "below_tn": 213,
+        "other_excluded": 24
+      },
+      "mean_lead_below_s": null,
+      "queue_bias": -2.0416666666666665,
+      "queue_mae": 2.884259259259259,
+      "scheduled": 240,
+      "spend_bias_nusd": -4385802.157407408,
+      "spend_comparable": 216,
+      "spend_mae_nusd": 39749999.972222224
+    }
+  }
+}

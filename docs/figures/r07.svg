@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="546" viewBox="0 0 640 546" role="img" aria-labelledby="title description">
+<title id="title">R07 surprise detection and false alarms</title>
+<desc id="description">Faster checks reduced average capped delay but failed the minimum improvement test. Both schedules exceeded the alarm limit.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.5" y="0.5" width="639.000" height="545" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="22" y="32" text-anchor="start" fill="#3250a5" font-size="17" font-weight="700">R07    /    PASSIVE SIMULATION</text>
+<text x="618" y="32" text-anchor="end" fill="#415772" font-size="18" font-weight="400">Lower is better</text>
+<text x="22" y="68" text-anchor="start" fill="#16263d" font-size="25" font-weight="700">Mean delay to a new alarm</text>
+<text x="22" y="96" text-anchor="start" fill="#415772" font-size="19" font-weight="400">72 surprise injections  ·  misses count as 60 seconds</text>
+<line x1="145.0" y1="115" x2="145.0" y2="190" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<text x="145.0" y="211" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">0 s</text>
+<line x1="233.0" y1="115" x2="233.0" y2="190" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="233.0" y="211" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">4 s</text>
+<line x1="321.0" y1="115" x2="321.0" y2="190" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="321.0" y="211" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">8 s</text>
+<line x1="409.0" y1="115" x2="409.0" y2="190" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="409.0" y="211" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">12 s</text>
+<line x1="497.0" y1="115" x2="497.0" y2="190" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="497.0" y="211" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">16 s</text>
+<line x1="145" y1="190" x2="497" y2="190" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<line x1="22" y1="294" x2="618" y2="294" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="22" y="328" text-anchor="start" fill="#16263d" font-size="25" font-weight="700">Unmatched alarm clusters per hour</text>
+<line x1="145.0" y1="376" x2="145.0" y2="455" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<text x="145.0" y="476" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">0</text>
+<line x1="262.3333333333333" y1="376" x2="262.3333333333333" y2="455" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="262.3333333333333" y="476" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">4</text>
+<line x1="379.66666666666663" y1="376" x2="379.66666666666663" y2="455" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="379.66666666666663" y="476" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">8</text>
+<line x1="497.0" y1="376" x2="497.0" y2="455" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="497.0" y="476" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">12</text>
+<line x1="145" y1="455" x2="497" y2="455" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<text x="22" y="141" text-anchor="start" fill="#3250a5" font-size="19" font-weight="700">Every 15 s</text>
+<rect x="145" y="123" width="335.194" height="22" fill="#3250a5" stroke="none"/>
+<text x="618" y="141" text-anchor="end" fill="#3250a5" font-size="21" font-weight="700">15.24 s</text>
+<text x="22" y="404" text-anchor="start" fill="#3250a5" font-size="19" font-weight="700">Every 15 s</text>
+<rect x="145" y="386" width="277.037" height="22" fill="#3250a5" stroke="none"/>
+<text x="618" y="404" text-anchor="end" fill="#3250a5" font-size="21" font-weight="700">9.44/h</text>
+<text x="22" y="177" text-anchor="start" fill="#006c60" font-size="19" font-weight="700">Every 5 s</text>
+<rect x="145" y="159" width="247.194" height="22" fill="#006c60" stroke="none"/>
+<text x="618" y="177" text-anchor="end" fill="#006c60" font-size="21" font-weight="700">11.24 s</text>
+<text x="22" y="440" text-anchor="start" fill="#006c60" font-size="19" font-weight="700">Every 5 s</text>
+<rect x="145" y="422" width="279.753" height="22" fill="#006c60" stroke="none"/>
+<text x="618" y="440" text-anchor="end" fill="#006c60" font-size="21" font-weight="700">9.54/h</text>
+<text x="22" y="244" text-anchor="start" fill="#16263d" font-size="19" font-weight="700">Change   −4.00 s    ·    adjusted 97.5% interval [−6.24, −1.35] s</text>
+<text x="22" y="272" text-anchor="start" fill="#9c390d" font-size="19" font-weight="400">The upper bound must be below −2 s to qualify.</text>
+<text x="22" y="356" text-anchor="start" fill="#415772" font-size="19" font-weight="400">Surprise and placebo twins  ·  21.6 hours per schedule</text>
+<text x="22" y="504" text-anchor="start" fill="#16263d" font-size="19" font-weight="700">Change   +0.093/h   ·   descriptive 97.5% interval [−0.88, +1.06]/h</text>
+<line x1="262.3333333333333" y1="377" x2="262.3333333333333" y2="454" stroke="#ffffff" stroke-width="6" stroke-dasharray="none"/>
+<line x1="262.3333333333333" y1="377" x2="262.3333333333333" y2="454" stroke="#9c390d" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="22" y="532" text-anchor="start" fill="#9c390d" font-size="19" font-weight="700">Both schedules exceeded the limit of 4 clusters per hour.</text>
+</g>
+</svg>

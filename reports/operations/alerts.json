@@ -1,0 +1,57 @@
+{
+  "fixture": "private PostgreSQL, loopback API and local Prometheus",
+  "scrape_seconds": 1,
+  "notification_targets": 0,
+  "version": "prometheus, version 3.17.0",
+  "phases": {
+    "below_volume": {
+      "firing": [],
+      "spend_ratio": 0.64,
+      "unknown_over_15m": false,
+      "jobs_5m": 17.0,
+      "failures_5m": 5.0,
+      "false_memory": 0.0,
+      "missed_queue": 0.0
+    },
+    "thresholds": {
+      "firing": [
+        "TensorShiftDailyAllowance",
+        "TensorShiftMemoryFalseAlarm",
+        "TensorShiftMissedPeak",
+        "TensorShiftTerminalFailures",
+        "TensorShiftUnresolvedCharge"
+      ],
+      "spend_ratio": 0.8,
+      "unknown_over_15m": true,
+      "jobs_5m": 20.0,
+      "failures_5m": 4.0,
+      "false_memory": 1.0,
+      "missed_queue": 1.0
+    },
+    "repeat": {
+      "firing": [
+        "TensorShiftDailyAllowance",
+        "TensorShiftMemoryFalseAlarm",
+        "TensorShiftMissedPeak",
+        "TensorShiftTerminalFailures",
+        "TensorShiftUnresolvedCharge"
+      ],
+      "spend_ratio": 0.8,
+      "unknown_over_15m": true,
+      "jobs_5m": 20.0,
+      "failures_5m": 4.0,
+      "false_memory": 1.0,
+      "missed_queue": 1.0
+    },
+    "recovered": {
+      "firing": [],
+      "spend_ratio": 0.44,
+      "unknown_over_15m": false,
+      "jobs_5m": 21.0,
+      "failures_5m": 4.0,
+      "false_memory": 0.0,
+      "missed_queue": 0.0
+    }
+  },
+  "stable_identity_on_repeat": true
+}

@@ -1,0 +1,45 @@
+name: tensorshift-monitor
+services:
+  collector:
+    profiles: [monitor]
+    image: otel/opentelemetry-collector:0.167.0
+    network_mode: host
+    command: ["--config=/etc/otelcol/collector.yaml"]
+    volumes:
+      - ./otel/collector.yaml:/etc/otelcol/collector.yaml:ro
+  prometheus:
+    profiles: [monitor]
+    image: prom/prometheus:v3.17.0
+    network_mode: host
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --web.listen-address=127.0.0.1:9090
+      - --storage.tsdb.retention.time=7d
+    secrets: [client]
+    volumes:
+      - ./prometheus:/etc/prometheus:ro
+  grafana:
+    profiles: [monitor]
+    image: grafana/grafana:13.4.1
+    network_mode: host
+    environment:
+      GF_SERVER_HTTP_ADDR: 127.0.0.1
+      GF_SECURITY_ADMIN_PASSWORD__FILE: /run/secrets/grafana
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_SECURITY_DISABLE_GRAVATAR: "true"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
+      GF_PLUGINS_PUBLIC_KEY_RETRIEVAL_DISABLED: "true"
+      GF_SNAPSHOTS_EXTERNAL_ENABLED: "false"
+      TS_PROMETHEUS_URL: http://127.0.0.1:9090
+      TS_DASHBOARD_DIR: /var/lib/grafana/dashboards
+    secrets: [grafana]
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+secrets:
+  client:
+    file: ${TS_SECRET_DIR:?private_directory}/client
+  grafana:
+    file: ${TS_SECRET_DIR:?private_directory}/grafana

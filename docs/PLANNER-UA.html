@@ -1,0 +1,1393 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>TensorShift · План розробки</title><style>:root{--ink:#182331;--soft:#516171;--accent:#ac3a18;--line:#dbdeda;--green:#006954;--paper:#fbfbf8;--orange:#ff8755;--side:268px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-size:16px}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}body{line-height:1.55}input,button{font:inherit}button,a,input{touch-action:manipulation}button{cursor:pointer;color:var(--ink);font-weight:550;border:1px solid var(--line);border-radius:8px;background:#fff;padding:6px 12px;font-size:13px}button:hover{background:#edf0ed}a{color:var(--accent);text-underline-offset:3px}
+#skip{position:fixed;top:-150px;left:2px;z-index:20;padding:10px;background:white}#skip:focus{top:0}
+:focus-visible{outline:3px solid #0277bf;outline-offset:3px}aside a:focus-visible{outline-color:var(--orange)}main:focus{outline:none}
+aside{background:#172331;color:#f8fafc;display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;width:var(--side);z-index:8}
+.brand{font-size:22px;letter-spacing:-.7px;font-weight:720;display:flex;gap:12px;padding:24px;align-items:center;color:#fff;text-decoration:none}
+nav{flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#486070 transparent;padding:0 12px 25px}
+nav a{font-size:13.6px;min-height:36px;font-weight:490;display:flex;gap:13px;align-items:center;padding:6px 12px;text-decoration:none;color:#dae2eb;border-radius:7px;line-height:1.25}
+nav a:hover,nav a.active{background:#2b3b4e;color:white}
+nav a.active{box-shadow:inset 3px 0 var(--orange)}
+nav a.active .num{color:var(--orange)}
+nav .home{min-height:40px;font-weight:640}
+.num,.micro,.kicker,.mono,.pct,.done,.task small,.sr,.cap,.milestones small{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.num{font-size:12px;color:#a6bad1}
+.cap,.micro,.kicker{font-size:11px;text-transform:uppercase;font-weight:650;letter-spacing:1.3px}.cap{color:#a7bacd;margin:19px 0 7px 12px;font-size:10px}
+.sr{margin-left:auto;color:#95e4c8;font-size:11px}
+.foot{border-top:1px solid #354454;padding:14px 23px 17px;font-size:13px}.foot>div{display:flex;justify-content:space-between;align-items:center}.foot .pct{color:#a0e9ce}
+progress{width:100%;height:5px;border:0;border-radius:10px;overflow:hidden;background:#435268;accent-color:#8ae3bf}progress::-webkit-progress-bar{background:#435268}progress::-webkit-progress-value{background:#8ae3bf}
+.paper{margin-left:var(--side);min-width:0}
+header{height:65px;border-bottom:1px solid var(--line);padding:0 4.3%;display:flex;align-items:center;gap:10px}
+#label{font-size:14px;color:var(--soft);font-weight:580}.tools{margin-left:auto;display:flex;gap:7px}#menu,#mask{display:none}
+#notice{background:#f9e3ce;padding:9px 5%;font-size:14px}
+main{width:90%;max-width:970px;margin:auto;padding:43px 0 88px}
+section{overflow-wrap:anywhere} .kicker{color:var(--accent);font-size:12px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.035em;text-wrap:balance}
+h1,#home h1{font-size:clamp(48px,5vw,79px);letter-spacing:-.058em;margin:10px 0 4px;font-weight:760}
+section:not(#home)>h1,section>h2:first-of-type{font-size:clamp(32px,3vw,45px);margin:14px 0 20px}
+h2{font-size:27px;margin:36px 0 14px}h3{font-size:21px;margin:32px 0 10px}
+.subtitle{font-weight:550;font-size:clamp(19px,1.8vw,25px);letter-spacing:-.027em;line-height:1.24}
+.motto{font:italic 20px/1.4 Georgia,serif;color:#97401f;margin:6px 0 0}
+p,li{max-width:84ch;color:#344352}p{margin:11px 0 15px}li{margin:10px 0}ol,ul{padding-left:23px}
+.lead{max-width:70ch;font-size:18px;margin:19px 0 23px;line-height:1.5}
+.heroactions,.row,.stepnav{display:flex;align-items:center;gap:21px;flex-wrap:wrap}
+.heroactions a,.stepnav a{font-size:14px;font-weight:650}
+.primary{padding:11px 17px;background:#1a2939;text-decoration:none;border-radius:8px;display:inline-flex;align-items:center;gap:13px;color:white}.primary svg{color:#ff9168}.primary:hover{background:#314559}
+.facts,.milestones{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts{border-block:1px solid var(--line);padding:18px 0;gap:14px;margin:31px 0 0}
+.facts>div,.milestones a{display:flex;flex-direction:column;gap:2px}.facts b{font-size:23px;letter-spacing:-.04em}.facts .mono{font-size:20px;line-height:1.8}
+.micro,.facts span,.milestones span,.stageinfo,.done,.hr,.note{color:var(--soft)}.facts span,.milestones span,.note{font-size:13.5px}
+.row{margin:31px 0 15px;justify-content:space-between;gap:10px}.row h2,.row h3{margin:0}
+.effort{font-size:14px;color:#344352}.effort input{background:#fff;border:1px solid #b7c1c6;border-radius:7px;width:62px;padding:6px 5px;text-align:center;color:var(--ink);font-weight:660}
+.milestones{grid-template-columns:repeat(4,1fr);gap:3px}
+.milestones a{padding:16px 10px 16px 16px;text-decoration:none;background:#eef0ec;color:var(--ink);border-top:3px solid #94a4af}
+.milestones a:nth-child(4){background:#e2f1e9;border-color:var(--green)}.milestones a:nth-child(4) small{color:var(--green)}
+.milestones a:hover{background:#f9eadd;border-color:#c64b24}
+.milestones small{font-size:12px;font-weight:650}.milestones b{font-size:22px;letter-spacing:-.04em}
+.stages,.items{border-top:1px solid var(--line)}
+.stages a{color:var(--ink);display:grid;grid-template-columns:44px 1fr auto 38px 20px;align-items:center;gap:15px;min-height:55px;text-decoration:none;border-bottom:1px solid var(--line);padding:10px 5px;font-size:15px}.stages a:hover{background:#f2f1e9}
+.stages .num,.task small{color:var(--accent);font-weight:700}
+.stages .done,.hr{font-size:13px}.done{justify-self:end}.done.all,.pct{color:var(--green)}.pct{font-size:14px}
+.stageinfo{font-size:14px}.task{padding:19px 0 17px;display:grid;grid-template-columns:24px 1fr;gap:15px;border-bottom:1px solid var(--line)}.task label{display:block;cursor:pointer;font-size:17px;font-weight:670;letter-spacing:-.02em}
+.task p{margin:7px 0 0;line-height:1.56}.task small{font-size:12px;letter-spacing:.025em;display:inline-block;margin-right:12px}
+.check{margin:2px 0;width:21px;height:21px;accent-color:var(--green);cursor:pointer}
+.check:checked+div label,.check:checked+div small{color:var(--green)}/* Completion is indicated by the checkbox and the text color. */
+.gate{border-left:4px solid var(--green);margin:26px 0 0;padding:19px 23px;background:#e6f1ec}.gate h3{margin:0;color:#005e4b}.gate p{margin:9px 0 0}
+.stepnav{justify-content:space-between;border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
+.table{overflow:auto;margin:18px 0;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:left;background:white}th,td{padding:11px 14px;vertical-align:top;overflow-wrap:normal;word-break:normal}th{font-size:13px;background:#e9ede9}td{border-top:1px solid var(--line)}
+code{background:#edf0ed;color:#153f42;border-radius:4px;padding:.08em .25em;font: .88em/1.55 Menlo,monospace;overflow-wrap:anywhere}
+pre{background:#1b2a39;padding:18px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}pre code{font-size:13.5px;background:none;color:#f5faf8;padding:0}
+@media(max-width:1110px){:root{--side:240px}nav a{font-size:13px;gap:10px}main{width:92%}.milestones{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:880px){:root{--side:0px}aside{display:none;width:min(295px,85vw)}body.open aside{display:flex}body.open #mask{display:block;position:fixed;inset:0;background:#11203488;z-index:5}#menu{display:block;font-size:18px;line-height:1.1;min-width:40px;height:40px;padding:5px}header{padding:0 4%}main{width:90%;padding:29px 0 66px}nav a{min-height:40px}#label{font-size:13px}nav{overscroll-behavior:contain}.tools button{min-height:40px}}
+@media(max-width:620px){#label{display:none}header{height:61px}.tools{gap:5px}.tools button{padding:6px 10px;font-size:13px}h1,#home h1{font-size:46px}.subtitle{font-size:19px}.motto{font-size:18px}.lead{font-size:16px}.heroactions{gap:15px}.heroactions a{font-size:13px}.heroactions .primary{padding:11px 12px;gap:7px}.kicker{font-size:10.5px}.facts{grid-template-columns:1fr 1fr;gap:16px 7px;margin-top:24px}.facts>div:last-child{grid-column:span 2;display:flex;flex-direction:row;align-items:center;gap:12px}.facts>div:last-child span{display:none}.facts b{font-size:19px}.facts .mono{font-size:16px;line-height:1.2}.micro{font-size:10px;letter-spacing:.075em}.facts span,.milestones span{font-size:12px}.row h2{font-size:23px}.row{margin-top:24px}.milestones a{padding:12px 9px}.milestones small{font-size:11px}.milestones b{font-size:19px}.stages a{grid-template-columns:31px 1fr 30px 17px;gap:9px;font-size:14px}.hr{display:none}.task{gap:9px}.task label{font-size:16px}.task p,p,li{font-size:15px}.gate{padding:17px}.effort{font-size:13px}.effort input{font-size:16px;width:53px;padding:6px}th,td{padding:9px;font-size:13px}th{min-width:95px}pre{padding:12px}pre code{font-size:12px}.stepnav{gap:12px}section:not(#home)>h1,section>h2:first-of-type{font-size:31px}}
+@media print{@page{margin:16mm}body{font-size:10pt;background:white}aside,header,#notice,.heroactions,.stepnav,#mask,#skip{display:none!important}.paper{margin:0}main{width:100%;max-width:none;padding:0}main section[hidden]{display:block!important}section+section{break-before:page}.table{overflow:visible}table{table-layout:fixed}td,th{font-size:9pt;overflow-wrap:anywhere}.task,.gate,pre,tr{break-inside:avoid}h2,h3{break-after:avoid}.task p,p,li,.lead{font-size:10pt}.task{padding:10px 0}.task label{font-size:11pt}pre code{color:#10202a}pre{background:#e8ebee}h1,h2,h3{color:#151c25}.stages a{min-height:0;padding:5px;break-inside:avoid}.milestones{grid-template-columns:repeat(4,1fr)}.milestones b{font-size:11pt}.milestones small{font-size:8pt}a{color:#24323d}progress{display:none}}
+.research .num,aside .research .num{color:#8fe5c3;font-weight:650}
+.stages .research .num{color:#00634d}
+.stages a.research{background:#e8f3ed}
+.stages a.research:hover{background:#daede4}
+.milestones.demo-facts{grid-template-columns:repeat(3,1fr)}
+.demo-facts>div{display:flex;flex-direction:column;gap:4px;padding:14px 18px;background:#e4f0e9;border-block-start:3px solid #006954}
+.demo-facts small{color:#005d49}
+.demo-facts span{color:#455b54}
+#privacy{border:0;margin:20px 0 0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+#privacy legend{padding:0 0 10px}
+#privacy label{display:flex;align-items:center;gap:9px;font-size:15px;cursor:pointer;padding:9px 13px;border:1px solid #aeb8bf;border-radius:8px}
+#privacy input{height:17px;width:17px;accent-color:#006954;margin:0}
+#privacy label:has(input:checked){background:#e4f0e9;color:#004b3f;border-color:#006954}
+.routes{margin:19px 0}
+.routes>div{display:grid;grid-template-columns:minmax(195px,31%) 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.routes span{color:#344352}
+@media(min-width:1111px){.milestones:not(.demo-facts){grid-template-columns:repeat(5,1fr)}.milestones a{padding-left:12px}.milestones a small{font-size:11.5px}}
+@media(min-width:621px) and (max-width:1110px){.milestones a:last-child{grid-column:span 2}}
+@media(max-width:620px){.milestones a:last-child{grid-column:span 2}.milestones.demo-facts{display:block}.demo-facts>div{display:grid;grid-template-columns:auto auto;gap:2px 6px;padding:10px 12px}.demo-facts>div+div{margin-top:5px}.demo-facts b{text-align:right;font-size:17px}.demo-facts span{grid-column:span 2}.demo-facts small{align-self:center}.routes>div{display:block}.routes span{display:block;margin-top:3px}.facts>div:last-child span{display:block}.facts>div:last-child .micro{display:none}.facts>div:last-child b{font-size:17px}.heroactions{gap:12px 18px}}
+@media print{.milestones:not(.demo-facts){grid-template-columns:repeat(5,1fr)}.milestones a:last-child{grid-column:auto}.milestones a{padding:5px}.milestones span{font-size:8pt}#privacy label:not(:has(input:checked)){display:none}.demo-facts>div,.routes>div{break-inside:avoid}.routes>div{font-size:10pt}.table td,.table th{font-size:9pt;min-width:0}.stepnav{display:none}}
+.estimates{border-block:1px solid var(--line);margin:18px 0}
+.estimates summary{padding:12px 0;font-weight:650;cursor:pointer;color:var(--accent)}
+@media print{.estimates{display:none}}
+</style></head>
+<body><a id="skip" href="#content">До змісту</a><aside id="side"><a class="brand" href="#home"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FC764A"/><path d="M8 11H32M20 11V30M8 22H13L20 16L26 22H32" stroke="#181F28" stroke-width="3.7" stroke-linejoin="round"/></svg>TensorShift</a>
+<nav aria-label="Розділи плану">
+<a href="#home" class="home">Огляд плану</a>
+<a href="#example">Приклад на 5 хвилин</a>
+<div class="cap">Етапи розробки</div>
+<a href="#M00" class=""><span class="num">M00</span>Основа пакета<span class="sr" id="nav0"></span></a><a href="#M01" class=""><span class="num">M01</span>Запит і дві моделі<span class="sr" id="nav1"></span></a><a href="#M02" class=""><span class="num">M02</span>Журнал витрат<span class="sr" id="nav2"></span></a><a href="#M03" class=""><span class="num">M03</span>API та пояснення<span class="sr" id="nav3"></span></a><a href="#M04" class=""><span class="num">M04</span>Спостережуваність<span class="sr" id="nav4"></span></a><a href="#M05" class=""><span class="num">M05</span>Резервний маршрут<span class="sr" id="nav5"></span></a><a href="#M06" class=""><span class="num">M06</span>Контрольні дані<span class="sr" id="nav6"></span></a><a href="#M07" class=""><span class="num">M07</span>Адаптивний вибір<span class="sr" id="nav7"></span></a><a href="#M08" class=""><span class="num">M08</span>Офлайн-MVP<span class="sr" id="nav8"></span></a><a href="#M09" class=""><span class="num">M09</span>Реальні моделі<span class="sr" id="nav9"></span></a><a href="#R01" class="research"><span class="num">R01</span>Пристрої й енергія<span class="sr" id="nav10"></span></a><a href="#R02" class="research"><span class="num">R02</span>Прогноз на 5 хв<span class="sr" id="nav11"></span></a><a href="#R03" class="research"><span class="num">R03</span>Вибір маршруту<span class="sr" id="nav12"></span></a><a href="#M10" class=""><span class="num">M10</span>Панель оператора<span class="sr" id="nav13"></span></a><a href="#M11" class=""><span class="num">M11</span>Локальний реліз<span class="sr" id="nav14"></span></a>
+<div class="cap">Посібник</div>
+<a href="#intro">Перші заняття</a><a href="#system">Архітектура</a><a href="#evaluate">Експеримент</a><a href="#release">Реліз і джерела</a><a href="#analysis">Аналоги й джерела</a>
+<div class="cap" lang="en">Technical notes · EN</div>
+<a lang="en" href="#contract">API & CLI</a><a lang="en" href="#routing">Routing & evaluation</a><a lang="en" href="#predictive">Predictive routing</a><a lang="en" href="#operations">PostgreSQL & recovery</a>
+</nav><div class="foot"><div><b>Виконано</b> <b class="pct">0 / 75</b></div><progress max="75" value="0" aria-label="Загалом виконано"></progress></div></aside><div id="mask"></div><div class="paper"><header><button id="menu" aria-label="Відкрити меню" aria-controls="side" aria-expanded="false">☰</button><span id="label">План розробки</span><div class="tools"><button id="save">Експорт</button><button id="load">Імпорт</button><input id="file" type="file" accept=".json,application/json" hidden><button id="print">Друк</button></div></header><div id="notice" role="status" hidden></div><main id="content" tabindex="-1"><section id="home">
+<div class="kicker">AI Infrastructure &amp; ML Systems</div>
+<h1>TensorShift</h1>
+<div class="subtitle" lang="en">Predictive, Hardware-Aware LLM Routing</div>
+<div class="motto" lang="en">Observe. Route. Optimize.</div>
+<p class="lead">Чи допоможе прогноз на 5 хвилин знизити вартість правильної та своєчасної відповіді? Порівняй локальне виконання, віддалений GPU і хмарний API з урахуванням пам’яті, енергії та приватності.</p>
+<div class="heroactions"><a class="primary" id="start" href="#M00">Почати з M00 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#example">Приклад на 5 хвилин</a><a href="#intro">Перші п’ять занять</a></div>
+<div class="facts"><div><div class="micro">План розробки</div><b>15 етапів</b><span>75 завдань</span></div><div><div class="micro">Локальний реліз</div><b>228–376 год</b><span>активної роботи</span></div><div><div class="micro">Дослідження</div><b><a href="#R01">R01–R03</a></b><span>54–90 год у складі плану</span></div></div>
+<div class="row"><h2>Орієнтири</h2><label class="effort"><input aria-label="Годин на тиждень" id="hours" type="number" min="1" max="60" step="1" value="10"> год / тиждень</label></div>
+<div class="milestones"><a href="#M01"><small>M01 · Прототип</small><b class="weeks" data-hr="14–22"></b><span>14–22 год від старту</span></a><a href="#M03"><small>M03 · API</small><b class="weeks" data-hr="44–70"></b><span>44–70 год від старту</span></a><a href="#M08"><small>M08 · Офлайн-MVP</small><b class="weeks" data-hr="124–202"></b><span>124–202 год від старту</span></a><a href="#R03"><small>R03 · Дослідження</small><b class="weeks" data-hr="192–318"></b><span>192–318 год від старту</span></a><a href="#M11"><small>M11 · Реліз</small><b class="weeks" data-hr="228–376"></b><span>228–376 год від старту</span></a></div>
+<p class="note">Оцінки для одного розробника з допомогою Codex. Години вказані наростаючим підсумком. Навчання та очікування обладнання додаються окремо.</p>
+<div class="row"><h2>Усі етапи</h2><span class="pct">0 / 75</span></div>
+<div class="stages"><a href="#M00" class=""><span class="num">M00</span><b>Порожній репозиторій і перший запуск</b><span class="hr">5–8 год</span><span class="done" id="total0">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M01" class=""><span class="num">M01</span><b>Один запит і дві тестові моделі</b><span class="hr">9–14 год</span><span class="done" id="total1">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M02" class=""><span class="num">M02</span><b>Журнал запитів і облік коштів</b><span class="hr">14–22 год</span><span class="done" id="total2">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M03" class=""><span class="num">M03</span><b>Локальний API і пояснення рішень</b><span class="hr">16–26 год</span><span class="done" id="total3">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M04" class=""><span class="num">M04</span><b>Спостережуваність і діагностика</b><span class="hr">14–22 год</span><span class="done" id="total4">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M05" class=""><span class="num">M05</span><b>Правила вибору і резервний маршрут</b><span class="hr">16–26 год</span><span class="done" id="total5">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M06" class=""><span class="num">M06</span><b>Контрольний набір і чесне порівняння</b><span class="hr">18–30 год</span><span class="done" id="total6">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M07" class=""><span class="num">M07</span><b>Адаптивний вибір і пояснення</b><span class="hr">18–30 год</span><span class="done" id="total7">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M08" class=""><span class="num">M08</span><b>Симулятор і перевірка MVP</b><span class="hr">14–24 год</span><span class="done" id="total8">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M09" class=""><span class="num">M09</span><b>Локальна модель і зовнішній адаптер</b><span class="hr">14–26 год</span><span class="done" id="total9">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#R01" class="research"><span class="num">R01</span><b>Обладнання, пам’ять та енергія</b><span class="hr">16–26 год</span><span class="done" id="total10">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#R02" class="research"><span class="num">R02</span><b>Прогноз перевантаження, пам’яті й витрат</b><span class="hr">18–30 год</span><span class="done" id="total11">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#R03" class="research"><span class="num">R03</span><b>Завчасна гібридна маршрутизація</b><span class="hr">20–34 год</span><span class="done" id="total12">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M10" class=""><span class="num">M10</span><b>Панель оператора і сповіщення</b><span class="hr">16–26 год</span><span class="done" id="total13">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a><a href="#M11" class=""><span class="num">M11</span><b>Перевірка надійності та реліз</b><span class="hr">20–32 год</span><span class="done" id="total14">0/5</span><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+<p>Після M09 пройди R01–R03 і повернися до M10. Нові завдання мають номери TS-061–075. Попередні номери збережено, щоб можна було перенести свої позначки.</p>
+<details class="estimates"><summary>Усі етапи й години від початку розробки</summary><h2>Маршрут розробки</h2>
+<p>15 етапів · 75 завдань · 228–376 годин. Незалежний офлайн-MVP до M08 включно потребує орієнтовно 124–202 годин.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Етап</th>
+<th>Зміст</th>
+<th>Орієнтир</th>
+<th align="right">Годин</th>
+<th align="right">Сумарно</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M00</td>
+<td>Порожній репозиторій і перший запуск</td>
+<td>Основа</td>
+<td align="right">5–8</td>
+<td align="right">5–8</td>
+</tr>
+<tr>
+<td>M01</td>
+<td>Один запит і дві тестові моделі</td>
+<td>Прототип</td>
+<td align="right">9–14</td>
+<td align="right">14–22</td>
+</tr>
+<tr>
+<td>M02</td>
+<td>Журнал запитів і облік коштів</td>
+<td>Ядро</td>
+<td align="right">14–22</td>
+<td align="right">28–44</td>
+</tr>
+<tr>
+<td>M03</td>
+<td>Локальний API і пояснення рішень</td>
+<td>v0.1</td>
+<td align="right">16–26</td>
+<td align="right">44–70</td>
+</tr>
+<tr>
+<td>M04</td>
+<td>Спостережуваність і діагностика</td>
+<td>Observe</td>
+<td align="right">14–22</td>
+<td align="right">58–92</td>
+</tr>
+<tr>
+<td>M05</td>
+<td>Правила вибору і резервний маршрут</td>
+<td>v0.2</td>
+<td align="right">16–26</td>
+<td align="right">74–118</td>
+</tr>
+<tr>
+<td>M06</td>
+<td>Контрольний набір і чесне порівняння</td>
+<td>Методика</td>
+<td align="right">18–30</td>
+<td align="right">92–148</td>
+</tr>
+<tr>
+<td>M07</td>
+<td>Адаптивний вибір і пояснення</td>
+<td>Route</td>
+<td align="right">18–30</td>
+<td align="right">110–178</td>
+</tr>
+<tr>
+<td>M08</td>
+<td>Симулятор і перевірка MVP</td>
+<td>v0.3 · MVP</td>
+<td align="right">14–24</td>
+<td align="right">124–202</td>
+</tr>
+<tr>
+<td>M09</td>
+<td>Локальна модель і зовнішній адаптер</td>
+<td>Інтеграція</td>
+<td align="right">14–26</td>
+<td align="right">138–228</td>
+</tr>
+<tr>
+<td>R01</td>
+<td>Обладнання, пам’ять та енергія</td>
+<td>Вимірювання</td>
+<td align="right">16–26</td>
+<td align="right">154–254</td>
+</tr>
+<tr>
+<td>R02</td>
+<td>Прогноз перевантаження, пам’яті й витрат</td>
+<td>Прогноз на 5 хвилин</td>
+<td align="right">18–30</td>
+<td align="right">172–284</td>
+</tr>
+<tr>
+<td>R03</td>
+<td>Завчасна гібридна маршрутизація</td>
+<td>Дослідницька перевірка</td>
+<td align="right">20–34</td>
+<td align="right">192–318</td>
+</tr>
+<tr>
+<td>M10</td>
+<td>Панель оператора і сповіщення</td>
+<td>v0.4 · Beta</td>
+<td align="right">16–26</td>
+<td align="right">208–344</td>
+</tr>
+<tr>
+<td>M11</td>
+<td>Перевірка надійності та реліз</td>
+<td>v1.0</td>
+<td align="right">20–32</td>
+<td align="right">228–376</td>
+</tr>
+</tbody></table></div>
+<p>Нові етапи R01–R03 охоплюють TS-061–075. Їх виконуємо між M09 і M10. Номери початкових 60 завдань збережено. Додаткові 54–90 годин — попередня оцінка для локального стенда з емуляцією недоступних пристроїв. Експеримент із реальними зовнішніми серверами потребує окремої оцінки.</p>
+<p>Орієнтири за 10 годин на тиждень з округленням угору — 2–3 тижні до прототипу, 13–21 до офлайн-MVP, 20–32 до R03 та 23–38 до локальної v1.0. Додаткове навчання, очікування і непередбачені зміни оцінити окремо.</p>
+</details>
+<p><a href="#analysis">Аналіз аналогів із 25 посиланнями</a> · <a href="#predictive">Протокол експерименту англійською</a></p>
+<h3>Як зберегти план</h3><p>Браузер спробує зберегти позначки й години локально для цього файла. «Експорт» завантажує копію прогресу у JSON, «Імпорт» відновлює її зі збереженого файла. Щоб перенести позначки з попереднього плану, спочатку експортуй їх у старій версії. Згодом імпортуй цей файл тут.</p>
+<p class="note">Це план майбутньої розробки. Зміна позначок не запускає тести та не оновлює STATUS.md. Команди проєкту запрацюють після реалізації. Друк включає весь план, технічні додатки й аналіз аналогів. Відкриття зовнішніх джерел потребує інтернету.</p></section>
+<section id="example" hidden>
+<div class="kicker">Сценарій · Умовні дані</div>
+<h2>Чи варто змінити маршрут?</h2>
+<p class="lead">О 12:00 прискорювач MacBook завантажений на 78%. Вирішити, куди спрямувати нове замовлення, допомагають черга, запас пам’яті та прогноз на найближчі п’ять хвилин. Усі числа в прикладі вигадані. Викликів моделей немає.</p>
+<h3>1. Зафіксуй прогноз</h3>
+<p>У контрольному запуску діє незмінна політика. Сигнал перевантаження виникає, коли в черзі щонайменше 8 запитів. Новому локальному запиту потрібні щонайменше 2 ГіБ вільної пам’яті.</p>
+<div class="milestones demo-facts">
+<div><small>Пік черги за 5 хв</small><b>8 запитів</b><span>Зараз у черзі 2</span></div>
+<div><small>Мінімум за 5 хв</small><b>1,5 ГіБ</b><span>Зараз вільно 3 ГіБ</span></div>
+<div><small>Витрати за 5 хв</small><b>0,012 USD</b><span>12 млн nUSD на весь потік</span></div>
+</div>
+<h3>2. Зміни умови вибору</h3>
+<p>Кожен виклик має вкластися у 5 с, усе замовлення — у 0,020 USD. Оператор дозволив усі чотири варіанти. Для порівняння припустимо однакову частку правильних вчасних відповідей у допустимих моделей та одну спробу. Ціни умовні.</p>
+<fieldset id="privacy"><legend class="micro">Де можна обробляти дані</legend>
+<label><input name="access" type="radio" value="local" checked>Тільки локально</label>
+<label><input name="access" type="radio" value="hybrid">Локально або віддалено</label>
+<label><input id="stale" type="checkbox">Прогноз застарів</label>
+<label><input id="limit" type="checkbox">Ліміт енергії 100 Дж</label>
+</fieldset>
+<div class="routes">
+<div><b>Apple Silicon</b><span id="mac">Прогнозований запас пам’яті менший за поріг.</span></div>
+<div><b>Локальний CPU</b><span>Орієнтовний час 7 с перевищує ліміт виклику.</span></div>
+<div><b>Віддалений NVIDIA GPU</b><span id="gpu">Виключено за правилами приватності.</span></div>
+<div><b>Хмарний API</b><span id="cloud">Виключено за правилами приватності.</span></div>
+</div>
+<div class="gate" aria-live="polite">
+<h3 id="choice">Утриматися від виклику</h3>
+<p id="reason">Обидва локальні варіанти не проходять перевірку. Запит залишається в обліку як відмова. Зовнішня передача заборонена.</p>
+</div>
+<p class="note">За жорсткого ліміту потрібна підтверджена верхня межа витрат енергії. У прикладі Apple Silicon має таку межу в 80 Дж, для віддалених варіантів її не встановлено. За відсутності ліміту порівняння ціни можливе, але перевагу в енергоефективності довести не можна.</p>
+<h3>3. О 12:05 звір прогноз із фактом</h3>
+<p>Перемикачі змінюють лише рекомендацію для нового запиту. У контрольному запуску маршрут залишився незмінним. Якби ми відвели частину запитів на GPU, то вже не знали б, якою була б початкова черга без такого втручання.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Показник</th><th>Прогноз</th><th>Факт у симуляції</th><th>Абсолютна похибка</th></tr></thead>
+<tbody><tr><td>Максимальна черга</td><td>8</td><td>10</td><td>2 запити</td></tr>
+<tr><td>Мінімум вільної пам’яті</td><td>1,5 ГіБ</td><td>1 ГіБ</td><td>0,5 ГіБ</td></tr>
+<tr><td>Витрати за вікно</td><td>0,012 USD</td><td>0,015 USD</td><td>0,003 USD</td></tr></tbody></table></div>
+<p>Обидва попередження справдилися в контрольному запуску. Чи корисне завчасне перемикання, покаже окреме порівняння політик на тому самому потоці. Цей приклад не доводить економії. <a href="#R02">Переглянути контрольний тест R02</a>.</p>
+<div class="stepnav"><a href="#home">← Огляд</a><a href="#R01">До етапів дослідження →</a></div>
+</section>
+<section hidden id="M00"><div class="kicker">M00 &nbsp; / &nbsp; Основа</div><h2 class="title">Порожній репозиторій і перший запуск</h2><div class="stageinfo">5–8 год · Від старту 5–8 год </div><p class="lead">Отримати відтворюваний Python-пакет, у якому команда <code>tensorshift doctor</code> пояснює, чи готове локальне середовище.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step0">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-001"><div><label for="TS-001"><small>TS-001</small>Зафіксувати межі першої версії</label><p>У новій папці <code>tensorshift/</code> записати в README обіцянку продукту, приклад задачі й обмеження. Додати коротке рішення ADR-001 про один процес Python, одну робочу область і локальний запуск. Відокремити майбутній код від прикладів.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-002"><div><label for="TS-002"><small>TS-002</small>Створити ізольоване середовище</label><p>Записати шляхи до Python та Git, обрати одну підтримувану версію Python, наприклад 3.12. Створити <code>pyproject.toml</code>, каталог <code>src/tensorshift</code>, тести та файл фіксації залежностей. Перевірити імпорт з іншої папки.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-003"><div><label for="TS-003"><small>TS-003</small>Оголосити команду CLI</label><p>Зареєструвати <code>tensorshift = &quot;tensorshift.cli:main&quot;</code> у <code>[project.scripts]</code>. Додати довідку, версію, <code>doctor</code> і перевірку налаштувань без виведення ключів. На цьому кроці перевіряти лише реалізовані залежності.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-004"><div><label for="TS-004"><small>TS-004</small>Зробити безпечний типовий профіль</label><p>Зберегти приклад конфігурації з <code>mock-b</code>, <code>local_only</code>, вимкненим зовнішнім трафіком і адресою 127.0.0.1. Ігнорувати локальні секрети, дампи, кеші та необроблені журнали. Тестовий процес має відхиляти зовнішні адреси.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-005"><div><label for="TS-005"><small>TS-005</small>Перевірити чисте встановлення</label><p>Додати локальні перевірки Ruff, типів і pytest, зібрати wheel та встановити у друге чисте середовище. Підготувати workflow для CI без ключів і зовнішніх викликів моделей. Зберегти протокол і версії інструментів.</p></div></div></div>
+<h3>Що створити</h3><p><code>pyproject.toml</code>, <code>uv.lock</code>, <code>src/tensorshift/cli.py</code>, <code>tests/test_cli.py</code>, <code>docs/decisions/001-local.md</code>.</p>
+<h3>Контрольний тест</h3><p>Справний профіль повертає код 0. Помилкова конфігурація дає зрозумілу причину та код 1. Невідомий аргумент дає 2. Жодного секрету у stdout і stderr.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>З чистої копії можна встановити пакет за інструкцією та запустити довідку і тести. У статусі окремо зазначено, що маршрутизації ще немає.</p></div><h3>Ризик</h3><p>Якщо системний Python і Python редактора відрізняються, налаштувати інтерпретатор лише для проєкту.</p>
+<div class="stepnav"><a href="#home">← Огляд</a><a class="primary" href="#M01">Далі · M01 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M01"><div class="kicker">M01 &nbsp; / &nbsp; Прототип</div><h2 class="title">Один запит і дві тестові моделі</h2><div class="stageinfo">9–14 год · Від старту 14–22 год · Попередній етап — <a href="#M00">M00</a></div><p class="lead">Провести замовлення через маршрутизатор у пам’яті й побачити, як HTTP-успіх може приховувати неправильну суму.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step1">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-006"><div><label for="TS-006"><small>TS-006</small>Описати дані</label><p>Розділити логічне завдання <code>Request</code>, один виклик <code>Attempt</code>, рішення <code>Decision</code>, вартість <code>Usage</code> і вердикт <code>Outcome</code>. Задати типи для відсутнього виміру та невідомої ціни. Відрізняти час UTC від монотонного таймера.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-007"><div><label for="TS-007"><small>TS-007</small>Виділити інтерфейс провайдера</label><p>Оголосити <code>capabilities</code>, <code>quote</code> і <code>complete</code>. Кожен адаптер повертає відповідь, джерело ціни, метадані й категорію помилки. Інтерфейс політики приймає тільки доступні на момент вибору дані.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-008"><div><label for="TS-008"><small>TS-008</small>Написати два імітатори</label><p>Зробити відтворювані сценарії для <code>mock-a</code> і <code>mock-b</code> з фіксованим seed та керованим годинником. Передбачити валідну відповідь, зайве поле, неправильну суму, затримку та відмову до відправлення. Ціна одного виклику умовно $0.003 і $0.010.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-009"><div><label for="TS-009"><small>TS-009</small>Побудувати перший маршрут</label><p>Політика <code>fixed</code> використовує B. Для <code>extract_order</code> перевірити структуру JSON. Окремий тестовий модуль зіставляє поля з еталоном після відповіді. Звичайний <code>chat</code> позначити як неперевірений.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-010"><div><label for="TS-010"><small>TS-010</small>Запустити локальну демонстрацію</label><p>Додати <code>tensorshift demo</code> з виведенням ID, вибраної моделі, витрат і результату перевірки. Взяти 10 синтетичних прикладів. Виконати двічі й порівняти рішення, відкинувши час і випадкові ідентифікатори.</p></div></div></div>
+<h3>Що створити</h3><p><code>domain.py</code>, <code>adapters/mock.py</code>, <code>routing/fixed.py</code>, <code>evaluation/orders.py</code>, <code>fixtures/smoke/</code>.</p>
+<h3>Контрольний тест</h3><p>Заміна 1250 на 1251 проходить перевірку типів, але провалює звірку суми. JSON з дубльованим ключем або логічним значенням замість числа відхиляється до семантичної оцінки.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Демонстрація працює без мережі, бази й ключів. Для одного завдання можна пояснити кожне поле результату та повторити помилку.</p></div><h3>Ризик</h3><p>Еталонні суми ізолювати від маршрутизатора й адаптерів. Тестові відповіді імітують поведінку, їх не використовувати для оцінювання якості реальних моделей.</p>
+<div class="stepnav"><a href="#M00">← M00</a><a class="primary" href="#M02">Далі · M02 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M02"><div class="kicker">M02 &nbsp; / &nbsp; Ядро</div><h2 class="title">Журнал запитів і облік коштів</h2><div class="stageinfo">14–22 год · Від старту 28–44 год · Попередній етап — <a href="#M01">M01</a></div><p class="lead">Зберегти історію після перезапуску і не витратити один залишок бюджету двічі під час одночасних запитів.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step2">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-011"><div><label for="TS-011"><small>TS-011</small>Додати PostgreSQL</label><p>Підготувати локальну базу, перевірку готовності й першу міграцію Alembic. Розділити роль застосунку і власника схеми. Зберегти окремий профіль для швидкої демонстрації в пам’яті.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-012"><div><label for="TS-012"><small>TS-012</small>Побудувати журнал</label><p>Створити <code>requests</code>, <code>attempts</code>, <code>budgets</code>, <code>settlements</code>. Додати унікальні ключі для повторного запиту, номера спроби та квитанції. Зберегти версії політик, цін і перевірок, а також причини вибору без текстів користувача.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-013"><div><label for="TS-013"><small>TS-013</small>Зафіксувати ціни</label><p>Усі грошові суми зберігати цілими в nUSD. Описати джерело ціни й округлення. Окремо зберігати резерв, підтверджені витрати та невизначені нарахування. Невідому верхню межу не допускати під жорсткий ліміт.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-014"><div><label for="TS-014"><small>TS-014</small>Резервувати перед відправленням</label><p>В одній короткій транзакції перевірити ліміт запиту і доби UTC, збільшити резерв та створити спробу. Завершити транзакцію до мережевого виклику. Після відповіді атомарно закрити резерв і записати одну квитанцію.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-015"><div><label for="TS-015"><small>TS-015</small>Відтворити одночасні запити</label><p>На двох незалежних з’єднаннях перевірити гонку за останні $0.010. Перезапустити сервіс між резервом і відправленням та окремо після відправлення. Додати звіт про невизначені спроби.</p></div></div></div>
+<h3>Що створити</h3><p><code>storage/</code>, <code>migrations/</code>, <code>billing/ledger.py</code>, <code>tests/integration/test_budget_race.py</code>, <code>compose.yaml</code>.</p>
+<h3>Контрольний тест</h3><p>Два різні запити по $0.010 із залишком $0.010 дають один дозвіл. Повторна квитанція не змінює суму. Невідомий результат утримує резерв. Тест обов’язково виконується з PostgreSQL.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Після перезапуску залишки збігаються з журналом, невідомі списання видно окремо, а міграція з порожньої бази повторюється.</p></div><h3>Ризик</h3><p>Утримання блокування під час відповіді моделі зупинить чергу. Виміряти тривалість транзакцій і перевірити план частих SQL-запитів.</p>
+<div class="stepnav"><a href="#M01">← M01</a><a class="primary" href="#M03">Далі · M03 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M03"><div class="kicker">M03 &nbsp; / &nbsp; v0.1</div><h2 class="title">Локальний API і пояснення рішень</h2><div class="stageinfo">16–26 год · Від старту 44–70 год · Попередній етап — <a href="#M02">M02</a></div><p class="lead">Дати зовнішньому клієнту один API і можливість пояснити кожен виклик за його номером.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step3">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-016"><div><label for="TS-016"><small>TS-016</small>Зібрати сервер</label><p>FastAPI на <code>127.0.0.1:8787</code>. Додати <code>serve</code>, <code>/healthz</code>, <code>/readyz</code>, два токени з різними повноваженнями, перевірку розміру запиту й обмеження паралельності. Проби готовності не викликають моделей.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-017"><div><label for="TS-017"><small>TS-017</small>Визначити вузький контракт</label><p>Реалізувати <code>POST /v1/chat/completions</code>, псевдонім <code>tensorshift/auto</code>, текстові повідомлення, <code>stream: false</code>, обмеження відповіді та заголовки задачі й приватності. Явно відхиляти зайві поля, tools, зображення і потік.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-018"><div><label for="TS-018"><small>TS-018</small>Унеможливити повторне відправлення</label><p>Атомарно зареєструвати <code>Idempotency-Key</code>. Для того ж ключа з іншим вмістом повернути 409. Під час виконання повернути 202, після завершення 200 лише з ідентифікатором і статусом. Повтор не відтворює текст відповіді.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-019"><div><label for="TS-019"><small>TS-019</small>Реалізувати пояснення</label><p>Додати <code>GET /v1/requests/{request_id}</code> та <code>tensorshift explain &lt;request_id&gt;</code>. Показати, кого відсіяно, вибраний маршрут, ліміт і залишок, версії, спроби та джерело ціни. Приховати вхід, вихід і сирі помилки провайдера.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-020"><div><label for="TS-020"><small>TS-020</small>Додати зворотний зв’язок</label><p>Лише роль перевірки пише в <code>POST /v1/outcomes</code>. Зв’язати вердикт з доставленою спробою й версіями еталона. Повторний однаковий вердикт не додає бал. Суперечність дає 409. Прогнати приклад із контракту після перезапуску.</p></div></div></div>
+<h3>Що створити</h3><p><code>api/</code>, <code>services/dispatch.py</code>, <code>cli.py</code>, <code>tests/contract/</code>, експорт схеми OpenAPI.</p>
+<h3>Контрольний тест</h3><p>Перевірити 401, 403, 409, 422, ліміт тіла і дублікати. Увімкнути зовнішній маршрут у заголовку за локальної політики сервера. Лічильник зовнішніх викликів має залишитися нульовим.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Одна команда запускає локальний сервіс після налаштування. Клієнт отримує відповідь та ID, а після рестарту бачить те саме пояснення.</p></div><h3>Ризик</h3><p>Не обіцяти повну сумісність SDK. Описати вузьку підмножину, обов’язкові заголовки та особливий формат повторної відповіді.</p>
+<div class="stepnav"><a href="#M02">← M02</a><a class="primary" href="#M04">Далі · M04 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M04"><div class="kicker">M04 &nbsp; / &nbsp; Observe</div><h2 class="title">Спостережуваність і діагностика</h2><div class="stageinfo">14–22 год · Від старту 58–92 год · Попередній етап — <a href="#M03">M03</a></div><p class="lead">Виявити затримку, перевитрату чи помилку без читання приватного запиту та без підміни якості кодом HTTP.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step4">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-021"><div><label for="TS-021"><small>TS-021</small>Побудувати трасу</label><p>Додати один кореневий span на завдання і дочірні для фільтрації, резерву, кожної спроби та перевірки. Відокремити пізній вердикт і зв’язати його з ID. Зафіксувати версію семантичних правил OpenTelemetry.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-022"><div><label for="TS-022"><small>TS-022</small>Оголосити метрики</label><p>Захистити <code>/metrics</code>. Рахувати завдання, спроби, відмови через бюджет, причини переключення, незакриті резерви, покриття вердиктами. Для тривалості запиту і спроби використати гістограми в секундах. Перелік значень міток обмежений.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-023"><div><label for="TS-023"><small>TS-023</small>Перевірити час і втрати</label><p>Обчислювати p50 і p95 повного часу, окремо час успішних завдань. Вимірювати час до першого токена лише за наявності реальної події адаптера. Для буферизованої відповіді ставити «недоступно».</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-024"><div><label for="TS-024"><small>TS-024</small>Показати діагностику</label><p>Підготувати профіль Compose з Prometheus, колектором і першою панеллю Grafana. Додати швидкий перехід від причини збою до <code>explain</code> через захищений журнал. Історію витрат відновлювати з бази.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-025"><div><label for="TS-025"><small>TS-025</small>Перевірити приватність і збій експорту</label><p>Передати унікальні тестові маркери у вхідному тексті, відповіді, заголовку та винятку. Перевірити сховище, логи, експорт і метрики на їх відсутність. Вимкнути колектор та перевірити обмежену чергу й лічильник втрат.</p></div></div></div>
+<h3>Що створити</h3><p><code>telemetry/</code>, <code>ops/otel/</code>, <code>ops/prometheus/</code>, <code>ops/grafana/</code>, <code>tests/privacy/</code>.</p>
+<h3>Контрольний тест</h3><p>Звірити відомий набір успіхів, відмов і неперевірених відповідей із журналом. Десять тисяч різних ID не мають створити десять тисяч часових рядів. Вимкнений колектор не дублює запитів.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Можна показати, де виникла затримка. Зі статистики видно окремо факт доставки, правильність, помилки та ще невідому ціну.</p></div><h3>Ризик</h3><p>Метрики можуть губитися під час рестарту. Квитанції й резерви зберігати транзакційно незалежно від системи спостереження.</p>
+<div class="stepnav"><a href="#M03">← M03</a><a class="primary" href="#M05">Далі · M05 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M05"><div class="kicker">M05 &nbsp; / &nbsp; v0.2</div><h2 class="title">Правила вибору і резервний маршрут</h2><div class="stageinfo">16–26 год · Від старту 74–118 год · Попередній етап — <a href="#M04">M04</a></div><p class="lead">Порівняти фіксований та найдешевший допустимий маршрут. Переключатися лише там, де це безпечно.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step5">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-026"><div><label for="TS-026"><small>TS-026</small>Нормалізувати каталог</label><p>Описати ID і версію моделі, дозволені задачі, розмір контексту, розміщення, межі ціни й стан готовності. Відхиляти невідомий тип задачі. Не приймати довільну URL-адресу від клієнта.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-027"><div><label for="TS-027"><small>TS-027</small>Застосувати жорсткі обмеження</label><p>Перевіряти права, місце обробки, можливості, доступність, строк і бюджет перед кожною спробою. Сформувати стабільні причини виключення. Локальний запит не виходить у мережу навіть за відмови всіх місцевих моделей.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-028"><div><label for="TS-028"><small>TS-028</small>Написати дві контрольні політики</label><p>Для <code>fixed</code> задати B. Для <code>cheapest</code> порівнювати оцінку за однакової межі виводу, за рівності брати стабільний ID. Відокремити відсів до відправлення від повторного виклику після помилки.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-029"><div><label for="TS-029"><small>TS-029</small>Обмежити повтори</label><p>Вимкнути автоматичні повтори SDK. Дозволити до двох викликів різних моделей за 10 с, до 5 с на кожну. Перехід дозволено при доведеному збої до відправлення або невідповідності структури повної буферизованої відповіді. Кожне рішення перевіряє залишок часу і грошей.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-030"><div><label for="TS-030"><small>TS-030</small>Імітувати відмови</label><p>Перевірити невірний JSON, таймаут після відправлення, скасування, 429, 5xx і відсутність доступної моделі. Не вважати сам код 429 або 5xx доказом, що робота не починалася. Повторно перевірити метрики та суми після переходу.</p></div></div></div>
+<h3>Що створити</h3><p><code>routing/filters.py</code>, <code>routing/cheapest.py</code>, <code>services/fallback.py</code>, <code>tests/faults/</code>.</p>
+<h3>Контрольний тест</h3><p>Помилка структури A, потім успіх B дає одне завдання, дві спроби й 13 000 000 nUSD. За ліміту $0.012 друга спроба заблокована. Після передачі даних клієнту або невідомого результату переходу немає.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>У тестовій матриці жодного порушення приватності, третього виклику, від’ємного залишку або прихованого повтору.</p></div><h3>Ризик</h3><p>Еталон правильності доступний після відповіді. Його не можна використати як сигнал повтору у звичайній роботі.</p>
+<div class="stepnav"><a href="#M04">← M04</a><a class="primary" href="#M06">Далі · M06 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M06"><div class="kicker">M06 &nbsp; / &nbsp; Методика</div><h2 class="title">Контрольний набір і чесне порівняння</h2><div class="stageinfo">18–30 год · Від старту 92–148 год · Попередній етап — <a href="#M05">M05</a></div><p class="lead">Підготувати вимірювання, за якими можна обрати модель, і заздалегідь визначити, що спростує нашу гіпотезу.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step6">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-031"><div><label for="TS-031"><small>TS-031</small>Згенерувати 500 замовлень</label><p>Підготувати по 250 замовлень з одним і кількома товарами. Для кожної групи взяти 100 прикладів для калібрування, 50 для вибору параметрів, 100 для фінального тесту. Варіанти одного замовлення мають лишатися разом.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-032"><div><label for="TS-032"><small>TS-032</small>Закрити доступ до відповідей</label><p>Виділити генератор, версійний маніфест і модуль звірки. Порівнювати <code>order_id</code>, <code>total_cents</code> і <code>currency</code> точно. Перевірити на дублікати, порожні поля та перетин груп. Для вибору дозволені тільки відомі до запиту ознаки.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-033"><div><label for="TS-033"><small>TS-033</small>Описати протокол до експерименту</label><p>Зафіксувати seed, версії даних, шаблонів, моделей, цін і перевірки, межі запиту, метрики, порядок і критерії допуску. Базові конкуренти — <code>fixed</code> і <code>cheapest</code>. Відкласти фінальний тест до M08.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-034"><div><label for="TS-034"><small>TS-034</small>Зібрати парні спостереження</label><p>Прогнати обидві моделі на кожному калібрувальному прикладі без резервної спроби. Чергувати порядок A і B. Зберігати окремо затримки, вартість збору даних та результат кожного виклику.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-035"><div><label for="TS-035"><small>TS-035</small>Зібрати першу версію bench</label><p>Реалізувати порівняння контрольних політик на валідації, виведення JSON і Markdown з розбивкою за групами, кількістю, покриттям, p95 і вартістю. Додати тести обліку з нульовим знаменником і невідомою ціною. Використати ізольований журнал з умовним лімітом $100 на добу тільки для імітаторів.</p></div></div></div>
+<h3>Що створити</h3><p><code>datasets/orders-v1/</code>, <code>evaluation/bench.py</code>, <code>evaluation/metrics.py</code>, <code>reports/protocol.md</code>.</p>
+<h3>Контрольний тест</h3><p>На калібруванні рівно 200 унікальних замовлень та 400 спостережень двох моделей. Тренувальні процедури не читають фінальні 200 відповідей. Нуль успіхів не перетворюється на нульову ціну.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Два запуски на імітаторах дають однакові результати за однакових налаштувань. У звіті чітко видно, де вимірювання умовне.</p></div><h3>Ризик</h3><p>Якщо змінити еталон або шаблон після перегляду фінального тесту, підготувати наступний незалежний набір і нову версію протоколу.</p>
+<div class="stepnav"><a href="#M05">← M05</a><a class="primary" href="#M07">Далі · M07 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M07"><div class="kicker">M07 &nbsp; / &nbsp; Route</div><h2 class="title">Адаптивний вибір і пояснення</h2><div class="stageinfo">18–30 год · Від старту 110–178 год · Попередній етап — <a href="#M06">M06</a></div><p class="lead">Використати минулі перевірки для нового рішення. Для кожного вибору показати дані й точну причину.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step7">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-036"><div><label for="TS-036"><small>TS-036</small>Створити знімок статистики</label><p>Згрупувати калібрування за типом замовлення, моделлю й версіями запуску. Включити помилки першої спроби. Неповні дані не оновлюють активну політику. Позначити знімок номером версії та зберегти попередній.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-037"><div><label for="TS-037"><small>TS-037</small>Обмежити вибір за якістю</label><p>У демо після 100 парних прикладів у групі використати нижню односторонню 95% межу Вілсона. Мінімум 0,90. До накопичення даних брати дозволену базову B, інакше утриматися від виклику. Модель із доведено низьким результатом не може повернутися під приводом браку даних.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-038"><div><label for="TS-038"><small>TS-038</small>Порахувати рейтинг</label><p>Серед допущених моделей вибирати найнижчу суму витрат калібрування на один підтверджений успіх першої спроби. За рівності спочатку менший p95, потім стабільний ID. Кінцеве порівняння політик окремо враховує всі повтори.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-039"><div><label for="TS-039"><small>TS-039</small>Додати пояснення і пасивне порівняння</label><p>Розширити <code>explain</code> числом прикладів, порогом, оцінками кандидатів і причинами відхилення. У тіньовому режимі політика лише записує запропонований маршрут. Запит обслуговує базова конфігурація.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-040"><div><label for="TS-040"><small>TS-040</small>Зафіксувати версію</label><p>Перевірити на валідаційних даних, зафіксувати параметри до фінального тесту та потренувати атомарне перемикання назад. При зміні моделі, шаблону чи перевірки не переносити стару статистику без повторного калібрування.</p></div></div></div>
+<h3>Що створити</h3><p><code>routing/adaptive.py</code>, <code>evaluation/calibrate.py</code>, <code>policies/</code>, <code>tests/unit/test_routing.py</code>.</p>
+<h3>Контрольний тест</h3><p>При 99 прикладах немає адаптивного вибору. За 100 спостережень 94 правильних не проходять поріг, 95 проходять. У тесті 96 проти 99 обидві допущені й дешевша A перемагає. Тіньовий режим додає нуль викликів.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>На двох групах показано різні обґрунтовані рішення. Заблокований кандидат не потрапляє у вибір навіть за найкращого рейтингу.</p></div><h3>Ризик</h3><p>Без відомого типу чи перевірюваного критерію, зокрема у відкритому чаті, залишати базову політику. Не навчатися на власному трафіку без контрольних спостережень.</p>
+<div class="stepnav"><a href="#M06">← M06</a><a class="primary" href="#M08">Далі · M08 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M08"><div class="kicker">M08 &nbsp; / &nbsp; v0.3 · MVP</div><h2 class="title">Симулятор і перевірка MVP</h2><div class="stageinfo">14–24 год · Від старту 124–202 год · Попередній етап — <a href="#M07">M07</a></div><p class="lead">Відтворити минуле рішення, виміряти результат трьох політик на відкладеній вибірці й відрізнити його від припущення.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step8">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-041"><div><label for="TS-041"><small>TS-041</small>Визначити формат подій</label><p>Зберігати версію формату, тип задачі, стан кандидатів на той момент, обмеження, вибір, версії правил, факт спроб, затримки, підтвердження й ціну. Заморожувати вхідні ознаки до виклику.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-042"><div><label for="TS-042"><small>TS-042</small>Реалізувати replay</label><p>Відтворити первинне рішення без мережі. Для альтернативи позначати брак даних як <code>unknown</code>. Якщо існує парний вимір, окремо маркувати оцінку. Не припускати, що час другої спроби відомий з прямого виклику іншої моделі.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-043"><div><label for="TS-043"><small>TS-043</small>Запустити фінальну перевірку</label><p>На 200 відкладених замовленнях незалежно виконати три заморожені політики. Чергувати порядок. Звітувати про всі 600 логічних завдань, кількість додаткових спроб та витрати на отримання доказів.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-044"><div><label for="TS-044"><small>TS-044</small>Показати невизначеність</label><p>Для різниці між стратегіями зробити парний bootstrap за замовленнями всередині груп, наприклад 2 000 повторів із фіксованим seed. Показати 95% інтервали, невизначені відношення та межі синтетичного експерименту.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-045"><div><label for="TS-045"><small>TS-045</small>Підготувати демонстрацію</label><p>Записати один сценарій із вибором A, один із B, один із повтором і один із недостатніми даними. Зберегти знеособлений звіт, перевірку відповідності сум та інструкцію повторення без зовнішнього доступу.</p></div></div></div>
+<h3>Що створити</h3><p><code>evaluation/replay.py</code>, <code>schemas/event-v1.json</code>, <code>reports/mock-v1/</code>, <code>tests/golden/</code>.</p>
+<h3>Контрольний тест</h3><p>Повторення тих самих версій дає той самий вибір. Вилучення альтернативного спостереження збільшує частку невідомих, а не економію. У прикладі з 99 успіхами суми становлять $0.340 і $1.003.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Відтворюється весь шлях від запиту до вартості підтвердженого результату. Рішення про активацію політики записане окремо від готовності коду.</p></div><h3>Ризик</h3><p>Публікувати також негативний або непевний результат. Дані імітаторів не доводять економію на реальних API.</p>
+<div class="stepnav"><a href="#M07">← M07</a><a class="primary" href="#M09">Далі · M09 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M09"><div class="kicker">M09 &nbsp; / &nbsp; Інтеграція</div><h2 class="title">Локальна модель і зовнішній адаптер</h2><div class="stageinfo">14–26 год · Від старту 138–228 год · Попередній етап — <a href="#M08">M08</a></div><p class="lead">Перевірити, що спроєктовані контракти працюють з реальним виводом моделі та різними форматами обліку.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step9">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-046"><div><label for="TS-046"><small>TS-046</small>Зібрати локальний профіль</label><p>Для Ollama вибрати одну доступну на машині модель після перевірки пам’яті та умов використання. Записати версію, параметри, обладнання і розмір контексту. Перевірити розпізнавання кількості позицій за рядками <code>ITEM</code> на стороні сервера. Зробити один малий тест лише на синтетичному замовленні.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-047"><div><label for="TS-047"><small>TS-047</small>Відділити профілі витрат</label><p>Для локального запуску показати час, використання ресурсів за доступності та явно задану модель собівартості. Відсутність рахунку API не означає безкоштовні обчислення. Якщо ціни непорівнянні, показати окремі категорії.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-048"><div><label for="TS-048"><small>TS-048</small>Додати сумісний адаптер</label><p>Підтримати один дозволений сервер із сумісним текстовим API. Перевірити на локальному HTTP-стенді перетворення полів, помилок, обліку токенів і таймаутів. Секрети передавати поза CLI, адреси брати лише з конфігурації.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-049"><div><label for="TS-049"><small>TS-049</small>Перевірити правила відправлення</label><p>Зовнішній виклик допускається лише після окремого ввімкнення, перевірки ціни й бюджету. За стандартного сценарію використовувати локальний стенд. Не перемикатися з приватного на хмарний сервер при відмові.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-050"><div><label for="TS-050"><small>TS-050</small>Зібрати реальний звіт</label><p>Зберегти окремо холодні й повторні запуски на 20 публічних синтетичних входах. Якщо доступні дві моделі, виконати парний тест. Для активації adaptive зібрати нове калібрування і незалежний тест на цих моделях.</p></div></div></div>
+<h3>Що створити</h3><p><code>adapters/ollama.py</code>, <code>adapters/compatible.py</code>, <code>tests/providers/</code>, <code>reports/local-smoke/</code>.</p>
+<h3>Контрольний тест</h3><p>Для локального профілю жодного запиту на зовнішню адресу. Відсутній usage лишається невідомим. Після втрати відповіді маршрутизатор не відправляє запит повторно.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Продемонстрована принаймні одна реальна локальна модель. Для кожної інтеграції вказано рівень перевірки — стенд, локальна модель або фактичний зовнішній виклик.</p></div><h3>Ризик</h3><p>Малий тест доводить працездатність адаптера. Він не дає підстав переносити результати з імітаторів або вмикати новий рейтинг.</p>
+<div class="stepnav"><a href="#M08">← M08</a><a class="primary" href="#R01">Далі · R01 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="R01"><div class="kicker">R01 &nbsp; / &nbsp; Вимірювання</div><h2 class="title">Обладнання, пам’ять та енергія</h2><div class="stageinfo">16–26 год · Від старту 154–254 год · Попередній етап — <a href="#M09">M09</a></div><p class="lead">З’ясувати, де виконується запит, як виміряні ресурси та які показники можна чесно порівнювати.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step10">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-061"><div><label for="TS-061"><small>TS-061</small>Розділити пристрій і місце виконання</label><p>Для кожного маршруту зберегти ідентифікатор виконавця, ревізію моделі, рушій, клас обладнання та місце обробки. Передбачити Apple Silicon, NVIDIA, CPU і API з невідомим обладнанням. Окремо позначити цей комп’ютер, віддалений сервер та API. Віддалений власний GPU залишається зовнішнім для <code>local_only</code>.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-062"><div><label for="TS-062"><small>TS-062</small>Записати показники на момент вибору</label><p>Збирати чергу, активні запити, пропускну здатність, час очікування, запас пам’яті в байтах і завантаження з назвою ресурсу. Зберігати час виміру й час доступності, вік, джерело та одиниці. Не додавати двічі спільну пам’ять CPU й GPU. Відрізняти пропущений або застарілий вимір від нуля.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-063"><div><label for="TS-063"><small>TS-063</small>Перейти від ватів до джоулів</label><p>Для доступного датчика інтегрувати потужність у часі або обчислити різницю лічильників енергії. Зазначити межу виміру, фонове споживання, частоту й покриття. Під час паралельної роботи порахувати енергію вікна один раз. Відокремити вимір, оцінку та відсутність даних.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-064"><div><label for="TS-064"><small>TS-064</small>Визначити порівнювані витрати</label><p>Розрахувати гроші та джоулі на одну правильну вчасну відповідь з урахуванням усіх спроб. Окремо показати рахунок API, модель локальних витрат і умовні ціни. Порівнювати енергію лише за однакових меж. За жорсткого ліміту відсіяти кандидата без обґрунтованої верхньої межі.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-065"><div><label for="TS-065"><small>TS-065</small>Скласти матрицю перевірок</label><p>Записати реальну локальну серію з M09 і джерела доступних вимірів. Для відсутнього обладнання використати підписані тестові записи та емулятори. Перевірити пропуски, скидання лічильника, відмову датчика, одночасні запити та спробу зовнішнього виклику за локальної політики.</p></div></div></div>
+<h3>Що створити</h3><p><code>hardware/</code>, <code>telemetry/resources.py</code>, <code>schemas/resource-v1.json</code>, <code>tests/hardware/</code>, <code>reports/hardware/</code>.</p>
+<h3>Контрольний тест</h3><p>За сталих 20 Вт протягом 10 с енергія всього вікна становить 200 Дж. Якщо одночасно завершилися дві правильні вчасні роботи й одна невдала, отримаємо 100 Дж на успіх. Для API без даних показати «невідомо». Показники всього Mac та окремого GPU вивести окремо.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Для кожного з чотирьох профілів відомо, що виміряно на машині, що перевірено стендом, а де даних немає. Є хоча б один реальний локальний запуск із показниками ресурсів. За відсутності датчика енергії перевірено розрахунок на контрольній послідовності, а фактичні джоулі залишилися невідомими.</p></div><h3>Ризик</h3><p>Середнє завантаження без назви пристрою, інтервалу чи черги не показує, чи встигне новий запит. Не вмикати привілейовані датчики або зовнішні сервери автоматично.</p>
+<div class="stepnav"><a href="#M09">← M09</a><a class="primary" href="#R02">Далі · R02 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="R02"><div class="kicker">R02 &nbsp; / &nbsp; Прогноз на 5 хвилин</div><h2 class="title">Прогноз перевантаження, пам’яті й витрат</h2><div class="stageinfo">18–30 год · Від старту 172–284 год · Попередній етап — <a href="#R01">R01</a></div><p class="lead">Зафіксувати прогноз до рішення про маршрут, дочекатися завершення відповідного вікна і зіставити прогноз із фактичними показниками.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step11">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-066"><div><label for="TS-066"><small>TS-066</small>Визначити події та часові межі</label><p>Для кожного виконавця на наступні 300 секунд прогнозувати максимальну чергу або затримку, ризик перевантаження, мінімальний запас пам’яті, час до перетину порога та суму витрат. До тесту зафіксувати пороги, частоту прогнозів, правило прострочення, умови навантаження й формулу ціни.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-067"><div><label for="TS-067"><small>TS-067</small>Побудувати просту базу порівняння</label><p>Спочатку продовжити останній доступний стан і поточний темп витрат. Порівняти з ковзною середньою або згладженим трендом. Для кожної ознаки вимагати, щоб і подія, і її надходження відбулися до моменту рішення. Протестувати майбутні та запізнілі записи.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-068"><div><label for="TS-068"><small>TS-068</small>Зберегти прогноз без перезапису</label><p>Ввести <code>forecast_id</code>, час формування, кінець горизонту, версії даних, моделі прогнозу, політики й цін, очікуваний розподіл трафіку та ознаку придатності. Окремо записувати дію маршрутизатора і фактичний результат. Прогноз витрат не дає права списати гроші.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-069"><div><label for="TS-069"><small>TS-069</small>Звірити з фактом</label><p>Після завершення вікна приєднати фактичні значення за тим самим виконавцем, інтервалом та умовами. Розрізнити повні, пропущені й змінені втручанням вікна. Якщо трафік перенесли, відсутність перевантаження на колишньому маршруті сама по собі не доводить хибної тривоги.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-070"><div><label for="TS-070"><small>TS-070</small>Перевірити точність у часі</label><p>Розділити історію хронологічно, прибрати вікна, що перетинають межі вибірок, і перевірити послідовно на пізніших відрізках. Показати середню абсолютну похибку черги, запасу пам’яті та витрат, точність і повноту попереджень, хибні тривоги, завчасність і частку доступних фактів.</p></div></div></div>
+<h3>Що створити</h3><p><code>forecasting/</code>, <code>schemas/forecast-v1.json</code>, <code>tests/forecasting/</code>, <code>reports/forecast-v1/</code>.</p>
+<h3>Контрольний тест</h3><p>О 12:00 прогноз на наступні 5 хвилин дає 8 запитів у піковій черзі, 1,5 ГіБ мінімального запасу й 12 млн nUSD. О 12:05 за незмінної політики виміряно 10, 1 ГіБ і 15 млн nUSD. Абсолютні похибки становлять 2 запити, 0,5 ГіБ і 3 млн nUSD. Зміна події о 12:01 не змінює прогноз о 12:00.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Збережено порівняння з простим прогнозом, кількість оцінених і виключених вікон та причини виключення. За відсутності історії, застарілого сигналу або непідтвердженої переваги доступна безпечна реактивна політика.</p></div><h3>Ризик</h3><p>Прогноз на п’ять хвилин не збільшує десятисекундний строк конкретного запиту. Не підбирати пороги на фінальному періоді й не вважати сусідні вікна незалежними.</p>
+<div class="stepnav"><a href="#R01">← R01</a><a class="primary" href="#R03">Далі · R03 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="R03"><div class="kicker">R03 &nbsp; / &nbsp; Дослідницька перевірка</div><h2 class="title">Завчасна гібридна маршрутизація</h2><div class="stageinfo">20–34 год · Від старту 192–318 год · Попередній етап — <a href="#R02">R02</a></div><p class="lead">Перевірити, чи зменшить завчасне перенаправлення нових запитів ціну правильної вчасної відповіді порівняно з реакцією на поточну чергу.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step12">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-071"><div><label for="TS-071"><small>TS-071</small>Задати чотири стратегії</label><p>Порівняти виконання лише на цій машині, лише через API, вибір за поточним станом і вибір із прогнозом. Для всіх зберегти однакові права, конфіденційність, пороги якості, строки, резервування й правила другої спроби. За <code>local_only</code> стратегія лише API має відмовити без виклику.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-072"><div><label for="TS-072"><small>TS-072</small>Реалізувати завчасний вибір</label><p>Після жорстких обмежень оцінити ризик запізнення й браку пам’яті для кожного маршруту. Серед допустимих мінімізувати порівнювану вартість правильного вчасного результату. Враховувати енергію за сумісних вимірів. Перевірити стійкість до коливань, граничну ціну, відсутні датчики та повернення до реактивного режиму.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-073"><div><label for="TS-073"><small>TS-073</small>Перевірити рішення без додаткових викликів</label><p>У тіньовому режимі записати фактичний і запропонований маршрути, <code>forecast_id</code>, причини відсіву, якість і запас ресурсів. Програти приклад із 78% завантаження, віддаленим NVIDIA та дорожчим API за двох режимів приватності. Переконатися, що немає дублювання запитів.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-074"><div><label for="TS-074"><small>TS-074</small>Провести окремий часовий експеримент</label><p>Для рівного потоку, короткого піка й тривалого перевантаження виконати всі чотири стратегії з однаковими вхідними завданнями та моментами надходження. Відновлювати початковий стан між прогонами. Використати незалежні часові серії. Відокремити локальні виміри, емуляцію і дозволені реальні запуски.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-075"><div><label for="TS-075"><small>TS-075</small>Оцінити результат і прийняти рішення</label><p>Звірити прогноз із фактом, гроші та джоулі на успіх, частку вчасних правильних відповідей, p95, відмови й покриття. Для порівняння з реактивним вибором оцінити невизначеність за парними незалежними серіями. Зберегти й негативний результат. Відпрацювати повернення до прийнятої політики.</p></div></div></div>
+<h3>Що створити</h3><p><code>routing/predictive.py</code>, <code>evaluation/workloads.py</code>, <code>tests/predictive/</code>, <code>reports/predictive-v1/</code>, <code>docs/runbooks/predictive.md</code>.</p>
+<h3>Контрольний тест</h3><p>Чотири стратегії на трьох профілях утворюють 12 комбінацій на один повтор. Для приватного запиту обидва зовнішні маршрути відсіюються. У контрольному дозволеному сценарії емулятор віддаленого GPU отримує нову роботу до піка, якщо проходить усі перевірки. За простроченого прогнозу вибір повторює реактивний. Тіньовий режим додає нуль викликів.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Є відтворюваний звіт із порівнянням за сценаріями, межами придатності даних і окремим рішенням про активацію. Наочне пояснення показує, що було відомо до вибору та що підтвердилося пізніше. Для локальної v1.0 зовнішні цілі можна емулювати, а твердження про реальну гібридну економію потребує окремих вимірів.</p></div><h3>Ризик</h3><p>Дешевша політика може просто відхиляти складні запити. Враховувати всі подання у знаменнику успішності. Не використовувати наслідки однієї стратегії як виміряний результат іншої.</p>
+<div class="stepnav"><a href="#R02">← R02</a><a class="primary" href="#M10">Далі · M10 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M10"><div class="kicker">M10 &nbsp; / &nbsp; v0.4 · Beta</div><h2 class="title">Панель оператора і сповіщення</h2><div class="stageinfo">16–26 год · Від старту 208–344 год · Попередній етап — <a href="#R03">R03</a></div><p class="lead">Дати відповідь на три запитання користувача. Чому обрано модель, скільки це коштувало та чи можна довіряти порівнянню.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step13">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-051"><div><label for="TS-051"><small>TS-051</small>Побудувати огляд у Grafana</label><p>Показати кількість завдань і спроб, підтверджені успіхи, покриття оцінкою, p95, витрати та невизначені суми. Розділити імітації, локальні оцінки й підтверджені списання. Додати час останнього оновлення, чергу й мінімальний запас пам’яті.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-052"><div><label for="TS-052"><small>TS-052</small>Показати порівняння</label><p>Рядок на політику й групу завдань. Відобразити чисельник, знаменник, частку відмов та ціну перевіреного успіху. Для R03 показати джоулі, межу виміру та покриття. Порівняти реактивний вибір із прогнозним. При зміні періоду не об’єднувати несумісні версії експериментів.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-053"><div><label for="TS-053"><small>TS-053</small>Деталізувати рішення</label><p>Провести оператора від сигналу до причини та дозволеного пошуку за ID в <code>explain</code>. Показати прогноз, факт, похибку та зміну навантаження після рішення без промптів. Запити до БД виконувати обмеженою роллю тільки через дозволені представлення.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-054"><div><label for="TS-054"><small>TS-054</small>Визначити попередження</label><p>Задати демо-приклади для витрати 80% добового ліміту, невідомого списання старше 15 хв і підвищеної частоти помилок за достатньої кількості запитів. Перевірити також хибне попередження про пам’ять, пропущений пік, повтор та відновлення без надсилання повідомлень назовні.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-055"><div><label for="TS-055"><small>TS-055</small>Перевірити екран</label><p>Перевірити ширину 390 і 1440 px, клавіатуру, контраст, відсутність даних, зупинку колектора й повернення зв’язку. Для демо оновлювати раз на 15 с, позначати застарілість після 45 с. Важливі числа доступні без наведення. Окремо показати застарілий прогноз і відсутність датчика енергії.</p></div></div></div>
+<h3>Що створити</h3><p><code>ops/grafana/dashboards/</code>, <code>ops/prometheus/rules/</code>, <code>docs/runbooks/</code>, <code>tests/ui/</code>.</p>
+<h3>Контрольний тест</h3><p>Звірити підсумки з БД на фіксованому проміжку та з CSV-звітом. Вимкнути джерело. Замість зниклого графіка або нуля показати час останнього успіху і стан джерела.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Після контрольного збою оператор може назвати постраждалий маршрут, стан списання та команду перевірки. Демонстраційні значення явно підписані.</p></div><h3>Ризик</h3><p>Не витрачати час на окремий React-застосунок, поки операторські сценарії покривають Grafana та CLI. Власний інтерфейс винести в окреме рішення.</p>
+<div class="stepnav"><a href="#R03">← R03</a><a class="primary" href="#M11">Далі · M11 <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section hidden id="M11"><div class="kicker">M11 &nbsp; / &nbsp; v1.0</div><h2 class="title">Перевірка надійності та реліз</h2><div class="stageinfo">20–32 год · Від старту 228–376 год · Попередній етап — <a href="#M10">M10</a></div><p class="lead">Зібрати локальну версію для одного користувача, перевірити на чистому середовищі й підготувати матеріали, які інша людина зможе відтворити.</p>
+<div class="row"><h3>Завдання</h3><span class="pct" id="step14">0 / 5</span></div>
+<div class="items"><div class="task"><input type="checkbox" class="check" id="TS-056"><div><label for="TS-056"><small>TS-056</small>Перевірити навантаження</label><p>Виконати по 3 серії з 1, 10 і 30 одночасними клієнтами на імітаторах. Фіксувати апаратну конфігурацію, прогрів, тривалість, p95 часу сервісу, пропускну здатність, пам’ять, кількість з’єднань і незавершені резерви.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-057"><div><label for="TS-057"><small>TS-057</small>Провести аварійні тести</label><p>Зупинити процес перед і після відправлення, під час бухгалтерського запису, після зміни доби й при нестачі з’єднань. Перевірити перезапуск, резервну копію і відновлення в ізольовану базу. Зіставити витрати та невідомі нарахування. Перевірити відновлення зв’язку між прогнозом і спостереженням без повторного відправлення.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-058"><div><label for="TS-058"><small>TS-058</small>Зафіксувати межі версії</label><p>Перевірити відкат застосунку, міграції, прогнозу та попередньої політики на копії. Переконатися, що втрата телеметрії не послаблює правил приватності. Переглянути залежності, секрети, ліцензії, приватність, модель доступу й перелік непідтримуваних функцій. Не вмикати зовнішні сервери під час відновлення.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-059"><div><label for="TS-059"><small>TS-059</small>Підготувати комплект релізу</label><p>Зібрати wheel, вихідний архів, локальний Compose, README англійською, посібник відтворення, журнал змін, результати тестів, одну схему та короткий запис демо на тестових даних. Перевірити доступність назви пакета перед можливою публікацією.</p></div></div><div class="task"><input type="checkbox" class="check" id="TS-060"><div><label for="TS-060"><small>TS-060</small>Повторити шлях нового користувача</label><p>У чистій папці за README пройти встановлення, doctor, демонстрацію, API, explain, bench і replay. Відтворити порівняння R03 та пояснення одного прогнозу. Позначити, що перевірено наживо. Зберегти локальний кандидат. Публікацію репозиторію, пакета та дописів планувати як окремі дії.</p></div></div></div>
+<h3>Що створити</h3><p><code>dist/</code>, <code>CHANGELOG.md</code>, <code>docs/reproduce.md</code>, <code>reports/release/</code>, <code>docs/runbooks/restore.md</code>.</p>
+<h3>Контрольний тест</h3><p>З чистої копії без оплаченого API відтворюється демо. Кошти й спроби звіряються. Резервна копія справді відновлена. Незакритих дефектів із ризиком витоку, подвійного відправлення чи втрати обліку немає.</p>
+<div class="gate"><h3>Критерій завершення</h3><p>Локальну v1.0 можна повторити за інструкцією. Звіт містить невдачі й обмеження, а типовою лишається остання обґрунтована політика.</p></div><h3>Ризик</h3><p>Реліз для однієї довіреної робочої області не означає готовність до багатокористувацького хмарного сервісу. Перед таким розширенням окремо спроєктувати ізоляцію і доступи.</p>
+<div class="stepnav"><a href="#M10">← M10</a><a class="primary" href="#release">До релізу <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10H16M10 4L16 10L10 16" stroke="currentColor" stroke-width="1.8"/></svg></a></div></section><section id="intro"  hidden><div class="kicker">Посібник &nbsp; / &nbsp; 01</div><h2>Продукт і перша демонстрація</h2>
+<p><strong>Головне запитання TensorShift</strong> — чи допомагає прогноз на 5 хвилин здешевити правильну й вчасну відповідь порівняно з маршрутизатором, який бачить лише поточний стан? Вибираємо модель і місце виконання з урахуванням приватності, якості, затримки, грошей та енергії.</p>
+<h3>Коли варто перевести роботу на іншу машину</h3>
+<p>Уявімо контрольний приклад. О 12:00 прискорювач MacBook завантажений на 78%. Прогноз на підставі черги, темпу надходження запитів і запасу пам’яті показує ризик запізнення до 12:05. Завантаження 78% саме по собі не запускає перенаправлення.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Умова</th>
+<th>Дія TensorShift</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Замовлення має залишитися на пристрої</td>
+<td>Відкинути віддалену NVIDIA та хмарний API. Вибрати допустимий локальний пристрій або пояснити відмову.</td>
+</tr>
+<tr>
+<td>Зовнішня обробка погоджена, GPU проходить перевірки, API дорожчий</td>
+<td>Порівняти вартість вчасного успіху. За обґрунтованої переваги спрямувати новий запит на GPU до піка.</td>
+</tr>
+<tr>
+<td>Дані прогнозу застаріли</td>
+<td>Використати поточні вимірювання й ті самі обмеження. Не повторювати вже надіслані запити.</td>
+</tr>
+<tr>
+<td>Настало 12:05</td>
+<td>Звірити прогноз із фактом. Якщо трафік перерозподілено, позначити зміну умов та окремо виміряти результат рішення.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Пріоритети.</strong> Основні функції охоплюють прогноз перевантаження, дефіциту пам’яті та витрат, гібридну маршрутизацію, ціну й джоулі на успіх і перевірку точності прогнозу. Симуляція інфраструктури й автоматичний відкат залишаються допоміжними. Для першого релізу достатньо відтворення контрольного навантаження та перевіреного ручного відкату.</p>
+<p><a href="#analysis">Аналіз конкурентів із 25 посиланнями</a> пояснює вибір напряму. Гіпотезу перевіряємо на власному стенді. Заява про світову унікальність потребувала б інших доказів. <a href="#predictive">Технічний протокол англійською</a> описує оцінку прогнозу й маршрутизації.</p>
+<p><strong>Перший експеримент до M08</strong> — чи знижує адаптивний вибір вартість підтвердженого результату порівняно з постійним використанням B та вибором найдешевшої моделі за прийнятної якості й затримки? Усі початкові ціни й пороги умовні. Жодного результату вимірювання ще немає.</p>
+<h3>Перший сценарій</h3>
+<ol>
+<li>У терміналі розробник викликає майбутню команду <code>tensorshift demo</code>. Перший приклад містить текст «Order TS-101 contains one notebook. Total USD 12.50.»</li>
+<li>Модель повертає <code>{&quot;order_id&quot;:&quot;TS-101&quot;,&quot;total_cents&quot;:1250,&quot;currency&quot;:&quot;USD&quot;}</code>. Заміна 1250 на 1251 збереже правильну структуру, але дасть неправильну суму.</li>
+<li>Окремий модуль перевіряє результат. Починаючи з M03, команда <code>tensorshift explain &lt;request_id&gt;</code> для збереженого запиту показує причини вибору, відхилених кандидатів, спроби і загальну ціну без приватного тексту.</li>
+<li>Розробник порівнює три стратегії командою <code>tensorshift bench</code> та відтворює рішення через <code>tensorshift replay</code>. Якщо відповіді альтернативної моделі немає, підсумок для неї невідомий.</li>
+</ol>
+<p><strong>Самостійний внесок.</strong> Реалізувати власну політику, облік вартості, перевірку результатів і відтворюваний експеримент. Інтеграцію з Multica можна додати пізніше через окремий клієнт. Код, бренд і дані Multica Lab не входять у цей план. У README віддати належне ідеям, які надихнули роботу, і показати відмінності від наявних <a target="_blank" rel="noopener noreferrer" href="https://docs.litellm.ai/docs/routing">стратегій LiteLLM</a>.</p>
+<h3>Перші п’ять занять</h3>
+<p>Кожне заняття можна обмежити 60–90 хвилинами. Якщо перевірка не пройшла, наступного разу почати з неї. Одна задача може зайняти кілька занять.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Заняття</th>
+<th>Дія</th>
+<th>Видимий результат</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Створити папку й README. Записати один приклад входу та результату. Розібрати, чим пакет відрізняється від команди.</td>
+<td>Ти можеш пояснити вхід, вихід і критерій успіху.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Перевірити інтерпретатор, створити середовище, ознайомитися з pyproject.toml.</td>
+<td>Імпорт пакета працює з термінала в ізольованому середовищі.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Написати функцію перевірки конфігурації та підключити її до CLI.</td>
+<td>Видно успішну перевірку й корисну помилку.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Додати тести на пропущене поле та випадковий друк секрету.</td>
+<td>Тест навмисно падає на зламаному прикладі й проходить після виправлення.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Перевірити встановлення в іншому середовищі й записати спосіб відтворення.</td>
+<td>Перше рішення можна повторити без знання структури робочого комп’ютера.</td>
+</tr>
+</tbody></table></div>
+<h3>Як читати оцінку часу</h3>
+<p>Години означають активну роботу одного розробника з допомогою Codex, включно з тестами й документацією. Діапазони можна уточнити після перших двох етапів. Час на вивчення Python з нуля, очікування обладнання та непередбачені проблеми рахується окремо. Після M01 зістав оцінку з фактичним часом і скоригуй решту. Наступний етап можна вважати завершеним лише після запису доказів у <code>STATUS.md</code>.</p>
+<h3>Короткий словник</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Термін</th>
+<th>Що він означає в TensorShift</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CLI</td>
+<td>Команди в терміналі для людини або сценарію автоматизації.</td>
+</tr>
+<tr>
+<td>API</td>
+<td>Правила, за якими інша програма звертається до сервісу.</td>
+</tr>
+<tr>
+<td>Модель та адаптер</td>
+<td>Модель формує відповідь. Адаптер перекладає запит і результат у формат конкретного провайдера.</td>
+</tr>
+<tr>
+<td>Імітатор, або mock</td>
+<td>Керована заміна провайдера, що повертає заздалегідь задану відповідь чи збій.</td>
+</tr>
+<tr>
+<td>Спостережуваність</td>
+<td>Можливість відновити шлях запиту за метриками, журналом і часовою послідовністю дій.</td>
+</tr>
+<tr>
+<td>Політика</td>
+<td>Версія правил, за якими обираємо допустиму модель.</td>
+</tr>
+<tr>
+<td>p95</td>
+<td>Час, за який завершилися щонайменше 95% завдань у вибірці.</td>
+</tr>
+<tr>
+<td>TTFT</td>
+<td>Час до першого токена. Потрібна окрема подія від моделі.</td>
+</tr>
+<tr>
+<td>Ідемпотентність</td>
+<td>Повтор із тим самим ключем у межах строку зберігання не запускає ще одну роботу.</td>
+</tr>
+<tr>
+<td>Міграція</td>
+<td>Відтворювана зміна структури бази даних.</td>
+</tr>
+<tr>
+<td>Тіньовий режим</td>
+<td>Нова політика показує, кого вибрала б, поки запит виконує чинна політика.</td>
+</tr>
+<tr>
+<td>MVP</td>
+<td>Перша версія, яка дозволяє перевірити основну гіпотезу від початку до кінця.</td>
+</tr>
+</tbody></table></div>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#M00">Перейти до M00 →</a></div></section><section id="system"  hidden><div class="kicker">Посібник &nbsp; / &nbsp; 02</div><h2>Архітектура та межі відповідальності</h2>
+<p><strong>Запропонована основа</strong> — один Python-пакет, один локальний сервер і PostgreSQL. Першу демонстрацію виконувати в пам’яті. З M02 перевіряти перезапуск, резерви й конкурентний доступ на справжній базі. Для API і CLI використовувати один прикладний сервіс, щоб однаковий запит давав однакове рішення.</p>
+<h3>Шлях запиту</h3>
+<pre><code class="language-text">CLI / HTTP
+    ↓
+Перевірка прав і повторів
+    ↓
+Знімок ресурсів і прогноз за наявності → допустимі кандидати → вибір політики
+    ↓
+Резерв бюджету → вибраний адаптер
+    ↓
+Перевірка формату → відповідь
+    ↓
+Окремий вердикт → звіт про якість → звірка прогнозу після завершення вікна
+    ↓
+Новий знімок статистики → тіньова перевірка
+    ↓
+Ручне ввімкнення наступної версії
+</code></pre>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Компонент</th>
+<th>Що робить</th>
+<th>Межа відповідальності</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>api</code>, <code>cli</code></td>
+<td>Введення, доступ, формат помилок</td>
+<td>Не обирають модель самостійно.</td>
+</tr>
+<tr>
+<td><code>services</code></td>
+<td>Координує строк, резерв, виклик та закриття</td>
+<td>Єдине місце, яке дозволяє другу спробу.</td>
+</tr>
+<tr>
+<td><code>routing</code></td>
+<td>Фільтрує й оцінює доступних кандидатів</td>
+<td>Чиста функція без доступу до прихованої відповіді.</td>
+</tr>
+<tr>
+<td><code>adapters</code></td>
+<td>Уніфікує виклик і ціну, класифікує збій</td>
+<td>Не виконує прихованих повторів.</td>
+</tr>
+<tr>
+<td><code>storage</code>, <code>billing</code></td>
+<td>PostgreSQL, міграції, журнал спроб і резервів</td>
+<td>Встановлює фінансовий стан, незалежно від панелі.</td>
+</tr>
+<tr>
+<td><code>hardware</code></td>
+<td>Версійні профілі пристроїв, виміри та межі енергії</td>
+<td>Розташування й тип процесора перевіряються окремо.</td>
+</tr>
+<tr>
+<td><code>forecasting</code></td>
+<td>Оцінка ризиків на 300 секунд і звірка з фактом</td>
+<td>Не викликає моделей і не змінює лімітів.</td>
+</tr>
+<tr>
+<td><code>evaluation</code></td>
+<td>Валідація, оцінка політик і симуляція</td>
+<td>Версії та джерела даних обов’язкові.</td>
+</tr>
+<tr>
+<td><code>telemetry</code>, <code>ops</code></td>
+<td>OpenTelemetry, Prometheus, Grafana</td>
+<td>Жодних текстів користувача в метриках і трасах.</td>
+</tr>
+</tbody></table></div>
+<h3>Технології за потребою</h3>
+<ul>
+<li><p><strong>M00–M01.</strong> Python, uv, pytest, Ruff, перевірка типів, стандартні структури даних або Pydantic. Для CLI достатньо argparse чи Typer. Обрати один варіант і зафіксувати.</p>
+</li>
+<li><p><strong>M02–M05.</strong> PostgreSQL, SQLAlchemy, Alembic, FastAPI, HTTPX і Docker Compose. Додавати пакети тільки на кроці їх фактичного використання. Метрики та панелі вмикати окремим профілем.</p>
+</li>
+<li><p><strong>M06–M08.</strong> Звичайні функції Python для правил, тестів та експериментів. Спочатку потрібен простий результат, з яким можна порівняти складніший метод.</p>
+</li>
+<li><p><strong>M09–M11.</strong> Ollama і один сумісний адаптер. Платні виклики вимкнені. Жодної обов’язкової прив’язки до Vercel, Multica, платного API чи конкретного виробника GPU.</p>
+</li>
+<li><p><strong>R01–R03 після M09.</strong> Версійні показники ресурсів, прості часові прогнози та чотири стратегії на трьох профілях потоку.</p>
+</li>
+</ul>
+<h3>Одне робоче середовище</h3>
+<p>Для першого релізу діє один локальний простір, один оператор і UTF-8. Усі часові позначки записуються в UTC. Застосунок слухає <code>127.0.0.1:8787</code>. Метадані та вердикти захищені окремими ролями. Сервіс обробляє лише текст і буферизує відповідь. Потокова передача, виконання коду чи інструментів, публічний хостинг і кілька клієнтських організацій залишаються поза v1.0.</p>
+<p><strong>Важливе обмеження.</strong> Перший адаптивний сценарій працює на контрольованих задачах з відомим типом. Для звичайного чату без зовнішньої перевірки сервіс показує час, витрати та стан доставки, а якість лишає невідомою.</p>
+<h3>Як перейти від навчального прикладу до звичайного запиту</h3>
+<p>Для демонстраційних записів відома кількість позицій. У реальному режимі M09 сервіс зможе окремо розпізнати підтримуваний формат замовлення за рядками <code>ITEM</code> в останньому повідомленні. Використати той самий версійний аналізатор для даних калібрування і нових запитів. Перевірити його на неповних, неоднозначних та змішаних форматах. Якщо форма невідома або немає даних для цієї версії аналізатора, перейти на дозволену базову політику. Клієнт не може призначити собі кращу оцінку або послабити правила приватності.</p>
+<h3>Приклад мінімальної перевірки з термінала</h3>
+<p>Ці команди описують майбутній сценарій після M03. Спочатку встановити проєкт за його README, підготувати базу та запустити міграції. Токен клієнта береться з локальної конфігурації. Для наступного незалежного завдання потрібен новий ключ повтору.</p>
+<pre><code class="language-sh">tensorshift doctor
+tensorshift serve
+</code></pre>
+<p>В іншому вікні термінала для локального профілю виконати запит на тестових даних.</p>
+<pre><code class="language-sh">curl -q --noproxy &#39;*&#39; -i http://127.0.0.1:8787/v1/chat/completions \
+  -H @- \
+  -H &quot;Content-Type: application/json&quot; \
+  -H &quot;Idempotency-Key: demo-001-7ef21a&quot; \
+  -H &quot;X-TS-Task: extract_order&quot; \
+  -H &quot;X-TS-Privacy: local_only&quot; \
+  -d &#39;{&quot;model&quot;:&quot;tensorshift/auto&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;Order TS-101 contains one notebook. Total USD 12.50.&quot;}],&quot;max_completion_tokens&quot;:128,&quot;stream&quot;:false}&#39; &lt;&lt;HEADERS
+Authorization: Bearer ${TS_CLIENT_TOKEN:?Set TS_CLIENT_TOKEN first}
+HEADERS
+</code></pre>
+<p>Перший успішний запит має повернути <code>X-Request-ID</code> і відповідь. Повтор із тим самим ключем після завершення повертає тільки статус та ID. Скопіювати отриманий ідентифікатор до <code>tensorshift explain &lt;request_id&gt;</code>, замінивши весь фрагмент у кутових дужках. Перевірити кількість спроб і відсутність нового списання.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#evaluate">Перейти до Експеримент →</a></div></section><section id="evaluate"  hidden><div class="kicker">Посібник &nbsp; / &nbsp; 03</div><h2>Перевірка гіпотези</h2>
+<h3>Два експерименти</h3>
+<p>Перший етап до M08 ізолює вибір моделі за якістю. Другий на R03 перевіряє вигоду прогнозу за однакових надходжень. У першому одиницею порівняння є замовлення, у другому — незалежна серія зі спільною чергою.</p>
+<p>Контрольний набір складається з 500 синтетичних замовлень. У кожній половині є 100 прикладів для збору статистики, 50 для перевірки налаштувань і 100 для фінальної перевірки. Тип замовлення відомий до виклику. Еталонний JSON знає тільки модуль оцінювання.</p>
+<h3>Як вибирати модель</h3>
+<ol>
+<li>Відсіяти кандидатів за дозволами, приватністю, можливостями, станом, часом і максимальною ціною. Застосовувати той самий відсів до повторної спроби.</li>
+<li>За відсутності достатніх даних запускати дозволену B. Якщо базовий маршрут недоступний у такій ситуації, повернути обґрунтовану відмову.</li>
+<li>Для демо взяти 100 контрольних прикладів на модель у кожній групі. Порахувати нижню односторонню 95% межу Вілсона. Це обережна оцінка, яка враховує обсяг вибірки. У нашому прикладі 94 успіхи зі 100 не проходять поріг 0,90, а 95 проходять. <a target="_blank" rel="noopener noreferrer" href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm">Методика NIST</a></li>
+<li>Серед тих, хто пройшов, узяти модель з найменшими витратами калібрування на правильну відповідь з першого разу. За рівності вибирати швидшу за p95, далі за ID. Зафіксувати рішення та версію знімка.</li>
+<li>Після виконання оцінювати всю стратегію за кінцевим результатом запиту. Друга спроба теж коштує грошей. Одна задача може дати максимум один успіх.</li>
+</ol>
+<h3>Приклад для перевірки арифметики</h3>
+<p>Припустімо, A коштує $0.003 за виклик, B — $0.010. На 100 замовленнях A повернула чотири непридатні за форматом відповіді, B — одну. Один випадок спільний. Обидві моделі допущені. Другі виклики дозволені й вкладаються у строк. Решта відповідей правильні.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Порядок</th>
+<th align="right">Спроби</th>
+<th align="right">Підтверджено</th>
+<th align="right">Разом</th>
+<th align="right">За один успіх</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A → B</td>
+<td align="right">100 + 4</td>
+<td align="right">99</td>
+<td align="right">$0.340</td>
+<td align="right">$0.00343</td>
+</tr>
+<tr>
+<td>B → A</td>
+<td align="right">100 + 1</td>
+<td align="right">99</td>
+<td align="right">$1.003</td>
+<td align="right">$0.01013</td>
+</tr>
+</tbody></table></div>
+<p>Це заданий приклад для тесту обліку. У реальному експерименті підраховувати кожну спробу, включно з платними помилками. Ділити суму на число підтверджених успіхів. При нулі успіхів значення не визначене. Якщо ціна невідома, підсумок неповний. Локальні оцінки ресурсів і фактичні платежі показувати окремо.</p>
+<h3>Критерії зміни типової політики</h3>
+<p>Ці пороги — пропозиція для експерименту. Погодити й зафіксувати їх до перегляду фінального набору. Для кожної зі стратегій навести 200 результатів із розбиттям за складністю. Для задач без відповіді зафіксувати явний провал, а відсутню оцінку доставленого результату не прирівнювати до провалу.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Перевірка</th>
+<th>Запропонована умова</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Надійність обліку</td>
+<td>Нуль порушень правил локальності й перевищень установлених лімітів. Усі витрати відомі, усі фінальні результати класифіковані.</td>
+</tr>
+<tr>
+<td>Якість</td>
+<td>Принаймні 90% правильних результатів у кожній групі. Нижня межа парного 95% інтервалу різниці з B за загальною успішністю не нижча за −2 відсоткові пункти.</td>
+</tr>
+<tr>
+<td>Затримка</td>
+<td>p95 загального часу в межах 10 с та не більше 1,20 від p95 базової стратегії. Окремо звітувати про відмови й затримку успішних запитів.</td>
+</tr>
+<tr>
+<td>Вартість</td>
+<td>Серед базових політик, що проходять обмеження, вибрати дешевшу. Верхня межа парного 95% інтервалу для різниці ціни успіху «adaptive мінус ця політика» нижча за нуль. Якщо жодна не проходить, потрібна окрема перевірка.</td>
+</tr>
+<tr>
+<td>Рішення</td>
+<td>За малої вибірки, перетину з нулем, неповного обліку або порушення будь-якої умови лишити перевірену базову політику. При порушенні безпеки зупинити проблемний маршрут.</td>
+</tr>
+</tbody></table></div>
+<p>При кожному повторному формуванні вибірки обирати дешевшу з допущених контрольних стратегій і звіряти різницю з обома. За 200 прикладів можна не отримати переконливої різниці. Показати результат як непевний і наперед запланувати нову вибірку. Імітація не дає дозволу перемикати реальний трафік. Для реальних моделей потрібен новий вимір на відповідному наборі. Після перевірки запустити пасивне порівняння без додаткових викликів, потім обмежений запуск за явним рішенням оператора, з можливістю негайного повернення.</p>
+<h3>Коли прогноз виправдовує зміну маршруту</h3>
+<p>Для R03 заздалегідь зафіксувати модель витрат, частку дозволеного зовнішнього трафіку, пороги пам’яті, якості й часу, кількість серій та спосіб їх порівняння. Взяти свіжий тестовий потік, якщо результати M08 впливали на налаштування. Порівнювати реактивний і прогнозний вибір за однаковою інформацією, крім самого прогнозу. Формувати парні інтервали за незалежними серіями, зберігаючи порядок усередині серії.</p>
+<p>Пропонований критерій R03 повторює межі якості та затримки першого експерименту відносно реактивного маршрутизатора. Верхня межа парного 95% інтервалу різниці вартості вчасного успіху має бути нижчою за нуль. Звітувати за профілем навантаження й на узгодженій суміші. Окремо показати похибку прогнозу й джоулі за сумісних вимірів. За непорівнюваних цін, браку даних, зростання відмов понад погоджену межу чи невизначеної переваги лишити чинну політику.</p>
+<h3>Розрізняти три типи звітів</h3>
+<ul>
+<li><strong>Виконаний експеримент.</strong> Кожна політика справді виконана на тих самих завданнях. Окремо підписати, чи це імітатори, чи реальні моделі.</li>
+<li><strong>Повтор рішення.</strong> З історії можна перевірити, кого вибрала б нова політика, без витрат на API. Результат іншої моделі може лишатися невідомим.</li>
+<li><strong>Оцінка можливого результату.</strong> За парних спостережень можна побудувати сценарій із явними припущеннями. Показати покриття і пропуски. Оцінку не видавати за отриману економію.</li>
+</ul>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#release">Перейти до Реліз і джерела →</a></div></section><section id="release"  hidden><div class="kicker">Посібник &nbsp; / &nbsp; 04</div><h2>Підготовка до публікації</h2>
+<p><strong>Результат v1.0</strong> — перевірена локальна збірка для однієї довіреної робочої області. Необхідно вміти пояснити її обмеження і самостійно повторити демонстрацію. Публікація GitHub, PyPI, відео чи дописів залишається окремим рішенням.</p>
+<h3>Перед кожним завершенням етапу</h3>
+<ul>
+<li>Перевірити основний сценарій і принаймні одну відмову. Переконатися, що новий тест ловить відповідну помилку.</li>
+<li>Записати в <code>STATUS.md</code> версію коду, умови, точну команду, результат, шлях до доказу, обмеження та наступну задачу. Після змін коду повторити пов’язані тести.</li>
+<li>Переглянути різницю змін та переконатися, що у відстежувані файли не потрапили ключі, особисті дані або чужі фрагменти без належного дозволу.</li>
+<li>Для змін обліку, повторів і правил доступу окремо пройти сценарії одночасних запитів та втрати відповіді. Ставити позначку виконання після перевірки.</li>
+</ul>
+<h3>Що показати за 90 секунд</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Час</th>
+<th>Дія</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–15 с</td>
+<td>Відкрити одне замовлення, показати ідентифікатор, суму та відповідь з помилкою на один цент.</td>
+</tr>
+<tr>
+<td>15–35 с</td>
+<td>Показати 78% завантаження прискорювача, чергу, запас пам’яті та прогноз на 5 хвилин.</td>
+</tr>
+<tr>
+<td>35–55 с</td>
+<td>У <code>explain</code> зіставити приватний запит із дозволеним зовнішнім сценарієм на емуляторі. Показати причину вибору.</td>
+</tr>
+<tr>
+<td>55–70 с</td>
+<td>Перейти до завершеного вікна. Показати прогноз, факт, похибку й позначку втручання.</td>
+</tr>
+<tr>
+<td>70–90 с</td>
+<td>Показати результат чотирьох стратегій, ціну та джоулі на успіх, прогалини у вимірах і висновок.</td>
+</tr>
+</tbody></table></div>
+<h3>Коли розширювати систему</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Наступна можливість</th>
+<th>Який доказ виправдає роботу</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Місячний прогноз і бюджет</td>
+<td>Є історія хоча б одного повного періоду, правила часових зон і облік невідомих списань. Порівняти прогноз із простим середнім темпом витрат.</td>
+</tr>
+<tr>
+<td>Потік токенів і TTFT</td>
+<td>Клієнту потрібна рання відповідь. Додати контракт подій, тести скасування і заборону повтору після першого байта.</td>
+</tr>
+<tr>
+<td>Власна модель вибору</td>
+<td>Є достатні парні вимірювання з кількох періодів. Перевірити на наступному періоді проти простих правил. Не навчати на фінальному тесті.</td>
+</tr>
+<tr>
+<td>Повний симулятор інфраструктури</td>
+<td>Перевірено, наскільки модель на R03 відтворює фактичні витрати, простої та час відповіді.</td>
+</tr>
+<tr>
+<td>Автоматичний відкат</td>
+<td>Перевірені ручне повернення та обмежене ввімкнення. Є критерії зупинки, нагляд і контроль частоти перемикань.</td>
+</tr>
+<tr>
+<td>Go, Redis або ClickHouse</td>
+<td>Профілювання показало вузьке місце в процесорі, координації чи запитах. Спершу порівняти з оптимізацією поточної реалізації на тому самому навантаженні.</td>
+</tr>
+<tr>
+<td>Kubernetes і кластер</td>
+<td>Є кілька машин, вимірювана потреба в репліках і відпрацьовані міграції, узгодження лімітів та відкат.</td>
+</tr>
+<tr>
+<td>Інтеграція з Multica</td>
+<td>Стабілізовані API та версії. Зовнішній адаптер передає дозволені запити й повертає ID та звіт, не копіюючи інтерфейс або код Multica.</td>
+</tr>
+</tbody></table></div>
+<h3>Першоджерела для реалізації</h3>
+<ul>
+<li>Для структури пакета і точки входу CLI використати <a target="_blank" rel="noopener noreferrer" href="https://packaging.python.org/en/latest/guides/writing-pyproject-toml/">Python Packaging</a> та <a target="_blank" rel="noopener noreferrer" href="https://docs.astral.sh/uv/guides/projects/">настанову uv</a>.</li>
+<li>Для транзакцій перевірити <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/transaction-iso.html">ізоляцію PostgreSQL</a>, <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/sql-insert.html">INSERT і конфлікти</a> та <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/indexes-multicolumn.html">складені індекси</a>.</li>
+<li>Для телеметрії звіряти <a target="_blank" rel="noopener noreferrer" href="https://github.com/open-telemetry/semantic-conventions-genai">семантику подій GenAI</a> і <a target="_blank" rel="noopener noreferrer" href="https://prometheus.io/docs/practices/naming/">правила іменування Prometheus</a>.</li>
+<li>Для адаптерів звірити <a target="_blank" rel="noopener noreferrer" href="https://docs.ollama.com/api/openai-compatibility">підтримуваний API Ollama</a>. Для порівняння механізмів маршрутизації використати <a target="_blank" rel="noopener noreferrer" href="https://vercel.com/docs/ai-gateway/models-and-providers/provider-options">документацію Vercel AI Gateway</a> та <a target="_blank" rel="noopener noreferrer" href="https://docs.litellm.ai/docs/routing">LiteLLM</a>. Ці сервіси не є залежностями TensorShift.</li>
+</ul>
+<h3>Як застосувати скіли на етапах реалізації</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Етап</th>
+<th>Скіл</th>
+<th>Практичне застосування</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R01, R03</td>
+<td><code>tensorshift-hardware</code></td>
+<td>Відрізнити клас пристрою від розміщення, звірити межі виміру, джоулі та доступність показників.</td>
+</tr>
+<tr>
+<td>R02, R03</td>
+<td><code>tensorshift-forecasting</code></td>
+<td>Звірити прогноз із фактом без витоку майбутніх даних, оцінити точність і вплив втручання.</td>
+</tr>
+<tr>
+<td>R03, M10, M11</td>
+<td><code>tensorshift-routing</code>, <code>tensorshift-evaluation</code>, <code>tensorshift-observability</code></td>
+<td>Пройти від рішення до порівняння серій і діагностики.</td>
+</tr>
+<tr>
+<td>M02, M11</td>
+<td><code>supabase-postgres-best-practices</code></td>
+<td>Перевірити короткі транзакції, порядок блокувань, індекси для запитів і плани виконання. Використовувати зі звичайним PostgreSQL.</td>
+</tr>
+<tr>
+<td>M03, M05, M09</td>
+<td><code>ai-gateway</code></td>
+<td>Звірити підходи до каталогу моделей, дозволених провайдерів, обмежень і спостережуваності. Не додавати зовнішню залежність для імітацій.</td>
+</tr>
+<tr>
+<td>M04, M08, M10</td>
+<td><code>data-visualization</code></td>
+<td>Розділити вимірювання, оцінки й пропуски. Показати розмір вибірки, одиниці, час оновлення та послідовність діагностики.</td>
+</tr>
+<tr>
+<td>M10, M11</td>
+<td><code>frontend-testing-debugging</code></td>
+<td>Перевірити реальний інтерфейс у браузері, записати кроки, стан до і після, обмеження та помилки консолі.</td>
+</tr>
+</tbody></table></div>
+<p>Коли потрібного скіла немає в поточному середовищі, відповідну перевірку можна виконати за наведеним критерієм і першоджерелом.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#analysis">Перейти до Аналоги й джерела →</a></div></section><section id="analysis"  hidden><div class="kicker">Посібник &nbsp; / &nbsp; 05</div><h1>TensorShift · Перевірка чотирьох ідей</h1>
+<p><strong>28 грудня 2026 року · AI Infrastructure &amp; ML Systems</strong></p>
+<p>Усі чотири напрями мають публічні аналоги. Найточніше збігається розрахунок «купити GPU, орендувати сервер чи платити за API». Найцікавіше для власного експерименту — вибір між локальною машиною та зовнішнім API до настання перевантаження з подальшим зіставленням прогнозу й факту.</p>
+<h2>Як перевіряли</h2>
+<p>Перевірка охоплює публічні наукові результати, документацію розробників та вибрані фрагменти коду. У посиланнях на код зафіксовано переглянуті ревізії. Системи не розгорталися на спільному стенді. Авторські твердження про швидкість чи розмір економії не перевірялися. Пошук не дозволяє довести відсутність іншого рішення, особливо серед закритих продуктів.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Функція</th>
+<th>Що вже існує</th>
+<th>Що саме залишилося непідтвердженим</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Прогнозування</td>
+<td>Прогноз трафіку, розподіл роботи, оцінка піку пам’яті, планування витрат</td>
+<td>Один механізм узгоджує час до вичерпання пам’яті, прогноз загальних витрат і завчасне перемикання між локальними моделями та API.</td>
+</tr>
+<tr>
+<td>2. Вибір обладнання</td>
+<td>Маршрутизація за енергією, швидкістю, ціною і якістю. Є вимірювання на Mac та NVIDIA.</td>
+<td>Усі чотири типи виконання в одному порівнянні з перевіреною якістю, зіставними межами вимірювання енергії та реальними тарифами.</td>
+</tr>
+<tr>
+<td>3. Симуляція інфраструктури</td>
+<td>Прямі аналоги економічного порівняння трьох варіантів. Є симуляція за записаним трафіком.</td>
+<td>Наскільки точно планування передбачить фактичну собівартість правильних відповідей у конкретному навантаженні TensorShift.</td>
+</tr>
+<tr>
+<td>4. Автоматична оптимізація</td>
+<td>Рекомендації, оцінювання кандидатів, порівняння, контрольоване ввімкнення й автоматичне повернення попередньої версії</td>
+<td>Повністю автономний вибір і розгортання на підставі однієї симуляції без участі оператора та реального тесту. Для першої версії я б зберіг підтвердження людиною.</td>
+</tr>
+</tbody></table></div>
+<h2>1. Прогнозування навантаження, пам’яті й витрат</h2>
+<ul>
+<li><strong>Масштабування.</strong> NVIDIA Dynamo може поєднувати планування потужності за прогнозом трафіку та реакцію на поточне навантаження. Маршрутизатор окремо враховує доступний кеш та очікуване навантаження виконавців. Внутрішня оцінка навантаження не вимірюється у грошах. <a target="_blank" rel="noopener noreferrer" href="https://docs.nvidia.com/dynamo/knowledge-base/modular-components/planner/choose-a-planner-mode">Dynamo Planner</a>, <a target="_blank" rel="noopener noreferrer" href="https://docs.nvidia.com/dynamo/knowledge-base/modular-components/router/routing-concepts">Dynamo Router</a>.</li>
+<li><strong>Прогноз і маршрутизація.</strong> SageServe використовує прогноз попиту для спільного вибору датацентру, кількості GPU і розміщення моделей. Автори описують реальні запуски й симуляції та надають матеріали дослідження. <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2502.14617">Стаття</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/shashwatj07/SageServe">код і траси</a>.</li>
+<li><strong>Дефіцит пам’яті.</strong> Past-Future Scheduler оцінює майбутній пік пам’яті для групи запитів. У коді LightLLM видно, як оцінка піку токенів впливає на допуск нової роботи. <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2507.10150">Дослідження</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/ModelTC/lightllm/blob/e4b007d6408403d6409a3997c5d06d09ace8ea9c/lightllm/server/router/req_queue/chunked_prefill/impl.py#L20-L44">код черги</a>.</li>
+<li><strong>Ціна.</strong> RouteBalance враховує навантаження виконавців, ціну, якість і затримку в одному рішенні. Калькулятор LiteLLM оцінює майбутній рахунок за заданим обсягом трафіку. Це різні горизонти прийняття рішень. <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2606.17949">RouteBalance</a>, <a target="_blank" rel="noopener noreferrer" href="https://docs.litellm.ai/docs/proxy/pricing_calculator">LiteLLM</a>.</li>
+</ul>
+<h2>2. Apple Silicon, NVIDIA, CPU та API</h2>
+<ul>
+<li><strong>Дослідницький аналог.</strong> CEMA-Router оптимізує розподіл пакетів запитів за якістю, ціною, енергією і тривалістю. На реальному стенді автори задали однакову нульову зовнішню ціну, а спожиту енергію оцінили за профілем потужності й розрахунковим часом. Різні тарифи перевірялися в симуляції. <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2610.26171#page=7">Препринт, методика на с. 7</a>.</li>
+<li><strong>Код маршрутизації.</strong> Cognitora заявляє підтримку MLX і серверів прискореного виконання. Оцінка вузла в коді враховує вати, чергу, кеш та місткість. Вати характеризують потужність у певний момент. Щоб дізнатися енергію на запит, потрібні також тривалість і спосіб розподілу споживання між паралельними запитами. <a target="_blank" rel="noopener noreferrer" href="https://github.com/antonellof/cognitora-inference">Репозиторій</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/antonellof/cognitora-inference/blob/c876a9cf71988fedd035dd925b2fd2c29a32b5d1/rust/services/cgn-router/src/routing/score.rs#L37-L65">формула оцінки</a>.</li>
+<li><strong>Вимірювання.</strong> Async Energy уже пропонує тест джоулів на правильну відповідь. Автори вказують різні межі вимірювання для Apple Silicon і NVIDIA. Тому просте зіставлення повного показника Mac із показником лише GPU на ПК може спотворити результат. <a target="_blank" rel="noopener noreferrer" href="https://async.energy/bench/">Опис тесту</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/boringbots/async-energy-controller">реалізація та обмеження</a>.</li>
+<li><strong>Локальне й хмарне виконання.</strong> Carbon-Aware Routing досліджує розподіл запитів між периферійними й хмарними моделями з урахуванням викидів. Це окремий приклад гібридної маршрутизації. <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2609.13559">Препринт</a>.</li>
+</ul>
+<p>У TensorShift варто розділяти фактично виміряні джоулі, оцінки за профілем та відсутні дані. Невідоме енергоспоживання API залишати порожнім. Не надавати такому маршруту перевагу через уявний нуль. Якщо заявлено жорсткий ліміт енергії, потрібна підтверджена верхня межа.</p>
+<h2>3. Купівля обладнання, оренда чи API</h2>
+<ul>
+<li><strong>Прямий економічний аналог.</strong> У llm-inference-cost є окремі функції для тарифу за токени, помісячної оренди з урахуванням завантаження й накладних витрат та амортизації власного сервера з електроенергією. Пропускну здатність і використання задають на вході. <a target="_blank" rel="noopener noreferrer" href="https://github.com/Pluenet-Killian/llm-inference-cost/blob/d8155b0d80617c40255cbb5631185daddfd05f85/calc.js#L18-L66">Код розрахунку</a>.</li>
+<li><strong>Планування під заданий попит.</strong> AI Infrastructure Planner порівнює власний майданчик, інфраструктуру AWS і тариф за токени. Розрізняє піковий попит і обсяг роботи за графіком. <a target="_blank" rel="noopener noreferrer" href="https://www.ai-infrastructure-planner.com/help">Посібник</a>.</li>
+<li><strong>Симуляція трафіку.</strong> NVIDIA AISimulate дозволяє відтворювати записи запитів без розгортання кластера, змінювати топологію, параметри масштабування і затримку запуску нових виконавців. <a target="_blank" rel="noopener noreferrer" href="https://docs.nvidia.com/dynamo/knowledge-base/modular-components/planner/aisimulate-planner-replay">Документація</a>.</li>
+</ul>
+<p>Для змістовного порівняння задати однакові вимоги до правильності й часу відповіді, врахувати простої та повтори. Для наявного пристрою і майбутньої покупки окремо вказати додаткові витрати та повну вартість володіння. Поріг окупності подавати діапазоном за різного попиту.</p>
+<h2>4. Рекомендація, порівняння та відкат</h2>
+<ul>
+<li><strong>Налаштування серверів.</strong> InferCrane пропонує конфігурації, може звузити вибір за допомогою AIConfigurator, вимагає вимірювань і має механізм повернення попередньої версії після невдалого запуску. <a target="_blank" rel="noopener noreferrer" href="https://github.com/infercrane/infercrane/blob/main/docs/features/optimization.mdx">Вибір кандидатів</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/infercrane/infercrane/blob/main/docs/features/release-guard.md">порядок перевірки</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/infercrane/infercrane/blob/f0c263469744c67a15f5d939870d3ddd0c2db420/internal/workflows/cloud.go#L1167-L1200">код відкату</a>.</li>
+<li><strong>Зміни маршрутів.</strong> Arbr дає рекомендації, перевіряє на збережених запитах, підтримує запуск на частині трафіку та автоматичне повернення. Для розширення запуску потрібна людина. У коді повторної перевірки є реальне звернення до провайдера й облік його вартості. <a target="_blank" rel="noopener noreferrer" href="https://github.com/project-arbr/arbr-control-plane/blob/91f03a92a49f4d3159bc68550b4d64c30d9701bd/README.md#L571-L586">Обмеження</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/project-arbr/arbr-control-plane/blob/91f03a92a49f4d3159bc68550b4d64c30d9701bd/server/src/eval/replay.js#L150-L191">повторні виклики</a>, <a target="_blank" rel="noopener noreferrer" href="https://github.com/project-arbr/arbr-control-plane/blob/91f03a92a49f4d3159bc68550b4d64c30d9701bd/server/src/routing/canaryMonitor.js#L22-L104">моніторинг і відкат</a>.</li>
+<li><strong>Повтор рішення без текстів.</strong> RouteForge описує офлайн-перевірку нової політики на метаданих минулого трафіку, включно з оцінкою змін вартості та завантаження. Це обмежує новизну самої ідеї симулятора маршрутів. <a target="_blank" rel="noopener noreferrer" href="https://github.com/mani-mal/routeForge">Опис RouteForge</a>.</li>
+</ul>
+<h2>Експеримент, який я рекомендую для TensorShift</h2>
+<p><strong>Гіпотеза.</strong> За нерівномірного навантаження прогноз на 5 хвилин дає змогу зменшити вартість одного правильного й своєчасного результату порівняно з маршрутизатором, який реагує лише на поточну чергу. Це перевірюване припущення. Саму метрику вартості підтвердженого успіху вже застосовували в <a target="_blank" rel="noopener noreferrer" href="https://tetrate.io/blog/smart-routing-benchmark-agent-cost">експерименті Tetrate</a>.</p>
+<ol>
+<li>Зберегти початкові 500 синтетичних замовлень та закриту тестову частину з плану. Додати нову незалежну серію, якщо фінальні відповіді вже переглядали для налаштування.</li>
+<li>Змоделювати рівний потік, короткий пік і тривале перевантаження на одних і тих самих завданнях. Для кожної стратегії відтворити ті самі моменти надходження. На кожному кроці дозволяти політиці лише інформацію, уже доступну до цього моменту.</li>
+<li>Порівняти локальне виконання, лише API, реакцію на чергу та завчасний вибір за прогнозом. Для приватного трафіку зовнішні маршрути заборонити в усіх стратегіях. Якщо API імітується, підписати результати як симуляцію.</li>
+<li>Заміряти частку правильних відповідей до дедлайну, p95 затримки, гроші на успіх із вартістю всіх спроб, помилку прогнозу витрат та частку хибних попереджень. Для локальних запусків окремо навести джоулі на успіх і межі вимірювання. Зафіксувати відмови окремо, щоб їх не можна було видати за економію.</li>
+<li>Спершу порівняти рішення без повторних звернень до моделей. Якщо для іншої моделі немає спостережень, позначити результат невідомим. Потім окремо прогнати допустимі політики на контрольних даних, звірити прогноз із фактом та опублікувати похибку. Для реальних платних викликів заздалегідь встановити ліміт.</li>
+<li>Залишити простішу політику, якщо перевагу прогнозу не доведено за погоджених меж якості й затримки. Зберегти негативний результат поряд із тестами та інструкцією відтворення.</li>
+</ol>
+<p><strong>Межі висновку.</strong> У поточній редакції плану цей експеримент розподілено між R01, R02 і R03 після M09. Дослідження конкурентів слугує вихідною мотивацією. Поки немає порівняння з аналогами на однаковому навантаженні, для портфоліо коректно описувати власну реалізацію, метод вимірювання й експеримент. Підстав називати підхід першим у світі немає.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#contract">Перейти до API & CLI →</a></div></section><section id="contract" lang="en" hidden><div class="kicker">Technical notes · EN &nbsp; / &nbsp; 01</div><h1>TensorShift API and CLI contract</h1>
+<p>This appendix specifies the proposed v1 interface. The planned v1 service supports one local workspace through Python and FastAPI at <code>http://127.0.0.1:8787</code>. PostgreSQL holds request state, attempts and outcomes. The offline demo requires no external provider accounts.</p>
+<h2>Local access</h2>
+<p>Bind to loopback only. Generate separate client and verifier tokens during local setup. Supply secrets through the process environment or a local secret manager. Never pass them as CLI arguments. Use <code>Authorization: Bearer &lt;token&gt;</code> on every endpoint except the two health probes. Reject missing or invalid credentials with HTTP 401 and the wrong role with 403. The client can submit requests, inspect their metadata and read metrics. Only the trusted verifier can submit outcomes.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Endpoint</th>
+<th>Contract</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>GET /healthz</code></td>
+<td>HTTP 200 with <code>{&quot;status&quot;:&quot;ok&quot;}</code> while the process can respond.</td>
+</tr>
+<tr>
+<td><code>GET /readyz</code></td>
+<td>HTTP 200 when PostgreSQL, migrations, policy and at least one permitted adapter are ready. Otherwise 503 with a short reason code. Never run billable probes.</td>
+</tr>
+<tr>
+<td><code>GET /metrics</code></td>
+<td>Prometheus text for request and attempt counts, duration histograms, failures and spend. Keep IDs, message text and credentials out of metric labels.</td>
+</tr>
+<tr>
+<td><code>GET /v1/requests/{request_id}</code></td>
+<td>Return the authorized request record and ordered attempts. Return 404 for an unknown ID.</td>
+</tr>
+</tbody></table></div>
+<h2>Submit a text request</h2>
+<p><code>POST /v1/chat/completions</code> accepts a narrow OpenAI-style JSON shape. Its only model alias is <code>tensorshift/auto</code>. The server chooses a routing policy. The client cannot force a provider.</p>
+<pre><code class="language-http">POST /v1/chat/completions HTTP/1.1
+Host: 127.0.0.1:8787
+Content-Type: application/json
+Authorization: Bearer &lt;client-token&gt;
+Idempotency-Key: demo-001-7ef21a
+X-TS-Task: extract_order
+X-TS-Privacy: local_only
+</code></pre>
+<pre><code class="language-json">{
+  &quot;model&quot;: &quot;tensorshift/auto&quot;,
+  &quot;messages&quot;: [
+    {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Order TS-101 contains one notebook. Total USD 12.50.&quot;}
+  ],
+  &quot;max_completion_tokens&quot;: 128,
+  &quot;stream&quot;: false
+}
+</code></pre>
+<p>Require a nonempty array of text messages with roles <code>system</code>, <code>user</code> or <code>assistant</code>. Require a final user message. Accept either <code>max_tokens</code> or <code>max_completion_tokens</code> as a positive integer within the configured limit. Normalize both names to <code>max_completion_tokens</code> and reject simultaneous use. If omitted, use the configured default. Reject unknown fields and unsupported options with 422 before dispatch.</p>
+<p>Require <code>X-TS-Task</code> to be <code>extract_order</code> or <code>chat</code>. The extraction schema requires exactly a nonempty string <code>order_id</code>, a nonnegative integer <code>total_cents</code> and a three-letter uppercase <code>currency</code>. A valid shape cannot establish that the amounts are correct. Only the offline evaluator holds expected values. For fixtures the harness knows the item count. When enabling the real adapter, classify supported order inputs on the server with the same versioned parser used in calibration. Count explicitly formatted ITEM records in the final user message only after confirming the supported order grammar. Reject ambiguous classifications, ignore client-supplied difficulty labels and default to an eligible fixed baseline for unknown strata. Keep the parser version in the policy snapshot. Generic chat has no automatic correctness score.</p>
+<p>The server defaults to <code>local_only</code>. An omitted privacy header inherits server policy. <code>X-TS-Privacy: local_only</code> excludes every external route. <code>allowed</code> permits approved external routes only when the operator has explicitly enabled them. Resolve the stricter policy before considering cost, and enforce it again on fallback. Reject unknown privacy values.</p>
+<h3>Successful delivery</h3>
+<p>Return HTTP 200 with <code>X-Request-ID: req_b50d9c71-5114-4c50-a274-a8360b538fe4</code> and one choice. The example uses synthetic usage.</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;req_b50d9c71-5114-4c50-a274-a8360b538fe4&quot;,
+  &quot;object&quot;: &quot;chat.completion&quot;,
+  &quot;model&quot;: &quot;tensorshift/auto&quot;,
+  &quot;choices&quot;: [{
+    &quot;index&quot;: 0,
+    &quot;message&quot;: {
+      &quot;role&quot;: &quot;assistant&quot;,
+      &quot;content&quot;: &quot;{\&quot;order_id\&quot;:\&quot;TS-101\&quot;,\&quot;total_cents\&quot;:1250,\&quot;currency\&quot;:\&quot;USD\&quot;}&quot;
+    },
+    &quot;finish_reason&quot;: &quot;stop&quot;
+  }],
+  &quot;usage&quot;: {&quot;prompt_tokens&quot;: 24, &quot;completion_tokens&quot;: 19, &quot;total_tokens&quot;: 43}
+}
+</code></pre>
+<p>Usage describes the delivered attempt. Inspect the request record for the full cost across attempts. Return a request ID on errors too. Prefix request and attempt UUIDs with <code>req_</code> and <code>att_</code> on the wire.</p>
+<h3>Duplicate submissions and persistence</h3>
+<p>Require an opaque <code>Idempotency-Key</code> per logical request. Atomically claim its workspace-scoped digest in PostgreSQL before calling a model. Compare a keyed fingerprint of normalized client inputs and routing headers on reuse. Exclude mutable server defaults. A changed payload returns 409. Concurrent matching duplicates receive 202 while active. Completed duplicates receive 200 with status metadata only, for example <code>{&quot;request_id&quot;:&quot;req_b50d9c71-5114-4c50-a274-a8360b538fe4&quot;,&quot;status&quot;:&quot;succeeded&quot;}</code>. Return the original request ID. Preserve deduplication records across restarts for at least seven days. Never dispatch a duplicate during retention. A previously used key can trigger fresh work after its record expires.</p>
+<p>Do not persist prompts, model output, raw keys or provider error bodies in logs, traces or storage by default. Persist a dispatch marker before sending each attempt. A process crash after that marker can leave the outcome unknown. Surface the uncertainty for inspection and suppress automatic resubmission.</p>
+<h2>Attempt limits and failures</h2>
+<p>Use at most two model calls per request, including the first. Disable automatic retries in provider clients. The demo allows ten seconds overall, five seconds per call and 20,000,000 USD nanodollars per request. Each simulated call to <code>mock-a</code> costs 3,000,000 and <code>mock-b</code> costs 10,000,000. Reserve enough time and budget before each dispatch. Count rejected outputs toward spend.</p>
+<p>One alternative may run after a confirmed pre-dispatch failure or a locally detected schema mismatch in a complete buffered response. Never switch after emitting output, receiving a semantic verdict or encountering an ambiguous failure such as a timeout after dispatch. Mark uncertain spend as <code>null</code> pending reconciliation. Never substitute zero.</p>
+<pre><code class="language-json">{
+  &quot;request_id&quot;: &quot;req_7f20e6ce-8c3d-4c8f-b9f1-3643b7c88d86&quot;,
+  &quot;error&quot;: {&quot;code&quot;: &quot;outcome_unknown&quot;, &quot;message&quot;: &quot;Delivery to the provider could not be confirmed.&quot;}
+}
+</code></pre>
+<p>Use 504 for an expired deadline, 503 for no eligible route, 429 for exhausted budget and 502 for unusable provider output after available attempts. Do not retry an uncertain call under a new key automatically.</p>
+<h3>Compatibility boundary</h3>
+<p>V1 buffers replies and defaults to <code>stream: false</code>. Reject <code>stream: true</code>, tools, function calls, side effects, multimodal inputs, multiple choices and provider-specific extensions. The Responses API and full SDK compatibility are outside scope. If server-sent events arrive later, commit to one route before sending the first event. On interruption, terminate the stream, record partial delivery and suppress fallback. Cancellation cannot guarantee a provider stopped billing.</p>
+<h2>Verification and explanations</h2>
+<p>Each request record carries <code>request_id</code>, status, task, effective privacy, <code>policy_version</code>, <code>price_version</code>, <code>dataset_version</code>, <code>validator_version</code>, aggregate <code>cost_nusd</code> and outcome. Each attempt adds <code>attempt_id</code>, <code>model_revision</code>, reason code, elapsed milliseconds, usage, schema result and <code>cost_nusd</code>. Use integer USD nanodollars throughout. Mark unavailable measurements and inapplicable versions as <code>null</code>.</p>
+<p>The verifier sends <code>POST /v1/outcomes</code> after delivery. Allow only <code>pass</code> or <code>fail</code> as a verdict. Return 200 on acceptance, 404 for a missing request and 422 for invalid fields. Match the delivered attempt and registered versions. Reject conflicts with 409. Identical repeated verdicts return 200 without double counting. Keep unverified results separate from failures.</p>
+<pre><code class="language-json">{
+  &quot;request_id&quot;: &quot;req_b50d9c71-5114-4c50-a274-a8360b538fe4&quot;,
+  &quot;attempt_id&quot;: &quot;att_1bb368ca-fc85-4fcf-b5e2-d82df2815dde&quot;,
+  &quot;dataset_version&quot;: &quot;orders-v1&quot;,
+  &quot;validator_version&quot;: &quot;exact-v1&quot;,
+  &quot;verdict&quot;: &quot;pass&quot;
+}
+</code></pre>
+<h2>Command-line workflow</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Expected behavior</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>tensorshift doctor</code></td>
+<td>Check local configuration, database, migrations, port and adapter readiness. Redact secrets and exit nonzero on blockers.</td>
+</tr>
+<tr>
+<td><code>tensorshift serve</code></td>
+<td>Start the loopback API. Default to the fixed policy using <code>mock-b</code>.</td>
+</tr>
+<tr>
+<td><code>tensorshift demo</code></td>
+<td>Run synthetic orders offline through both mocks. Print request IDs and separate simulated spend from real spend.</td>
+</tr>
+<tr>
+<td><code>tensorshift explain &lt;request_id&gt;</code></td>
+<td>Display candidate exclusions, selection reasons, attempts, budget and verification status.</td>
+</tr>
+<tr>
+<td><code>tensorshift bench</code></td>
+<td>Compare fixed, cheapest and adaptive policies on the same held-out cases. Report total cost per verified success, success rate, p95 latency and sample counts.</td>
+</tr>
+<tr>
+<td><code>tensorshift replay</code></td>
+<td>Re-evaluate policy choices against recorded synthetic fixtures offline. Mark missing candidate observations unknown. Never infer alternative outcomes from the selected route alone.</td>
+</tr>
+</tbody></table></div>
+<p>Return exit code 0 on success, 1 for an operational failure and 2 for invalid arguments. Add Ollama after the mock workflow passes. Enable an optional OpenAI-compatible provider separately. Keep real requests out of offline fixtures.</p>
+<h2>Research extensions after M09</h2>
+<p>Use <code>docs/predictive.md</code> for the separate R01–R03 workload protocol. Keep the v1 submission shape, buffered response and role checks. A client cannot set hardware class, device utilization, predicted load, forecast thresholds, route, price, URL or the active policy. Keep <code>tensorshift/auto</code> as the only model alias. A server-owned GPU on another host is external under <code>local_only</code>. Apply the same rule to the logical destination of an emulator.</p>
+<p>Extend the protected request detail and <code>explain</code> with a versioned resource snapshot reference, execution class, placement, observation age, forecast ID and issue time, horizon, estimated queue, headroom and spend, served route, optional shadow proposal and decision reasons. Show later matched observations separately. Mark pending, intervened, missing and stale data explicitly. Show energy source, scope, coverage and joules where known. Keep addresses, unique machine identifiers and raw payloads out of responses. Older records may have no forecast.</p>
+<p>The planned <code>tensorshift bench --suite predictive</code> runs the isolated four-arm workload experiment on test profiles. Default <code>bench</code> retains the M08 study. Use <code>tensorshift replay</code> on saved synthetic traces for decision reproduction only. Validation and reports must distinguish simulated external targets from measurements on real endpoints. No new public endpoint or model probe is required.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#routing">Перейти до Routing & evaluation →</a></div></section><section id="routing" lang="en" hidden><div class="kicker">Technical notes · EN &nbsp; / &nbsp; 02</div><h1>TensorShift routing and evaluation</h1>
+<p>This appendix specifies a testable first policy for the <code>tensorshift</code> package and CLI. Its decisions depend on observed task quality and request constraints. Start with two mock backends. Add Ollama and an optional OpenAI-compatible endpoint only after the mock experiment reproduces from a clean checkout. All values below are proposed experiment settings or arithmetic fixtures.</p>
+<h2>What counts as a successful order</h2>
+<p>Generate 500 synthetic orders with a fixed seed and a versioned generator. Use two equally sized strata, single-item and multi-item. Each has 100 calibration, 50 validation and 100 held-out test cases. Keep variants of an order in one partition, reject duplicate inputs across partitions and freeze the split manifest. Trusted request metadata supplies the stratum before dispatch. The router and model never see expected answers.</p>
+<p>The evaluator checks each response in order.</p>
+<ol>
+<li><strong>Delivery.</strong> Require a complete response before the deadline. Record timeouts, transport failures and provider errors separately.</li>
+<li><strong>Schema.</strong> Parse exactly one JSON object. Reject duplicate keys, extra fields, missing fields and incorrect types. Require a nonempty string <code>order_id</code>, a nonnegative integer <code>total_cents</code> excluding booleans, and a three-letter uppercase string <code>currency</code>.</li>
+<li><strong>Meaning.</strong> Compare all three fields to the generator&#39;s hidden answer. A valid object containing 1499 instead of 1599 fails this check even with HTTP 200.</li>
+</ol>
+<p>Only a timely, correct final answer earns one verified success per <code>request_id</code>. Record every backend invocation under a distinct <code>attempt_id</code>. Store the winning attempt when known. A late label attaches to that attempt once, even if delivered twice. Unknown outcomes stay unverified. Report label coverage and keep incomplete cohorts out of policy updates. Never use a hidden answer to trigger another call.</p>
+<h2>How a request gets routed</h2>
+<p>Build an immutable calibration snapshot by calling each backend once per calibration case with fallback disabled. Include all first-attempt failures. Group by stratum, backend, <code>model_revision</code>, input parser version, prompt template, decoding settings, <code>dataset_version</code> and <code>validator_version</code>. Pin <code>price_version</code> and the currency basis. Refresh the snapshot through a new paired run when model behavior or validation changes. A price update can revalue recorded usage if complete. Publish a new <code>policy_version</code> for every promoted snapshot or rule change.</p>
+<p><strong>Hard filters apply to every strategy.</strong> Remove candidates that violate data locality or permissions, lack the required capability or context capacity, are unavailable, or exceed the remaining time or cost allowance. Reserve the maximum charge before dispatch using bounded input and output sizes. Treat unknown upper bounds as ineligible under a hard cap. Return a reason when no candidate qualifies. A local-only job must stay local even during an outage.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>Primary selection</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>fixed</code></td>
+<td>Use the configured baseline, initially <code>mock-b</code>. If blocked, abstain and record the reason.</td>
+</tr>
+<tr>
+<td><code>cheapest</code></td>
+<td>Minimize the quoted price for the request at a common output allowance. Resolve ties by backend ID.</td>
+</tr>
+<tr>
+<td><code>adaptive</code></td>
+<td>Screen for reliability, then minimize calibration spend per verified first-attempt success. Break ties by lower p95 latency, then backend ID.</td>
+</tr>
+</tbody></table></div>
+<p>For <code>adaptive</code>, require 100 distinct matched calibration cases per candidate and stratum. With sparse evidence or an unknown stratum, use the fixed baseline if it clears the hard filters. Otherwise abstain. A backend with sufficient evidence of poor quality cannot reenter through the cold-start rule.</p>
+<p>For each calibrated candidate let <code>n</code> count all cases and <code>p</code> equal verified successes divided by <code>n</code>. Require the one-sided 95% Wilson lower bound to reach 0.90. Use full precision for comparisons. This is a conservative screening heuristic for the synthetic population. Correlated cases, tuning and live workload changes limit what it says about future reliability. <a target="_blank" rel="noopener noreferrer" href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm">NIST describes the Wilson interval and one-sided bounds.</a></p>
+<pre><code class="language-text">z = 1.6448536269514722
+lower = (p + z²/(2n) − z × sqrt((p(1−p) + z²/(4n))/n)) / (1 + z²/n)
+</code></pre>
+<p>In the single-item calibration fixture, <code>mock-a</code> passes 96/100 and <code>mock-b</code> passes 99/100. Lower bounds round to 0.9138 and 0.9564. At $0.003 and $0.010 per call respectively, scores are $0.300/96 and $1.000/99. Both qualify and A wins. At 94/100 in a different stratum, A misses the floor and B wins if eligible.</p>
+<h2>Failures and accounting</h2>
+<p>Allow two total calls to distinct backends. Disable automatic provider and SDK retries. Mock defaults are a 10-second shared deadline, up to 5 seconds per call and $0.020 per job. Before any client output, allow one alternate only on a confirmed pre-dispatch failure or a schema mismatch in a complete buffered response. Recheck hard filters, reservations and applicable quality rules. Stop on ambiguous delivery, a post-dispatch timeout, cancellation, invalid input, authorization errors or any emitted output. No alternate is available during adaptive cold start. Keep unsettled charges reserved until reconciled.</p>
+<p>Report verified successes divided by <strong>all submitted jobs</strong> on fully labeled experiments, including rejected jobs and final failures in the denominator. Report p95 end-to-end time from admission to terminal state across all jobs using nearest rank. Show rejections, fallback frequency and successful-job p95 separately.</p>
+<pre><code class="language-text">cost per accepted task = sum(charges across all attempts) / verified successful jobs
+</code></pre>
+<p>Use integer USD nanodollars for stored charges. Include failed calls and fallbacks. Zero successes makes the ratio undefined. Unknown billing makes it incomplete. Separate quoted estimates, observed provider charges and modeled local compute costs. Publish local runtime alongside the cost assumptions.</p>
+<p><strong>Accounting fixture.</strong> On a separate 100-order mock test slice, suppose A fails schema validation four times, B once, with one failure in common. Assume both qualify, all failures occur before client output and each retry fits the limits. A-first uses 104 calls, accepts 99 and costs $0.340/99 ≈ $0.00343 per success. B-first uses 101 calls, accepts 99 and costs $1.003/99 ≈ $0.01013. These numbers test arithmetic only.</p>
+<h2>Backtest, shadow and release</h2>
+<p>Use <code>tensorshift bench</code> to collect paired observations with identical cases, settings and caps. Counterbalance endpoint order and log the seed. Tune on validation, freeze the policy, then open the test set once. Every strategy gets the same cases and failure rules. Compare by stratum and overall. Record sample counts, paired differences and the full cost of collecting evidence separately from policy costs.</p>
+<p><code>tensorshift replay</code> makes no network calls. Reconstruct decisions from timestamps, versioned snapshots, synthetic case metadata, eligibility and recorded attempt events. With paired observations, label alternative paths as counterfactual estimates. A direct call cannot establish how that endpoint would behave after another provider returned invalid JSON. Missing observations remain unknown. Report replay coverage. Never claim savings from simulated or unobserved outcomes. For measured comparisons run each frozen strategy independently on the same held-out inputs, alternating execution order and recording actual fallback paths.</p>
+<p>In shadow mode, log the proposed route while the baseline serves the request. Make no extra calls by default. Inspect disagreements and constraint violations with <code>tensorshift explain &lt;request_id&gt;</code>, which prints version IDs, eligibility reasons, bounds, scores, attempts and final verification state without prompt contents. Promote manually to limited traffic only after paired validation and held-out verification meet predeclared quality, latency and budget thresholds. Revert to the previous snapshot on regression. Keep hard filters active during rollback.</p>
+<h2>Named acceptance tests</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Required observation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>wrong_total_http_200</code></td>
+<td>Schema passes, semantic check fails, no hidden-label retry.</td>
+</tr>
+<tr>
+<td><code>cold_start_99</code></td>
+<td>At 99 matched cases use eligible B. A prohibited B yields abstention.</td>
+</tr>
+<tr>
+<td><code>wilson_boundary</code></td>
+<td>At 100 cases, 94 successes fail the screen and 95 pass.</td>
+</tr>
+<tr>
+<td><code>fallback_accounting</code></td>
+<td>The fixture reproduces both totals including the double failure.</td>
+</tr>
+<tr>
+<td><code>no_switch_after_output</code></td>
+<td>A disconnect after the first client byte creates no second call.</td>
+</tr>
+<tr>
+<td><code>ambiguous_timeout</code></td>
+<td>A timeout after dispatch preserves the hold and never switches.</td>
+</tr>
+<tr>
+<td><code>replay_gap</code></td>
+<td>Missing alternate observations produce unknown outcomes and no savings claim.</td>
+</tr>
+<tr>
+<td><code>duplicate_label</code></td>
+<td>Replayed feedback never increases the success count.</td>
+</tr>
+<tr>
+<td><code>shadow_is_passive</code></td>
+<td>Shadow scoring adds zero backend calls and leaves the served result unchanged.</td>
+</tr>
+</tbody></table></div>
+<h2>Predictive extension after M09</h2>
+<p>The fixed, cheapest and adaptive policies above form the original M08 benchmark. Keep its artifacts and baseline unchanged. Use <code>docs/predictive.md</code> for an additional workload comparison with local, API-only, reactive and predictive arms. Only the last arm can use the five-minute forecast. Measure hardware and quality at the correct model and runtime revision. Do not mix the two experiment denominators.</p>
+<p>Keep the decision function pure. Feed it immutable pre-decision resource features and optional forecasts. Do not give it sensor readers, future schedules, test labels or post-decision measurements. Recheck present eligibility and reserve outside scoring. A stale prediction selects the eligible reactive path. A predicted breach can change where new work goes without authorizing another attempt.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Additional acceptance case</th>
+<th>Required observation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>private_remote_gpu</code></td>
+<td>External GPU and API remain excluded at 78% utilization and under projected overload.</td>
+</tr>
+<tr>
+<td><code>shared_meter</code></td>
+<td>Concurrent jobs count one measured interval, including failed work.</td>
+</tr>
+<tr>
+<td><code>unknown_energy_limit</code></td>
+<td>An unknown upper bound cannot satisfy a hard energy cap.</td>
+</tr>
+<tr>
+<td><code>late_sample</code></td>
+<td>A sample arriving after issue time cannot change the prior forecast.</td>
+</tr>
+<tr>
+<td><code>intervened_window</code></td>
+<td>Realized costs remain counted while a changed load is flagged separately for accuracy.</td>
+</tr>
+<tr>
+<td><code>stale_reactive</code></td>
+<td>With a stale forecast and valid current measurements the same eligible reactive decision is returned.</td>
+</tr>
+<tr>
+<td><code>paired_arrivals</code></td>
+<td>Four arms receive each of three identical offered traces per repeat with isolated state.</td>
+</tr>
+</tbody></table></div>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#predictive">Перейти до Predictive routing →</a></div></section><section id="predictive" lang="en" hidden><div class="kicker">Technical notes · EN &nbsp; / &nbsp; 03</div><h1>Predictive, Hardware-Aware LLM Routing</h1>
+<p><strong>Research question.</strong> At the same arrivals and under the same constraints, does using a five-minute forecast reduce the cost of a correct answer delivered by its deadline compared with reacting to current conditions? Measure the accuracy of the forecast separately from the value of the decision.</p>
+<p>This protocol defines R01–R03 after M09 and before M10. M08 remains the original three-policy benchmark on the orders-v1 split. Keep that experiment intact. Treat new parameters below as proposed fixtures, to be frozen before examining test outcomes. No hardware performance, savings or novelty claims follow from this specification.</p>
+<h2>R01 · Observe the execution target</h2>
+<p>Represent each candidate as a <strong>model revision on a particular execution target</strong>. The same model on two devices may have different limits, queues, runtime settings, quality evidence and energy boundaries.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Fields and interpretation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Identity</td>
+<td>Stable opaque target ID, backend and model revisions, runtime, precision, context, profile version, cold or warm state</td>
+</tr>
+<tr>
+<td>Execution</td>
+<td>Apple Silicon accelerator, NVIDIA GPU, CPU or opaque API. Record actual execution evidence. A Mac can also execute a CPU-only profile.</td>
+</tr>
+<tr>
+<td>Placement</td>
+<td>This host, operator-approved remote host, or provider API. A proxy inherits its ultimate processing location. Remote NVIDIA is external even if privately owned.</td>
+</tr>
+<tr>
+<td>Capacity</td>
+<td>Queue depth, oldest wait, in-flight jobs, observed completions per second, service-time distribution, resource-specific utilization, available memory in bytes and shared pool ID</td>
+</tr>
+<tr>
+<td>Observation</td>
+<td>UTC event and availability timestamps, actual sampling interval, units, sensor scope, method, availability, staleness and measurement uncertainty</td>
+</tr>
+<tr>
+<td>Economics</td>
+<td>Bounded quote for admission, price version, known receipts, separate local cost model, energy boundary and coverage. Unavailable values stay null.</td>
+</tr>
+</tbody></table></div>
+<p>Count shared memory once. Keep independent memory pools separate and check each required pool. Account for admitted work that is absent from the sample, avoiding subtraction of already reflected allocations. Serialize the final capacity check for concurrent contenders or use an equivalent capacity lease with a tested recovery path. A prediction cannot create physical capacity.</p>
+<p><strong>Energy.</strong> Prefer a valid cumulative joule-counter difference or integrate sampled power over elapsed seconds. Reject negative intervals, meter resets and gaps beyond the declared limit. Record gross or idle-adjusted scope, cadence, idle treatment, missing intervals and allocation method. Use whole-window cohort energy for overlapping attempts unless an attribution method reconciles allocated plus unassigned joules to the metered total. Include failed work and alternates. A 20 W gross load over 10 seconds consumes 200 J. Two timely verified results and one failure in that interval give 100 J per verified result. An absent meter yields unknown energy.</p>
+<p>Only compare energies at matching boundaries and coverage. Separate whole-host Apple Silicon, GPU-only NVIDIA, CPU-package and unknown provider data. Divide a cohort total only by successes from that same cohort. Do not mix measured and modeled values in a ranking. If a soft comparison is incomplete, omit the energy tie-break for the entire comparison and show why. Under a hard energy cap, require and reserve a defensible upper bound for each attempt, including any alternate, or reject it. A point estimate is insufficient.</p>
+<h2>R02 · Forecast before acting</h2>
+<p>At issue time <code>t</code> freeze the information available to the policy. Define the window as <code>(t, t + 300 s]</code>. The 300-second horizon never extends the 10-second job deadline. Choose the forecast cadence, maximum signal age, mandatory inputs, minimum coverage, thresholds and scoring rules on calibration and validation data. Log a reason for abstention.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Target</th>
+<th>Prediction and matching observation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Overload</td>
+<td>Peak queue depth, queue threshold crossing and time to first crossing. Also record realized deadline misses. Define threshold and persistence per profile.</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>Minimum headroom in bytes per required pool, a breach of the safe floor and estimated time to first breach. No crossing and no observation are different states.</td>
+</tr>
+<tr>
+<td>Spend</td>
+<td>Sum of nUSD charges attributable to attempts dispatched within the window, including failures and alternates under the stated allocation assumption. Attribute by dispatch time, even if settled later. Report unresolved totals as incomplete.</td>
+</tr>
+<tr>
+<td>Service</td>
+<td>Predicted service plus waiting time relative to remaining job time. Track error and on-time delivery separately from task correctness.</td>
+</tr>
+</tbody></table></div>
+<p>Start with a persistence forecast for queue and memory and a recent spending rate times 300 seconds. Challenge it with a trailing consumption or arrival trend, exponential smoothing or another simple causal rule. Include service completions when projecting queue growth and use bounded inputs. Use heavier models only if forward validation warrants their maintenance cost. Evaluate a forecast against persistence and a forecasting router against the reactive router. These are different comparisons.</p>
+<h3>Store four linked records</h3>
+<ol>
+<li><strong>Observation</strong> carries <code>observed_at</code> and <code>available_at</code>. Require both at or before the decision cutoff. Preserve immutable versioned features so a delayed sample cannot rewrite a decision.</li>
+<li><strong>Forecast</strong> carries <code>forecast_id</code>, issue and horizon timestamps, target and pool IDs, feature snapshot, versioned estimator, assumed routing policy and workload allocation, price and thresholds, estimates and validity. Append before a decision can cite it.</li>
+<li><strong>Decision</strong> links request and attempt IDs to the profile, forecast and stable reason codes. Record the served route and any passive proposal separately. Capture changes to allocation, including interventions by earlier jobs affecting the same pool.</li>
+<li><strong>Outcome</strong> joins a forecast to mature observations by target, time, versions and compatible assumptions. Keep observed values, coverage, intervention flag, comparison eligibility and error per target. Separate pending settlement and missing observations. Append any later correction with its reason. Repeated reconciliation must be idempotent.</li>
+</ol>
+<p>No payload, token, raw machine identifier or arbitrary URL belongs in these records. Keep high-cardinality IDs in protected records. An unavailable forecast disables the forecast-dependent optimization. Accounting and routing hard limits remain in force.</p>
+<h3>Verify with a clock-controlled fixture</h3>
+<p>At 12:00 UTC, forecast a peak queue of 8, minimum headroom of 1.5 GiB and spend of 12,000,000 nUSD. At 12:05, suppose matching observations are 10, 1 GiB and 15,000,000 nUSD. Absolute errors for this window are 2, 0.5 GiB and 3,000,000 nUSD. Change a 12:01 event or deliver an 11:59 observation late at 12:02. The 12:00 prediction must stay byte-for-byte unchanged after removing volatile IDs.</p>
+<p>In another fixture, divert traffic at 12:02. Log the resulting queue, memory and spend. Exclude affected targets from unchanged-allocation accuracy and count them in intervention coverage. A quiet queue after a diversion is neither proof of prevention nor a demonstrated false alarm. Prefer passive shadow windows for unaltered forecast validation. Preserve actual jobs for policy evaluation.</p>
+<h3>Score the forecasts</h3>
+<p>Use chronological calibration, validation and untouched later test periods. Drop training or validation windows whose outcome reaches into the next period. Fit transformations using only prior data and labels available by the fitting cutoff. Use rolling origins. Do not admit late outcomes retroactively into earlier training. Freeze choices before opening the test period.</p>
+<p>Report scheduled, issued, mature, comparable, missing and intervened windows for each target. For comparable windows, show mean absolute error in natural units, signed bias, and error against persistence. For breaches show TP, FP, FN, TN, precision, recall, false alerts among alerts, false positive rate among negatives and observed lead time to matched events. Declare whether counts use windows or distinct episodes. For crossing-time error use matched events only and show misses. Undefined denominators stay undefined. A model that declines hard cases must disclose coverage.</p>
+<h2>R03 · Choose and test the route</h2>
+<h3>Common decision procedure</h3>
+<ol>
+<li>Resolve the stricter operator and request permissions. Filter all strategies by task, privacy, allowlist, calibrated quality, context, current capacity, remaining time and defensible cost bounds. Reapply these checks before any allowed alternate. The API-only arm abstains on private traffic. Real remote endpoints remain disabled unless separately authorized. An emulated external candidate carries external placement semantics even on a loopback test server.</li>
+<li>For the reactive and predictive arms, use the same predeclared current-state waiting-time and resource guards. Only the predictive arm adds the valid forecast. When a projected queue or memory limit will be crossed, consider directing <strong>new</strong> work away from the affected target. Never migrate, duplicate or retry existing work on a forecast. Assess projected cost under the intended allocation against the agreed spending plan. Current atomic caps always decide admission.</li>
+<li>Among comparable survivors, rank by expected all-attempt cost per timely verified result for the task and hardware stratum. Derive scores from compatible earlier measurements under the same attempt rules. Keep fitted estimates separate from reported experimental outcomes. Use comparable energy per timely success as a secondary criterion, then latency and stable target ID. If prices or evidence are incompatible, use the eligible accepted baseline or abstain. Never favor a missing cost or energy reading.</li>
+<li>Freeze entry and recovery thresholds and a minimum dwell time to limit oscillation. Hard exclusions always override dwell time. Without a fresh valid forecast use the same eligible reactive decision. Without valid mandatory inputs fall back only to an independently safe admitted route, otherwise abstain. Recheck capacity and reserve before sending. Log the forecast reference and any fallback reason.</li>
+<li>The common dispatcher retains the original two-attempt ceiling, per-call timeouts and ambiguity rules. A forecast breach is never a fallback trigger. In shadow mode, log a proposal without a reservation, additional inference, delayed delivery or change to the served response.</li>
+</ol>
+<h3>Demonstration</h3>
+<p>Use a synthetic trace with 78% accelerator utilization on a MacBook, an increasing queue, a five-minute memory or waiting-time warning, an eligible remote NVIDIA profile and a faster but costlier API. Utilization alone cannot trigger a switch. Under <code>local_only</code>, consider an eligible on-device CPU or accelerator or return a reasoned denial. Under the emulated allowed profile, route the next job to the GPU only when admission, quality, latency and the predeclared ranking justify it. Repeat with a stale forecast, a missing energy bound under a hard cap, and no fit. Verify external network call count is zero throughout the local demonstration.</p>
+<h3>Paired workload experiment</h3>
+<p>Use four policies, <code>local</code>, <code>api_only</code>, <code>reactive</code> and <code>predictive</code>, on three profiles, steady traffic, a short burst and sustained overload. These yield <strong>12 combinations per independent repeat</strong>. Only the forecast may differ between the reactive and predictive decision rules. All arms retain the same privacy, validation, budget, deadline and failure rules. Freeze an actionable workload manifest with relative arrival times, task IDs, seeds, profile rates and duration, warm-up, concurrency, starting caches, initial budgets, price basis, telemetry sampling, external eligibility mix and measurement boundaries. Allow full windows to mature.</p>
+<p>Use fresh chronological test traces. If M08 outcomes informed design, generate independently held-out orders for this comparison. At equal relative timestamps submit the same offered work regardless of each arm&#39;s response speed. Allow the queues to evolve independently. Reset state, rotate execution order and isolate keys by run, arm and case. A rejected job still belongs to the workload.</p>
+<p>Begin with passive decisions and offline replay. Run each eligible arm separately to measure outcomes. Never substitute unobserved alternative costs or times. Distinguish simulation, loopback emulation, real local inference and real remote evidence in every report. Synthetic monetary assumptions must cover all arms on a common basis. Show actual invoices, local cost estimates and synthetic totals separately.</p>
+<h3>Decide what the experiment supports</h3>
+<ul>
+<li>Report per profile, task stratum and prespecified workload mix. Count all jobs, denials, attempts, late results, verification coverage, unknown charges, p95 from admission through terminal state, timely verified successes divided by all submissions, and all-attempt cost divided by timely verified successes. Count at most one success per logical job. Add energy per success with its scope, coverage, switching frequency, forecast errors and false alarms.</li>
+<li>Pair entire independent repetitions within each profile. Preserve their queue histories and policy results. For a prespecified mixture, aggregate counts and costs with fixed weights before dividing. Resample pairs of whole runs within profile, using a fixed seed and 2,000 replicates as a starting protocol. Report paired 95% intervals. Never resample individual dependent requests as if independent. Insufficient independent repeats, zero success or incomplete cost evidence make the comparison inconclusive.</li>
+<li>Proposed gates mirror M08 with <strong>reactive</strong> as reference. Require complete outcomes and spend, no locality or hard cap violations, at least 90% timely verified success per declared stratum, overall paired lower success difference of at least −2 percentage points, p95 no more than 10 s and 1.20 times reactive, and an upper paired bound below zero for predictive minus reactive cost per timely success. Freeze a denial-rate guard before test, for example no increase relative to reactive. Disclose regressions by profile. Report energy savings only for comparable data.</li>
+<li>Keep the simpler accepted policy on negative, unsafe or inconclusive evidence. Release readiness requires an honest reproducible evaluation regardless of which policy won. Keep manual rollback working. A broader infrastructure simulator and automatic rollback are secondary options. A real traffic change requires matching calibration, shadow evidence, operator approval, a limited rollout and rollback drills.</li>
+</ul>
+<p>Save a versioned protocol, workload generator and manifest, protected evidence references, reconciled cohort tables, per-target coverage, comparison script, commands and an explicit negative or positive decision in <code>reports/predictive-v1/</code>. Document hardware limitations. The local release requires at least one measured local resource path and reproducible controlled comparisons. It does not require purchasing a GPU, a metered API call or privileged sensor access.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#operations">Перейти до PostgreSQL & recovery →</a></div></section><section id="operations" lang="en" hidden><div class="kicker">Technical notes · EN &nbsp; / &nbsp; 04</div><h1>PostgreSQL and reliability</h1>
+<p>TensorShift runs FastAPI against one local PostgreSQL database for one trusted workspace. Start with offline mock adapters. Enable Ollama or an OpenAI-compatible endpoint explicitly. Keep the listener on loopback. Disable automatic retries in each client, SDK and proxy. Each dispatch must correspond to one recorded attempt.</p>
+<h2>Data model</h2>
+<p>Use UUIDs for identities, <code>timestamptz</code> for instants, bounded text codes for outcomes and <code>bigint</code> for nonnegative amounts in USD nanodollars. One USD equals 1,000,000,000 nUSD. Calculate prices with exact decimals, round reservations up and reject overflow before admission. Keep unknown cost null. Use explicit constraints for allowed values and require fields unless their absence has a defined meaning.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Table</th>
+<th>Keys and fields</th>
+<th>Access paths</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>requests</code></td>
+<td><code>request_id</code> primary key, unique <code>key_hmac</code>, <code>payload_hmac</code>, task kind, effective privacy, strategy, candidate exclusion codes, <code>policy_version</code>, <code>price_version</code>, <code>dataset_version</code>, <code>validator_version</code>, <code>cap_nusd</code>, state, verification outcome, created time, deadline, finish time</td>
+<td>Index on <code>(created_at, request_id)</code> for reports. Partial index on <code>deadline_at</code> where <code>finished_at IS NULL</code> for recovery.</td>
+</tr>
+<tr>
+<td><code>attempts</code></td>
+<td><code>attempt_id</code> primary key, <code>request_id</code> foreign key, ordinal in (1, 2), unique <code>(request_id, ordinal)</code>, provider, <code>model_revision</code>, reason code, state, schema result, <code>budget_day</code> foreign key, <code>reserved_nusd</code>, <code>cost_nusd</code>, usage source, token counts, dispatch and completion times, elapsed milliseconds, client output marker</td>
+<td>Index <code>(budget_day, state)</code> for reconciliation. The unique request and ordinal index covers lookups by request.</td>
+</tr>
+<tr>
+<td><code>budgets</code></td>
+<td>UTC <code>budget_day</code> date primary key, <code>cap_nusd</code>, <code>held_nusd</code>, <code>spent_nusd</code>, <code>blocked</code></td>
+<td>One row per UTC day. Initialize from approved configuration. Missing configuration denies dispatch.</td>
+</tr>
+<tr>
+<td><code>settlements</code></td>
+<td><code>attempt_id</code> primary key referencing attempts, <code>cost_nusd</code>, source, resolution code, recorded time</td>
+<td>One immutable receipt per resolved attempt, including confirmed zero charges.</td>
+</tr>
+</tbody></table></div>
+<p>Keep immutable configuration snapshots outside the tables, keyed by their recorded versions. Preserve the chosen strategy (<code>fixed</code>, <code>cheapest</code> or <code>adaptive</code>) and each actual model revision. Store inapplicable versions and unavailable revisions as null. Flag missing model revisions in reproducibility reports. Check query plans on representative data. PostgreSQL leaves indexing of referencing columns to the schema author. <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/ddl-constraints.html">PostgreSQL constraints</a></p>
+<h2>Admission and dispatch</h2>
+<p>Require an opaque <code>Idempotency-Key</code>. Compute separate keyed fingerprints for the key and canonical client inputs, including task, requested privacy, messages and normalized token limits. Preserve omitted fields as absent when fingerprinting mutable defaults. Keep the secret outside PostgreSQL and maintain lookup compatibility during rotation. Exclude timestamps and generated IDs. Insert the request with <code>ON CONFLICT (key_hmac) DO NOTHING RETURNING request_id</code>. If no row returns, read the existing record in a <strong>new statement</strong> at Read Committed. Return 409 on a payload mismatch. A matching duplicate gets only status metadata and ID, 202 while active or 200 when finished. Never redispatch to reproduce missing text. <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/sql-insert.html">PostgreSQL INSERT</a></p>
+<p>The winning handler keeps the input in memory. Give it ten seconds overall, with each call limited to five seconds or the remaining deadline, whichever is shorter. Reserve only when the adapter can bound all billable units including maximum generated tokens. Refuse an unbounded paid call under a hard cap. Treat demo prices as synthetic.</p>
+<p>For each attempt, lock the request row, inspect existing attempts in ordinal order and check eligibility. Require settled costs plus outstanding holds plus the proposed reservation to fit the request cap. Pin the UTC day at reservation. Run the following guarded update inside the same short transaction.</p>
+<pre><code class="language-sql">UPDATE budgets
+SET held_nusd = held_nusd + $2
+WHERE budget_day = $1 AND NOT blocked AND $2 &gt;= 0
+  AND spent_nusd::numeric + held_nusd + $2 &lt;= cap_nusd
+RETURNING budget_day;
+</code></pre>
+<p>Zero rows means deny the attempt. Otherwise insert its reserved row and commit together. At Read Committed PostgreSQL rechecks the predicate after waiting for a competing writer. Keep lock order consistent across admission, finalization and recovery. <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/transaction-iso.html">Transaction isolation</a> and <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/explicit-locking.html">locking</a></p>
+<p>Only the process that commits a guarded <code>reserved → dispatching</code> transition may send the call. Recheck the deadline, privacy and active request under lock. Release the database connection before network I/O. Buffer chat and extraction replies. A confirmed pre-dispatch failure or a schema mismatch on a complete extraction may trigger one eligible fallback before client output. A final semantic verdict ends routing. Persist the output marker before returning a response. Suppress fallback after any client output, ambiguous failure, deadline expiry or second attempt.</p>
+<h2>Accounting and interruption</h2>
+<p>Settle each known cost in one transaction. Lock the request, attempt and original budget in that order. Insert the receipt, decrement the hold by its full reservation, increase spend by the recorded cost and update attempt and request state. An identical receipt replay changes nothing. Stop and investigate conflicting receipts. Count a charged invalid result even if the next attempt succeeds. If cost exceeds its reservation, retain the actual value, block further admission and investigate the estimate. Distinguish provider-reported usage priced locally from invoiced charges.</p>
+<p>On restart, expire abandoned jobs. Release a reserved hold only after atomically preventing dispatch. Treat an unresolved dispatch, a lost response or uncertain acceptance as ambiguous. Retain its hold and close routing. Resolve manually against provider records or documented evidence of no charge. Never infer zero from a timeout. A database commit with uncertain acknowledgment requires a state lookup before further action. These controls deduplicate local accounting. External execution and provider billing can still diverge.</p>
+<p>Derive request <code>cost_nusd</code> by summing all resolved attempt costs, returning null if any charge is uncertain. Enforce at most one delivered attempt per request with a partial unique index. For a verifier submission, lock the request and compare the delivered attempt and registered dataset and validator versions. Store the first verdict, acknowledge an identical repeat and reject any mismatch with 409. Never let an unverified delivery count as a pass.</p>
+<h2>Telemetry and retention</h2>
+<p>Count logical requests once and count provider attempts separately. Track HTTP outcomes, validator passes, schema failures, fallback reasons, cap denials, unresolved holds and oldest unresolved age. Measure end-to-end and per-attempt latency histograms, including failure paths. Report validation coverage separately for chat. A successful HTTP exchange alone cannot verify a job. Divide total known spend across the cohort, including failed attempts, by verified jobs. Show an undefined ratio for zero verified jobs and mark results provisional while costs remain unresolved.</p>
+<p>Allow only bounded task, strategy, adapter and outcome labels. Restrict IDs to protected diagnostic events. Drop raw prompts, completions, validation excerpts, exception bodies, authorization headers and provider payloads from persistence, logs, traces and metrics. Use a separate migration owner, a limited application role, bounded connection pools across processes and short statement and lock timeouts.</p>
+<p>Proposed local defaults keep diagnostic events seven days and settled accounting metadata thirty days. Guarantee duplicate detection for at least seven days. Purge only complete reconciled groups in small transactions, preserving unresolved requests and their linked budget rows. Document that a key reused after deletion can create fresh work. Expire encrypted backups separately.</p>
+<h2>Release checks and recovery drill</h2>
+<ul>
+<li>Race identical keys over independent connections. Assert one owner, one initial dispatch, status-only duplicates and a conflicting-payload 409. Race distinct keys against the final available budget and check holds plus spend.</li>
+<li>Run fixed <code>mock-b</code> at 10,000,000 nUSD as a baseline. In a separate adaptive run, force a 3,000,000 nUSD <code>mock-a</code> schema failure followed by <code>mock-b</code>. Submit the same passing verdict twice. Assert one verified job, two attempts, 13,000,000 nUSD total and zero remaining hold under the 20,000,000 nUSD job cap. Lower the cap to exercise denial.</li>
+<li>Interrupt before dispatch, after dispatch, during output and after settlement. Exercise duplicate receipts, UTC rollover, database timeouts and unknown usage. Scan all exported diagnostics and database records for synthetic secret and content markers.</li>
+<li>Take a daily encrypted custom-format dump. Restore into an empty isolated database with provider access disabled using <code>pg_restore --exit-on-error</code>. Recreate roles and secrets separately. Check migrations, constraints and receipt sums against spend and unresolved holds. Run mock-only duplicate and cap tests. Measure elapsed restore time and data loss since the snapshot. Reconcile activity after the snapshot before resuming paid calls. <a target="_blank" rel="noopener noreferrer" href="https://www.postgresql.org/docs/current/backup-dump.html">PostgreSQL backup and restore</a></li>
+</ul>
+<h2>Resource and forecast history</h2>
+<p>Starting at R01, version target profiles and capture sanitized telemetry with observation and availability times. Keep host and device scope distinct. Guard last-capacity admission against concurrent requests sharing a memory pool. Prove with independent contenders that a sample cannot authorize two conflicting leases. Reconcile abandoned leases on restart without inferring that a provider stopped work. If hard energy caps are enabled, track bounds separately from monetary reservations and retain unknowns.</p>
+<p>At R02, append forecasts with stable identifiers before the decision. Link the chosen and proposed routes to the exact snapshot and estimator versions. Attach matured observations separately using idempotent keys for forecast, target and observation version. Preserve pending, intervened and missing states across restart. Keep source records through the scoring and reconciliation window. Test retention and restore for these links. Never modify receipts based on a forecast.</p>
+<p>At R03, segregate experiment runs and budgets. Shape identical arrivals while allowing queues to differ. Disable external egress in the local emulator profile. Reconcile all attempts, unresolved energy readings and actual spend even when a window is excluded from accuracy. Keep protected identifiers out of metric labels. A failed exporter or absent forecast cannot authorize extra dispatch. Test the previous policy and forecast snapshot on a disposable restore.</p>
+<div class="stepnav" lang="uk"><a href="#home">← Огляд</a><a href="#M11">Перейти до M11 →</a></div></section></main></div><script>const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),checks=all('.check'),storageKey='tensorshift.roadmap.v1';
+const say=t=>{$('#notice').textContent=t;$('#notice').hidden=false};
+const state=()=>({format:storageKey,hours:hours(),checked:checks.filter(c=>c.checked).map(c=>c.id)});
+function hours(){let n=Number($('#hours').value);return n>=1&&n<=60&&Number.isInteger(n)?n:10}
+function store(){try{localStorage.setItem(storageKey,JSON.stringify(state()))}catch{say('Цей браузер не зберігає локальний прогрес. Зроби експорт перед закриттям.')}}
+function decode(s){let v=JSON.parse(s);if(v?.format!==storageKey||!Number.isInteger(v.hours)||v.hours>60||v.hours<1||!Array.isArray(v.checked)||v.checked.length>checks.length||new Set(v.checked).size!==v.checked.length||!v.checked.every(k=>checks.some(c=>c.id===k)))throw Error('format');return v}
+function apply(v){$('#hours').value=v.hours;checks.forEach(c=>c.checked=v.checked.includes(c.id))}
+function draw(){
+ const n=checks.filter(c=>c.checked).length;
+ $('progress').value=n;all('.foot .pct,#home .pct').forEach(e=>e.textContent=n+' / '+checks.length);
+ for(let i=0;i<checks.length/5;i++){
+ let k=checks.slice(i*5,i*5+5).filter(c=>c.checked).length;
+ $('#step'+i).textContent=k+' / 5';$('#total'+i).textContent=k+'/5';
+ $('#total'+i).classList.toggle('all',k===5);$('#nav'+i).textContent=k===5?'✓':k?k+'/5':'';
+ }
+ let stage=checks.find(c=>!c.checked)?.closest('section')?.id;
+ $('#start').href='#'+(stage||'release');$('#start').firstChild.textContent=stage?(n?'Продовжити · ':'Почати з ')+stage+' ':'До релізу ';
+ all('.weeks').forEach(w=>{const [a,b]=w.dataset.hr.split('–').map(x=>Math.ceil(+x/hours()));w.textContent=(a===b?b:a+'–'+b)+' тиж.'})
+}
+function menu(on){
+ document.body.classList.toggle('open',on);$('#menu').setAttribute('aria-expanded',String(on));
+ $('.paper').inert=on;
+ if(on)$('#side .active').focus();else if(matchMedia('(max-width:880px)').matches)$('#menu').focus({preventScroll:true});
+}
+function route(){
+ let id=location.hash.slice(1);
+ if(id==='content'){$('main').focus();return}
+ if(!all('main section').some(s=>s.id===id))id='home';
+ all('main section').forEach(s=>s.hidden=s.id!==id);
+ all('nav a').forEach(a=>{let b=a.hash==='#'+id;a.classList.toggle('active',b);if(b){a.setAttribute('aria-current','page');$('#label').textContent='TensorShift  /  '+a.childNodes[Number(!!a.querySelector('.num'))].textContent}else a.removeAttribute('aria-current')});
+ $('#notice').hidden=true;
+ if(document.body.classList.contains('open'))menu(false);
+ window.scrollTo(0,0);$('#side .active').scrollIntoView({block:'nearest'});$('main').focus({preventScroll:true})
+}
+try{const data=localStorage.getItem(storageKey);if(data)apply(decode(data))}catch{}
+draw();route();
+window.addEventListener('hashchange',route);
+$('#menu').onclick=()=>menu(true);$('#mask').onclick=()=>menu(false);
+window.addEventListener('resize',()=>{if(innerWidth>880&&document.body.classList.contains('open'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('open'))menu(false)});
+all('aside a').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash||(!location.hash&&a.hash==='#home'))route()}));
+checks.forEach(c=>c.addEventListener('change',()=>{draw();store()}));
+$('#hours').oninput=e=>{if(e.target.value&&e.target.validity.valid){draw();store()}};
+$('#hours').onchange=e=>{e.target.value=hours();draw();store()};
+$('#save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state(),null,2)],{type:'application/json'}));a.download='TensorShift-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+$('#load').onclick=()=>$('#file').click();
+$('#file').onchange=async e=>{try{
+ const f=e.target.files[0];if(!f)return;if(f.size>10000)throw Error('size');
+ const v=decode(await f.text());
+ if(!confirm('Замінити поточні позначки та години даними з файла?'))return;
+ apply(v);draw();say('Імпортовано позначок — '+state().checked.length+'.');store()
+ }catch{say('Не вдалося прочитати файл прогресу TensorShift. Поточні позначки збережені.')}finally{e.target.value=''}};
+$('#print').onclick=()=>window.print();
+const example = () => {
+ const mixed = $('#privacy input[name="access"]:checked').value==='hybrid';
+ const stale = $('#stale').checked, limit = $('#limit').checked;
+ const block = !mixed?'Виключено за правилами приватності.':limit?'Немає підтвердженої верхньої межі витрат енергії.':'';
+ $('#mac').textContent = stale?'4 с · 0,006 USD. Зараз вільно 3 ГіБ, достатньо для цієї роботи.':'Прогнозований запас пам’яті менший за поріг.';
+ $('#gpu').textContent = block||'3 с · 0,010 USD за виклик. Якість достатня.';
+ $('#cloud').textContent = block||'2 с · 0,014 USD за виклик. Якість достатня.';
+ $('#choice').textContent = stale?'Використати Apple Silicon':block?'Утриматися від виклику':'Запропонувати віддалений NVIDIA GPU';
+ $('#reason').textContent = stale?'Ігноруємо прострочений прогноз. За поточними вимірами локальний прискорювач проходить перевірки й має найнижчу ціну серед допустимих маршрутів.':block?'Обидва локальні варіанти не проходять перевірку. '+(mixed?'Немає віддаленого виконавця з підтвердженою межею до 100 Дж.':'Зовнішня передача заборонена.')+' Запит залишається в обліку як відмова.':'Обидва віддалені варіанти вкладаються у строк і бюджет. За однакової частки правильних своєчасних відповідей у цьому прикладі GPU дешевший. API швидший на одну секунду.';
+};
+$('#privacy').addEventListener('change',example); example();
+</script></body></html>

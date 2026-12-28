@@ -1,0 +1,9 @@
+{
+  "arms": 540,
+  "cohorts": 180,
+  "confirmed_simulated_nusd": 927240000000,
+  "external_sends": 0,
+  "matched_schedules": 120,
+  "primary_interval_draws": 2000,
+  "validated_jobs": 713475
+}

@@ -1,0 +1,69 @@
+{
+  "revision": "5c520760a77a1346c322e4c112d8ace80cfcfefd",
+  "python": "3.13.18",
+  "installed": "isolated wheel using locked runtime dependencies",
+  "artifacts": [
+    {
+      "name": "tensorshift-1.0.0rc1-source.tar.gz",
+      "bytes": 5103134,
+      "files": 264,
+      "sha256": "661b35c64517d80c904477a53689d7bad1165f30297b61ab24992bc20618de13"
+    },
+    {
+      "name": "tensorshift-1.0.0rc1-py3-none-any.whl",
+      "bytes": 88919,
+      "files": 66,
+      "sha256": "d92d06ed4f76b1ed58e32437f0f007d987ce8cd7611024d385327209dc8957b6"
+    },
+    {
+      "name": "tensorshift-1.0.0rc1.tar.gz",
+      "bytes": 69048,
+      "files": 53,
+      "sha256": "8d328a94d2428ad9252a1825eed571c3c65a150a246325322cfaead2002235d4"
+    }
+  ],
+  "walkthrough": {
+    "package": "tensorshift 1.0.0rc1",
+    "doctor": true,
+    "demo": 10,
+    "unauthorized": 401,
+    "service_starts": 2,
+    "authenticated_jobs": 1,
+    "synthetic_forecasts": 1,
+    "receipt_total_nusd": 20000000,
+    "held_nusd": 0,
+    "forecast_errors": {
+      "queue": 2,
+      "spend": 3000000,
+      "memory": 536870912,
+      "latency": 1700
+    },
+    "history_unchanged": true,
+    "decisions": 608,
+    "predictive_jobs": 136188,
+    "failed_gates": [
+      "cost_upper_bound"
+    ],
+    "byte_identical": {
+      "mock-v1": [
+        "calibration.jsonl",
+        "manifest.json",
+        "report.json",
+        "report.md",
+        "snapshot.json",
+        "test.jsonl",
+        "validation.jsonl"
+      ],
+      "predictive-v1": [
+        "arrivals.jsonl.gz",
+        "issued.jsonl.gz",
+        "jobs.jsonl.gz",
+        "manifest.json",
+        "outcomes.jsonl.gz",
+        "report.json",
+        "runs.json",
+        "signals.jsonl.gz"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)
+if [ -x "$root/.tools/bin/uv" ]; then
+    export PATH="$root/.tools/bin:$PATH" UV_PYTHON_INSTALL_DIR="$root/.tools/python"
+fi
+exec uv "$@"

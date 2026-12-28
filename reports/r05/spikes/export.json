@@ -1,0 +1,11 @@
+{
+  "baseline": "Gradual first-warning accuracy vs R04 smooth flow, +/-30 s",
+  "decision": "NOT_SUPPORTED",
+  "effect": 5.454545454545454,
+  "limitations": "Passive simulation. Nominal 95% interval. Decisions require adjusted bounds against flow and trend. Surprise decision is INCONCLUSIVE. No economic claim.",
+  "lower": -5.357142857142857,
+  "manifest_sha256": "c95172d6994eae528816fddffb5281a156c5ec2179a5e37d3b24f40f39536165",
+  "study": "spikes",
+  "unit": "percentage_points",
+  "upper": 15.789473684210526
+}

@@ -1,0 +1,26 @@
+{
+  "delta_s": 2,
+  "limitations": "Small validation cells. Marginal normal approximation only. Joint power unknown.",
+  "limited": true,
+  "model": "dual-2-4-4",
+  "planning": {
+    "shock": {
+      "fraction": 0.7222222222222222,
+      "informative": 13,
+      "power_at_ceiling": 0.1990018290639486,
+      "sd_s": 12.149531312405063,
+      "support_n": 9,
+      "variance_n": 117
+    },
+    "specific": {
+      "fraction": 0.7222222222222222,
+      "informative": 13,
+      "power_at_ceiling": 0.1990018290639486,
+      "sd_s": 12.149531312405063,
+      "support_n": 9,
+      "variance_n": 117
+    }
+  },
+  "repeats": 24,
+  "unclipped": 117
+}

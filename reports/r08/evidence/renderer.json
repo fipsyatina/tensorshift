@@ -1,0 +1,23 @@
+{
+  "child_processes_stopped": true,
+  "codex": "codex-cli 0.180.0-alpha.5.1",
+  "codex_go": "e853ede9383f6eef6d97f1f0ed89a4287406da6be92e8ec7ab4dfde5a67d9928",
+  "credit_nusd": 0,
+  "daemon": false,
+  "go": "1.27.5 darwin-arm64",
+  "go_archive": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+  "helper_go": "0bf749b9a2e4406ad7ad6aa9d5a724852cae72c9afe5c9b2466bb04d9d893eea",
+  "layer": "renderer_and_discovery",
+  "matching_arguments": true,
+  "mode": "0600",
+  "provider_exit": 0,
+  "revision": "dad07aea69281849c9e246d4369ef70f0bfc2236",
+  "socket_removed": true,
+  "tools": [
+    "tensorshift_extract_order",
+    "tensorshift_receipt",
+    "tensorshift_study_summary"
+  ],
+  "transport": "stdio",
+  "turns": 0
+}

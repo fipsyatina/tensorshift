@@ -1,0 +1,111 @@
+{
+  "active": "fixed mock-b",
+  "added_peak_tenths_hz": [
+    24,
+    36
+  ],
+  "boot_seeds": {
+    "gradual": 9800001,
+    "surprise": 9800002
+  },
+  "candidates": {
+    "dual-1-3-2": [
+      1,
+      3,
+      2
+    ],
+    "dual-1-3-4": [
+      1,
+      3,
+      4
+    ],
+    "dual-2-4-2": [
+      2,
+      4,
+      2
+    ],
+    "dual-2-4-4": [
+      2,
+      4,
+      4
+    ]
+  },
+  "change_s": [
+    285,
+    445
+  ],
+  "classes": [
+    "gradual",
+    "surprise"
+  ],
+  "comparisons": 4,
+  "draws": 2400,
+  "energy_j": null,
+  "epoch": 1830297600,
+  "family_alpha": 0.05,
+  "final_repeats": [
+    12,
+    20
+  ],
+  "generator": "paired-ramp-step-v1",
+  "gradual_duration_s": [
+    105,
+    150
+  ],
+  "grid_s": 15,
+  "horizon_s": 300,
+  "invoice": null,
+  "max_excess_h": 1,
+  "max_false_h": 4,
+  "max_offers": 5000,
+  "min_discordant": 4,
+  "min_events": 18,
+  "min_valid_draws": 2000,
+  "minimum_gain_pp": 5,
+  "model_versions": [
+    "persistence-v1",
+    "trend-v1",
+    "flow-smooth-v2"
+  ],
+  "offered_through_s": 900,
+  "primary_last_s": 600,
+  "profiles": [
+    "steady",
+    "burst",
+    "overload"
+  ],
+  "reactive_wins": {
+    "api": [
+      995,
+      986
+    ],
+    "gpu": [
+      995,
+      980
+    ],
+    "mac": [
+      983,
+      959
+    ]
+  },
+  "split_days": [
+    500,
+    510,
+    600
+  ],
+  "split_seeds": [
+    9500000,
+    9600000,
+    9700000
+  ],
+  "surprise_duration_s": [
+    45,
+    90
+  ],
+  "twins": [
+    "shock",
+    "placebo"
+  ],
+  "validation_repeats": 4,
+  "warmup_s": 60
+}

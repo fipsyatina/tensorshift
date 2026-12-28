@@ -1,0 +1,21 @@
+{
+  "config": "fd25d791f633a5a0c3d3a423eca9030ebd4920219192aa0f65c3dd33da3dbfb2",
+  "development": {
+    "calibration/audit.json": "edd35bbdcbcdf1add11dea0120ad542398d1639af4c7c9ec5203907ff6fece24",
+    "calibration/events.jsonl.gz": "74dd50682b1f24fb53091b0536a79c80ae69da0e587f87127e00335e6a3c0f0d",
+    "calibration/scores.json": "df3056bcfac96871f7327765d2078dd8389d4f5f641f4cf71494e21b31744849",
+    "calibration/summary.json": "0c5285e5ac5c6638a20b7a65f26e3bfce6723cb959af8224057851bf7c2aefc8",
+    "validation/audit.json": "18583a9536da285034ca57ecd3109babc53bd1c17756e2a8e9c8c2e148d5ad85",
+    "validation/events.jsonl.gz": "fba8191c6f79d684ea0d8637ede9be0eb8a9c472b2543180b0097da71b2233c9",
+    "validation/scores.json": "53ac91119a7e35be6845db03b1a8013c7e9dc214ec03910408e17c2f53107b11",
+    "validation/summary.json": "9b047bfaefda0834156a5f0967f900822cd2ce6d596474f2bd274d6fc3d6398d"
+  },
+  "implementation": "CPython",
+  "inputs": "13848b834a11046a0f8ed94a44d887bbf3befccf016a4b5d3ec850f150ff86e9",
+  "lock": "0904e1066d03440e9d6205c0bc41d60dbb084ceb96792c1f9df992e54f483e46",
+  "protocol": "8c71cc5c903877e4dedf1843dcfd124b341dd37c9a9997160f1ce0002aa0c461",
+  "python": "3.13.18",
+  "roster": "0613d360355588ceb735e2d6b79859fb7bbc9df48fe9a6058d268f88759dbd9e",
+  "selection": "85dba8c37b96dc1d1aef5217dcde3933e9d9b95965401672be40342cee56d48a",
+  "source": "c35a93191ccf20b0bd2908cb4186e502049076aaeca0912f08f01945df893c5c"
+}

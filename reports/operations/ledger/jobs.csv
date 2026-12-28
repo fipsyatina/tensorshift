@@ -1,0 +1,7 @@
+created_at,request_id,status,strategy,policy_version,price_version,stratum,outcome,elapsed_ms,attempts,mock_nusd,held_nusd,unknowns
+2026-12-28 01:15:36.041013+00:00,1126487c-3354-412b-8a49-23ce7bc5cc5f,succeeded,fixed,fixed-v1,mock-v1,single,pass,35,1,10000000,0,0
+2026-12-28 01:15:36.045494+00:00,6f6a305a-3305-4d9c-a1c7-d540665bddcc,succeeded,fixed,fixed-v1,mock-v1,single,pass,35,1,10000000,0,0
+2026-12-28 01:15:36.047588+00:00,521625b4-b3bc-4009-b20e-5ad451373520,succeeded,fixed,fixed-v1,mock-v1,single,pass,35,1,10000000,0,0
+2026-12-28 01:15:36.049606+00:00,6333b7ae-70d5-4ae1-9284-cc6f513a4c1c,succeeded,fixed,fixed-v1,mock-v1,single,pass,35,1,10000000,0,0
+2026-12-28 01:15:36.051273+00:00,3ed8840a-4f77-4fc0-b063-6d8c4d4be61a,outcome_unknown,fixed,fixed-v1,mock-v1,single,,35,1,0,10000000,1
+2026-12-28 01:15:36.052257+00:00,e7cbbc40-b83d-41c0-be4e-02cc675ca9ef,succeeded,fixed,fixed-v1,mock-v1,single,fail,35,1,10000000,0,0

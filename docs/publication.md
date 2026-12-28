@@ -1,0 +1,15 @@
+# Source snapshot checklist
+
+1. Inventory working bytes, ignored evidence dependencies, modes and history separately. Use an explicit allowlist in a private directory. Exclude credentials, environment files, model weights, raw traffic, local progress and launch notes.
+2. Review deleted content and author metadata before selecting history. Scan all archive layers with size limits. Reject unsafe paths, links and opaque payloads. Inspect recordings, pixels and image metadata. Verify [provenance](provenance/README.md), license authority and image permissions independently.
+3. Clone the exact source snapshot without local object sharing into an empty environment. Run [quick start](../README.md#quick-start) before [evidence restoration](../evidence/README.md). Check a damaged input and repeat restoration. Compare all inventories and run [contributor checks](../CONTRIBUTING.md), the [walkthrough](../README.md#local-api-walkthrough) and [frozen reproductions](research.md#offline-reproduction).
+4. Verify the [workflow](../.github/workflows/check.yml) against upstream commits, the [runner image](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md) and [Actions guidance](https://docs.github.com/en/actions/reference/security/secure-use). Use no deployment credentials. Review untrusted contributions only on disposable hosted runners.
+5. Check diagrams, source links, mobile and desktop rendering, contrast, keyboard playback and README anchors. Independently recompute published figures. Record any missing historical links separately.
+6. Reconcile reviewed paths, Git tree and extracted archive hashes. Repeat smoke and integrity checks after extraction. Resolve material changes with another verification run. Keep the authorization decision separate from local tests.
+
+## P02 boundary
+
+- Build a new tree from the reviewed allowlist. Retain the original history privately. Include the exact [terminal recording](../reports/release/demo.cast). Exclude every [withheld file](../evidence/omissions.json), restored output, runtime and owner note. Never run the original UI capture or staging scripts here.
+- Run the [scoped checks](../CONTRIBUTING.md). Verify the negative full-inventory test. Separate direct hashes from the unavailable nested checks and keep the original R07 decision historical.
+- Confirm rights, license adoption, package scope and applicable text-mark conditions independently. Follow the [security policy](../SECURITY.md) for private reporting. For a GitHub-only route, agree on the administrator, monitoring and offline instructions in advance. Enable and check the form and notifications immediately after an authorized public launch. Record the authorized owner, target, visibility, author, history and exact revision separately.
+- After an authorized launch, compare an anonymous HTTPS clone of a public target with the approved tree. Review rendered docs and diagrams, reporting access and hosted checks on that commit. Releases and announcements need separate decisions.

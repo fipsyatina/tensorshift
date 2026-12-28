@@ -1,0 +1,40 @@
+rule_files:
+  - ../rules/local.yml
+evaluation_interval: 15s
+tests:
+  - name: Local alert boundaries and repeat evaluation
+    interval: 15s
+    input_series:
+      - series: ts_daily_spend_ratio
+        values: "0.799 0.8 0.8 0.79"
+      - series: ts_oldest_unknown_seconds
+        values: "900 901 916 0"
+      - series: ts_recent_terminal_jobs
+        values: "19 20 20 21"
+      - series: ts_recent_failures
+        values: "10 4 4 4"
+      - series: ts_forecast_memory_false_alarms
+        values: "0 1 1 0"
+      - series: ts_forecast_queue_misses
+        values: "0 1 1 0"
+    promql_expr_test:
+      - expr: count(ALERTS{alertstate="firing"}) or vector(0)
+        eval_time: 0s
+        exp_samples:
+          - labels: '{}'
+            value: 0
+      - expr: count(ALERTS{alertstate="firing"}) or vector(0)
+        eval_time: 15s
+        exp_samples:
+          - labels: '{}'
+            value: 5
+      - expr: count(ALERTS{alertstate="firing"}) or vector(0)
+        eval_time: 30s
+        exp_samples:
+          - labels: '{}'
+            value: 5
+      - expr: count(ALERTS{alertstate="firing"}) or vector(0)
+        eval_time: 45s
+        exp_samples:
+          - labels: '{}'
+            value: 0

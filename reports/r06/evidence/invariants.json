@@ -1,0 +1,116 @@
+{
+  "contract": {
+    "launch": "env -i",
+    "network_calls": 0,
+    "provider_contract": "codex stdio fixture",
+    "rejected": 8,
+    "tools": 3,
+    "version": "2025-11-25"
+  },
+  "demo": {
+    "case_change": "conflict",
+    "first": [
+      {
+        "simulated_nusd": 10000000,
+        "step": "order-01",
+        "verification": "pass"
+      },
+      {
+        "simulated_nusd": 10000000,
+        "step": "order-02",
+        "verification": "pass"
+      }
+    ],
+    "ledger": {
+      "attempts": 2,
+      "failed": 0,
+      "held_nusd": 0,
+      "known_nusd": 20000000,
+      "orders": 2,
+      "paid_receipts": 2,
+      "passed": 2,
+      "simulated_nusd": 20000000,
+      "unverified": 0
+    },
+    "restart": "metadata",
+    "studies": {
+      "allocation": {
+        "decision": "NOT_SUPPORTED",
+        "manifest_sha256": "91ecedb73c7968678ec0024952bd9123115f839cb1254c16bc9b3c02900c6ee8"
+      },
+      "spikes": {
+        "decision": "NOT_SUPPORTED",
+        "manifest_sha256": "c95172d6994eae528816fddffb5281a156c5ec2179a5e37d3b24f40f39536165"
+      }
+    }
+  },
+  "recovery": {
+    "blocked_exposure": true,
+    "cancel": {
+      "delivery": "metadata",
+      "settlements": 1,
+      "status": "succeeded",
+      "verification": "unverified"
+    },
+    "cancelled": {
+      "settlements": 0,
+      "simulated_nusd": null,
+      "status": "cancelled",
+      "verification": "unverified"
+    },
+    "concurrent_duplicate": 202,
+    "cross_task": "rejected",
+    "delay": {
+      "settlements": 0,
+      "simulated_nusd": null,
+      "status": "deadline",
+      "verification": "unverified"
+    },
+    "disconnect": {
+      "delivery": "metadata",
+      "settlements": 1,
+      "status": "succeeded",
+      "verification": "unverified"
+    },
+    "expired": "blocked",
+    "gateway_conflict": 409,
+    "invalid": {
+      "settlements": 1,
+      "simulated_nusd": 10000000,
+      "status": "schema",
+      "verification": "unverified"
+    },
+    "ledger": {
+      "attempts": 12,
+      "failed": 1,
+      "held_nusd": 30000000,
+      "known_nusd": 90000000,
+      "orders": 12,
+      "paid_receipts": 9,
+      "passed": 2,
+      "simulated_nusd": null,
+      "unverified": 9
+    },
+    "lost": {
+      "settlements": 0,
+      "simulated_nusd": null,
+      "status": "outcome_unknown",
+      "verification": "unverified"
+    },
+    "reissue": "blocked",
+    "revocation": "blocked",
+    "stale": "unavailable",
+    "timeout": {
+      "delivery": "metadata",
+      "settlements": 1,
+      "status": "succeeded",
+      "verification": "unverified"
+    },
+    "wrong_total": {
+      "settlements": 1,
+      "simulated_nusd": 10000000,
+      "status": "succeeded",
+      "verification": "fail"
+    }
+  }
+}

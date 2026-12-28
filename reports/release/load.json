@@ -1,0 +1,387 @@
+{
+  "hardware": {
+    "processor": "Apple M6",
+    "architecture": "arm64",
+    "logical_cpus": 12,
+    "memory_bytes": 25769803776,
+    "system": "Darwin",
+    "release": "27.3"
+  },
+  "utc": "2026-12-28T01:16:55.805020+00:00",
+  "source_sha256": "5e713ee58ae2ef30360b5c0fb73ef8bac6b0f092d501a43e7a206d1baffcb4d3",
+  "python": "3.13.18",
+  "package": "1.0.0rc1",
+  "series": [
+    {
+      "block": 1,
+      "clients": 1,
+      "warmup_jobs": 1,
+      "warmup_errors": 0,
+      "duration_s": 0.437954,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 685.0,
+      "verified_per_s": 685.0,
+      "wire_p95_ms": 1.929,
+      "verified_wire_p95_ms": 1.929,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 74219520,
+      "rss_peak_bytes": 74874880,
+      "rss_end_bytes": 74874880,
+      "peak_connections": 1,
+      "peak_active_connections": 1,
+      "samples": 39,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 0.982,
+        "recorded_ms": 78
+      },
+      "cumulative_journal": {
+        "attempts": 301,
+        "receipts": 301,
+        "faults": 0,
+        "settled_nusd": 3010000000,
+        "jobs": 301,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 3010000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 1,
+      "clients": 10,
+      "warmup_jobs": 10,
+      "warmup_errors": 0,
+      "duration_s": 0.391415,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 766.45,
+      "verified_per_s": 766.45,
+      "wire_p95_ms": 17.232,
+      "verified_wire_p95_ms": 17.232,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 75956224,
+      "rss_peak_bytes": 76726272,
+      "rss_end_bytes": 76726272,
+      "peak_connections": 8,
+      "peak_active_connections": 7,
+      "samples": 38,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 13.485,
+        "recorded_ms": 78
+      },
+      "cumulative_journal": {
+        "attempts": 611,
+        "receipts": 611,
+        "faults": 0,
+        "settled_nusd": 6110000000,
+        "jobs": 611,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 6110000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 1,
+      "clients": 30,
+      "warmup_jobs": 30,
+      "warmup_errors": 0,
+      "duration_s": 0.442582,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 677.84,
+      "verified_per_s": 677.84,
+      "wire_p95_ms": 52.731,
+      "verified_wire_p95_ms": 52.731,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 78970880,
+      "rss_peak_bytes": 79265792,
+      "rss_end_bytes": 79265792,
+      "peak_connections": 8,
+      "peak_active_connections": 7,
+      "samples": 41,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 34.999,
+        "recorded_ms": 77
+      },
+      "cumulative_journal": {
+        "attempts": 941,
+        "receipts": 941,
+        "faults": 0,
+        "settled_nusd": 9410000000,
+        "jobs": 941,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 9410000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 2,
+      "clients": 10,
+      "warmup_jobs": 10,
+      "warmup_errors": 0,
+      "duration_s": 0.381807,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 785.74,
+      "verified_per_s": 785.74,
+      "wire_p95_ms": 16.268,
+      "verified_wire_p95_ms": 16.268,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79265792,
+      "rss_peak_bytes": 79265792,
+      "rss_end_bytes": 79265792,
+      "peak_connections": 8,
+      "peak_active_connections": 6,
+      "samples": 35,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 12.485,
+        "recorded_ms": 79
+      },
+      "cumulative_journal": {
+        "attempts": 1251,
+        "receipts": 1251,
+        "faults": 0,
+        "settled_nusd": 12510000000,
+        "jobs": 1251,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 12510000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 2,
+      "clients": 30,
+      "warmup_jobs": 30,
+      "warmup_errors": 0,
+      "duration_s": 0.493384,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 608.05,
+      "verified_per_s": 608.05,
+      "wire_p95_ms": 55.779,
+      "verified_wire_p95_ms": 55.779,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79265792,
+      "rss_peak_bytes": 79495168,
+      "rss_end_bytes": 79495168,
+      "peak_connections": 8,
+      "peak_active_connections": 8,
+      "samples": 41,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 37.717,
+        "recorded_ms": 78
+      },
+      "cumulative_journal": {
+        "attempts": 1581,
+        "receipts": 1581,
+        "faults": 0,
+        "settled_nusd": 15810000000,
+        "jobs": 1581,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 15810000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 2,
+      "clients": 1,
+      "warmup_jobs": 1,
+      "warmup_errors": 0,
+      "duration_s": 0.461466,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 650.1,
+      "verified_per_s": 650.1,
+      "wire_p95_ms": 1.729,
+      "verified_wire_p95_ms": 1.729,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79495168,
+      "rss_peak_bytes": 79495168,
+      "rss_end_bytes": 79495168,
+      "peak_connections": 8,
+      "peak_active_connections": 1,
+      "samples": 39,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 0.884,
+        "recorded_ms": 77
+      },
+      "cumulative_journal": {
+        "attempts": 1882,
+        "receipts": 1882,
+        "faults": 0,
+        "settled_nusd": 18820000000,
+        "jobs": 1882,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 18820000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 3,
+      "clients": 30,
+      "warmup_jobs": 30,
+      "warmup_errors": 0,
+      "duration_s": 0.454177,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 660.54,
+      "verified_per_s": 660.54,
+      "wire_p95_ms": 53.187,
+      "verified_wire_p95_ms": 53.187,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79593472,
+      "rss_peak_bytes": 79757312,
+      "rss_end_bytes": 79757312,
+      "peak_connections": 8,
+      "peak_active_connections": 7,
+      "samples": 40,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 36.09,
+        "recorded_ms": 78
+      },
+      "cumulative_journal": {
+        "attempts": 2212,
+        "receipts": 2212,
+        "faults": 0,
+        "settled_nusd": 22120000000,
+        "jobs": 2212,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 22120000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 3,
+      "clients": 1,
+      "warmup_jobs": 1,
+      "warmup_errors": 0,
+      "duration_s": 0.401899,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 746.46,
+      "verified_per_s": 746.46,
+      "wire_p95_ms": 1.447,
+      "verified_wire_p95_ms": 1.447,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79757312,
+      "rss_peak_bytes": 79757312,
+      "rss_end_bytes": 79757312,
+      "peak_connections": 8,
+      "peak_active_connections": 1,
+      "samples": 37,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 0.74,
+        "recorded_ms": 77
+      },
+      "cumulative_journal": {
+        "attempts": 2513,
+        "receipts": 2513,
+        "faults": 0,
+        "settled_nusd": 25130000000,
+        "jobs": 2513,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 25130000000
+      },
+      "balanced": true
+    },
+    {
+      "block": 3,
+      "clients": 10,
+      "warmup_jobs": 10,
+      "warmup_errors": 0,
+      "duration_s": 0.383089,
+      "offered": 300,
+      "verified": 300,
+      "status_counts": {
+        "200": 300
+      },
+      "errors": 0,
+      "posted_per_s": 783.11,
+      "verified_per_s": 783.11,
+      "wire_p95_ms": 16.215,
+      "verified_wire_p95_ms": 16.215,
+      "wire_over_10s": 0,
+      "rss_start_bytes": 79757312,
+      "rss_peak_bytes": 79757312,
+      "rss_end_bytes": 79757312,
+      "peak_connections": 8,
+      "peak_active_connections": 7,
+      "samples": 35,
+      "series_journal": {
+        "jobs": 300,
+        "delivered": 300,
+        "wall_ms": 12.625,
+        "recorded_ms": 77
+      },
+      "cumulative_journal": {
+        "attempts": 2823,
+        "receipts": 2823,
+        "faults": 0,
+        "settled_nusd": 28230000000,
+        "jobs": 2823,
+        "active": 0,
+        "held_nusd": 0,
+        "spent_nusd": 28230000000
+      },
+      "balanced": true
+    }
+  ],
+  "postgresql": "16.16",
+  "source_unchanged": true
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="478" viewBox="0 0 640 478" role="img" aria-labelledby="title description">
+<title id="title">One dispatcher for local requests</title>
+<desc id="description">The CLI demo runs in memory. FastAPI claims jobs in PostgreSQL. Only the claimant dispatches. A separate verifier scores answers. Offline replay and passive forecasts cannot change a live route.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.5" y="0.5" width="639.000" height="477" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="20" y="33" text-anchor="start" fill="#3250a5" font-size="17" font-weight="700">LOCAL GATEWAY</text>
+<text x="620" y="33" text-anchor="end" fill="#16263d" font-size="18" font-weight="400">API default   ·   fixed mock-b   ·   local_only</text>
+<rect x="20" y="53" width="176.000" height="65" fill="#f1f5fb" stroke="#cbd5e1"/>
+<text x="108.0" y="79" text-anchor="middle" fill="#16263d" font-size="21" font-weight="700">CLI demo</text>
+<text x="108.0" y="104" text-anchor="middle" fill="#415772" font-size="18" font-weight="400">In memory</text>
+<rect x="225" y="53" width="214.000" height="65" fill="#f1f5fb" stroke="#cbd5e1"/>
+<text x="332.0" y="79" text-anchor="middle" fill="#16263d" font-size="21" font-weight="700">FastAPI</text>
+<text x="332.0" y="104" text-anchor="middle" fill="#415772" font-size="18" font-weight="400">Claim in PostgreSQL</text>
+<rect x="468" y="53" width="152.000" height="65" fill="#f1f5fb" stroke="#cbd5e1"/>
+<text x="544.0" y="79" text-anchor="middle" fill="#16263d" font-size="21" font-weight="700">MCP bridge</text>
+<text x="544.0" y="104" text-anchor="middle" fill="#415772" font-size="18" font-weight="400">Optional</text>
+<line x1="468" y1="85" x2="445" y2="85" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(440 85)" d="M9,-6 L0,0 L9,6 Z" fill="#415772"/>
+<line x1="108" y1="118" x2="108" y2="146" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(108 150)" d="M-6,-9 L0,0 L6,-9 Z" fill="#415772"/>
+<line x1="332" y1="118" x2="332" y2="146" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(332 150)" d="M-6,-9 L0,0 L6,-9 Z" fill="#415772"/>
+<rect x="20" y="151" width="600.000" height="67" fill="#16263d" stroke="none"/>
+<text x="320" y="178" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="700">Shared dispatcher</text>
+<text x="320" y="204" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="400">Policy checks privacy, task, deadline and budget</text>
+<line x1="116" y1="218" x2="116" y2="242" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(116 248)" d="M-6,-9 L0,0 L6,-9 Z" fill="#415772"/>
+<rect x="20" y="249" width="192.000" height="87" fill="#e5f4f0" stroke="none"/>
+<text x="116" y="275" text-anchor="middle" fill="#006c60" font-size="20" font-weight="700">Mock adapters</text>
+<text x="116" y="300" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">Buffered replies</text>
+<text x="116" y="322" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">Synthetic costs</text>
+<line x1="320" y1="218" x2="320" y2="242" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(320 248)" d="M-6,-9 L0,0 L6,-9 Z" fill="#415772"/>
+<rect x="224" y="249" width="192.000" height="87" fill="#e5f4f0" stroke="none"/>
+<text x="320" y="275" text-anchor="middle" fill="#006c60" font-size="20" font-weight="700">Ledger · API</text>
+<text x="320" y="300" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">Reserve and mark</text>
+<text x="320" y="322" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">Settle or hold</text>
+<line x1="524" y1="218" x2="524" y2="242" stroke="#415772" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(524 248)" d="M-6,-9 L0,0 L6,-9 Z" fill="#415772"/>
+<rect x="428" y="249" width="192.000" height="87" fill="#e5f4f0" stroke="none"/>
+<text x="524" y="275" text-anchor="middle" fill="#006c60" font-size="20" font-weight="700">Telemetry · API</text>
+<text x="524" y="300" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">Traces and</text>
+<text x="524" y="322" text-anchor="middle" fill="#16263d" font-size="18" font-weight="400">bounded metrics</text>
+<text x="20" y="366" text-anchor="start" fill="#16263d" font-size="19" font-weight="700">Verification</text>
+<text x="142" y="366" text-anchor="start" fill="#16263d" font-size="19" font-weight="400">A separate evaluator checks delivered fields.</text>
+<line x1="20" y1="386" x2="620" y2="386" stroke="#415772" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="20" y="415" text-anchor="start" fill="#3250a5" font-size="17" font-weight="700">OFFLINE RESEARCH</text>
+<text x="620" y="415" text-anchor="end" fill="#415772" font-size="18" font-weight="400">No live routing changes</text>
+<text x="20" y="442" text-anchor="start" fill="#16263d" font-size="19" font-weight="400">R04    Simulated hardware → matched policy runs</text>
+<text x="20" y="466" text-anchor="start" fill="#16263d" font-size="19" font-weight="400">R07    Reactive queue replay → passive observers</text>
+</g>
+</svg>

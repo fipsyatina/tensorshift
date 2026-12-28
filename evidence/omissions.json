@@ -1,0 +1,107 @@
+[
+  {
+    "path": "evidence/rc1/tensorshift-1.0.0rc1-source.tar.gz",
+    "mode": "0o644",
+    "sha256": "661b35c64517d80c904477a53689d7bad1165f30297b61ab24992bc20618de13",
+    "bytes": 5103134,
+    "reason": "Contains all 14 withheld dashboard screenshots."
+  },
+  {
+    "path": "reports/operations/ui/comparison-1440.png",
+    "mode": "0o644",
+    "sha256": "f6943c3165c95ea9aefb8089fb497f8011e517291b13688cfbe884fb1b8daaed",
+    "bytes": 168115,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/comparison-390.png",
+    "mode": "0o644",
+    "sha256": "dc882526c3611dba58d27804643648a103b62daaf0764c8c01e5945f8e8fd08c",
+    "bytes": 79042,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/drilldown-1440.png",
+    "mode": "0o644",
+    "sha256": "d0793abe9dc2831a40e09667dfeda4f4e1e314404a86d19a21d5a5a8eb8ba8a9",
+    "bytes": 139633,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/drilldown-390.png",
+    "mode": "0o644",
+    "sha256": "8b91d9260477bef419eb4d85640414ed7ab8754edbd4f7caa83bce4b2a9d6136",
+    "bytes": 51031,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/empty-1440.png",
+    "mode": "0o644",
+    "sha256": "5a966bf1f0c82aacd50ab0159373bd729cb809d0da742b73abcabbb904f8f3f9",
+    "bytes": 61444,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/empty-390.png",
+    "mode": "0o644",
+    "sha256": "10dfd4a7511806e1d6297d0e5e706e09b13b4d68515b9dfbb4b2d8da470e785a",
+    "bytes": 36476,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/forecast-1440.png",
+    "mode": "0o644",
+    "sha256": "505aac8fdd70f873784736af395294ed5d0db52a31e868611191222792afcd2b",
+    "bytes": 76816,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/forecast-390.png",
+    "mode": "0o644",
+    "sha256": "d96ebe0ba6ad6bdc6a275503e5d290921c54b19a1bc1511fbd05ef829ede4c6d",
+    "bytes": 53347,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/live-1440.png",
+    "mode": "0o644",
+    "sha256": "b6281edfb08fbce4bc508599b62960997b2e87e0a163f897b48d61b8a68886b1",
+    "bytes": 125162,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/live-390.png",
+    "mode": "0o644",
+    "sha256": "879dd8626aafa4edf3a82bddf9b70358bf34726b0cae12bd99260a85c7c96a71",
+    "bytes": 33546,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/restored-1440.png",
+    "mode": "0o644",
+    "sha256": "a78f075ca9912489d951a9a8a424c2beb0b0d66c41df41865090b776a2a329d8",
+    "bytes": 123839,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/restored-390.png",
+    "mode": "0o644",
+    "sha256": "4a99ddf0833f10a493316b94d49a30ab15b05b520d3200d88a924fcc553769d1",
+    "bytes": 35161,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/stale-1440.png",
+    "mode": "0o644",
+    "sha256": "e238f36347b4699a3ca1e86e532a1d66e4d7f72338c1c17e5edb9dc7e68ae6dc",
+    "bytes": 122180,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  },
+  {
+    "path": "reports/operations/ui/stale-390.png",
+    "mode": "0o644",
+    "sha256": "635575d2ebdbdc989f03a8f953ffa40416dca24790ad5d80dc40fdcb7b558466",
+    "bytes": 34072,
+    "reason": "Branded dashboard screenshot. Reuse and attribution unresolved."
+  }
+]

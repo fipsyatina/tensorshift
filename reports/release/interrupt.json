@@ -1,0 +1,64 @@
+{
+  "exit": "SIGKILL",
+  "synthetic": true,
+  "submitted": 7,
+  "phases": {
+    "reserved": {
+      "mock_calls": 0,
+      "duplicate_calls": 0,
+      "status": "deadline",
+      "cost_nusd": 0,
+      "held_nusd": 0
+    },
+    "marked": {
+      "mock_calls": 0,
+      "duplicate_calls": 0,
+      "status": "outcome_unknown",
+      "cost_nusd": null,
+      "held_nusd": 10000000
+    },
+    "sent": {
+      "mock_calls": 1,
+      "duplicate_calls": 0,
+      "status": "outcome_unknown",
+      "cost_nusd": null,
+      "held_nusd": 10000000
+    },
+    "settling": {
+      "mock_calls": 1,
+      "duplicate_calls": 0,
+      "status": "outcome_unknown",
+      "cost_nusd": null,
+      "held_nusd": 10000000
+    },
+    "pressure": {
+      "mock_calls": 1,
+      "duplicate_calls": 0,
+      "status": "outcome_unknown",
+      "cost_nusd": null,
+      "held_nusd": 10000000
+    },
+    "midnight": {
+      "mock_calls": 1,
+      "duplicate_calls": 0,
+      "status": "succeeded",
+      "cost_nusd": 10000000,
+      "held_nusd": 0
+    },
+    "output": {
+      "mock_calls": 1,
+      "duplicate_calls": 0,
+      "status": "succeeded",
+      "cost_nusd": 10000000,
+      "held_nusd": 0
+    }
+  },
+  "rollover": "Synthetic reservation moved to previous UTC day before settlement",
+  "summary": {
+    "balanced": true,
+    "spent_nusd": 20000000,
+    "held_nusd": 40000000,
+    "yesterday_spent": 10000000,
+    "repeated_calls": 0
+  }
+}

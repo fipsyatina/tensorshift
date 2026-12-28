@@ -1,0 +1,72 @@
+{
+  "action_s": 2,
+  "active": "fixed mock-b",
+  "alarm_limits_h": [
+    4,
+    1,
+    0.5
+  ],
+  "alpha": 0.05,
+  "calibration": {
+    "day": 1000,
+    "repeats": 1,
+    "seed": 17100000
+  },
+  "cap_s": 60,
+  "ceiling": 24,
+  "classes": [
+    "gradual",
+    "surprise"
+  ],
+  "clear_s": 30,
+  "comparisons": 2,
+  "coverage": 1,
+  "delta_s": 2,
+  "drain_end_s": 900,
+  "draws": 2400,
+  "energy_j": null,
+  "final_day": 1200,
+  "final_seed": 17300000,
+  "floor": 16,
+  "generator": "R05 paired-ramp-step-v1, fresh seed families",
+  "grids_s": [
+    15,
+    5
+  ],
+  "horizon_s": 300,
+  "informative_minimum": 18,
+  "invoice": null,
+  "minimum_valid": 2000,
+  "models": [
+    "dual-2-4-4",
+    "persistence-v1",
+    "trend-v1",
+    "flow-smooth-v2"
+  ],
+  "overhead_limits": [
+    4,
+    4,
+    4,
+    2
+  ],
+  "primary_end_s": 600,
+  "profiles": [
+    "steady",
+    "burst",
+    "overload"
+  ],
+  "reset_s": 15,
+  "seeds": {
+    "gradual": 71006,
+    "surprise": 71007
+  },
+  "step_s": 15,
+  "sustained_s": 1,
+  "threshold": 8,
+  "validation": {
+    "day": 1050,
+    "repeats": 6,
+    "seed": 17200000
+  },
+  "warm_s": 60
+}

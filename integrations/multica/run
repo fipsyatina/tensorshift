@@ -1,0 +1,27 @@
+#!/bin/sh
+set -eu
+here=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+cd "$here/../.."
+case "${1-}" in
+  teardown)
+    exec .venv/bin/python "$here/teardown.py" "${2-}" ;;
+  demo|test|smoke|contract|provider) ;;
+  *) echo "Use demo, test, contract, provider, smoke or teardown." >&2; exit 2 ;;
+esac
+export UV_PROJECT_ENVIRONMENT="${R06_ENV:-$here/.venv}"
+./scripts/with-uv sync --no-editable --frozen --project "$here" --quiet
+bridge=$UV_PROJECT_ENVIRONMENT/bin
+unset UV_PROJECT_ENVIRONMENT TS_OTLP_PORT TS_SHADOW_SNAPSHOT
+export TS_R06_BRIDGE="$bridge/tensorshift-mcp"
+if [ "$1" = test ]; then
+  (cd "$here" && "$bridge/mypy" --strict src tests && "$bridge/python" -m pytest -q tests --tb=short)
+  (cd "$here" && MYPYPATH="$here/src:$here/../../src" ../../.venv/bin/mypy --strict launcher.py client.py harness.py teardown.py provider_probe.py reproduce.py)
+fi
+export PYTHONPATH="$here/src"
+if [ "$1" = provider ]; then
+    exec .venv/bin/python "$here/provider_probe.py"
+fi
+if [ "$1" = contract ]; then
+    exec .venv/bin/python -c 'import sys; sys.path.insert(0,"integrations/multica"); from client import contract; print(contract())'
+fi
+exec .venv/bin/python scripts/postgres.py run -- .venv/bin/python "$here/harness.py" "$@"

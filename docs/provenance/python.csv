@@ -1,0 +1,98 @@
+lock,distribution,version,dependency,declared_terms,evidence,upstream,if_bundled
+root,alembic,1.20.1,runtime direct,MIT,installed METADATA,https://pypi.org/project/alembic/1.20.1/,retain
+root,annotated-doc,0.0.7,runtime indirect,MIT,installed METADATA,https://pypi.org/project/annotated-doc/0.0.7/,retain
+root,annotated-types,0.8.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/annotated-types/0.8.0/,retain
+root,anyio,4.16.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/anyio/4.16.0/,retain
+root,ast-serialize,0.13.1,dev indirect,MIT,installed METADATA,https://pypi.org/project/ast-serialize/0.13.1/,retain
+root,certifi,2026.11.20,runtime indirect,MPL-2.0,installed METADATA,https://pypi.org/project/certifi/2026.11.20/,MPL
+root,cffi,2.1.1,dev indirect,MIT-0,installed METADATA,https://pypi.org/project/cffi/2.1.1/,permissive
+root,click,8.5.1,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/click/8.5.1/,retain + no endorsement
+root,colorama,0.4.6,dev indirect,BSD-3-Clause,tag 0.4.6 LICENSE.txt,https://pypi.org/project/colorama/0.4.6/,retain + no endorsement
+root,cryptography,51.0.1,dev direct,Apache-2.0 OR BSD-3-Clause,installed METADATA,https://pypi.org/project/cryptography/51.0.1/,Apache or retain + no endorsement
+root,fastapi,0.169.1,runtime direct,MIT,installed METADATA,https://pypi.org/project/fastapi/0.169.1/,retain
+root,greenlet,3.5.6,dev indirect,MIT AND PSF-2.0,installed METADATA,https://pypi.org/project/greenlet/3.5.6/,retain + PSF
+root,h11,0.16.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/h11/0.16.0/,retain
+root,httpcore,1.0.9,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpcore/1.0.9/,retain + no endorsement
+root,httpcore2,2.18.2,dev indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpcore2/2.18.2/,retain + no endorsement
+root,httpx,0.29.0,runtime direct,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpx/0.29.0/,retain + no endorsement
+root,httpx2,2.18.2,dev direct,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpx2/2.18.2/,retain + no endorsement
+root,httpx2-jsfetch,1.0,dev indirect,BSD-3-Clause,PyPI version metadata,https://pypi.org/project/httpx2-jsfetch/1.0/,retain + no endorsement
+root,idna,3.22,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/idna/3.22/,retain + no endorsement
+root,iniconfig,2.3.1,dev indirect,MIT,installed METADATA,https://pypi.org/project/iniconfig/2.3.1/,retain
+root,librt,0.17.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/librt/0.17.0/,retain
+root,mako,1.4.3,runtime indirect,MIT,installed METADATA,https://pypi.org/project/mako/1.4.3/,retain
+root,markupsafe,3.0.4,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/markupsafe/3.0.4/,retain + no endorsement
+root,mypy,2.5.0,dev direct,MIT,installed METADATA,https://pypi.org/project/mypy/2.5.0/,retain
+root,mypy-extensions,1.2.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/mypy-extensions/1.2.0/,retain
+root,opentelemetry-api,1.46.2,runtime indirect,Apache-2.0,installed METADATA,https://pypi.org/project/opentelemetry-api/1.46.2/,Apache
+root,opentelemetry-exporter-otlp-proto-common,1.46.2,runtime direct,Apache-2.0,installed METADATA,https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/1.46.2/,Apache
+root,opentelemetry-proto,1.46.2,runtime indirect,Apache-2.0,installed METADATA,https://pypi.org/project/opentelemetry-proto/1.46.2/,Apache
+root,opentelemetry-sdk,1.46.2,runtime direct,Apache-2.0,installed METADATA,https://pypi.org/project/opentelemetry-sdk/1.46.2/,Apache
+root,opentelemetry-semantic-conventions,0.67b2,runtime indirect,Apache-2.0,installed METADATA,https://pypi.org/project/opentelemetry-semantic-conventions/0.67b2/,Apache
+root,packaging,26.4,dev indirect,Apache-2.0 OR BSD-2-Clause,installed METADATA,https://pypi.org/project/packaging/26.4/,Apache or retain
+root,pathspec,1.1.1,dev indirect,MPL-2.0,installed METADATA,https://pypi.org/project/pathspec/1.1.1/,MPL
+root,playwright,1.66.1,dev direct,Apache-2.0,installed METADATA,https://pypi.org/project/playwright/1.66.1/,Apache
+root,pluggy,1.7.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/pluggy/1.7.0/,retain
+root,prometheus-client,0.27.0,runtime direct,Apache-2.0 AND BSD-2-Clause,installed METADATA,https://pypi.org/project/prometheus-client/0.27.0/,Apache + retain
+root,protobuf,7.37.1,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/protobuf/7.37.1/,retain + no endorsement
+root,psutil,7.2.2,runtime direct,BSD-3-Clause,installed METADATA,https://pypi.org/project/psutil/7.2.2/,retain + no endorsement
+root,psycopg,3.3.11,runtime direct,LGPL-3.0-only,installed METADATA,https://pypi.org/project/psycopg/3.3.11/,LGPL
+root,psycopg-binary,3.3.11,runtime indirect,LGPL-3.0-only,installed METADATA,https://pypi.org/project/psycopg-binary/3.3.11/,LGPL
+root,psycopg-pool,3.3.4,runtime indirect,LGPL-3.0-only,installed METADATA,https://pypi.org/project/psycopg-pool/3.3.4/,LGPL
+root,pycparser,3.12,dev indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/pycparser/3.12/,retain + no endorsement
+root,pydantic,2.14.4,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pydantic/2.14.4/,retain
+root,pydantic-core,2.50.5,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pydantic-core/2.50.5/,retain
+root,pygments,2.21.1,dev indirect,BSD-2-Clause,installed METADATA,https://pypi.org/project/pygments/2.21.1/,retain
+root,pytest,9.2.0,dev direct,MIT,installed METADATA,https://pypi.org/project/pytest/9.2.0/,retain
+root,pytest-socket,0.8.1,dev direct,MIT,installed METADATA,https://pypi.org/project/pytest-socket/0.8.1/,retain
+root,ruff,0.17.8,dev direct,MIT,installed METADATA,https://pypi.org/project/ruff/0.17.8/,retain
+root,sqlalchemy,2.1.10,runtime indirect,MIT,installed METADATA,https://pypi.org/project/sqlalchemy/2.1.10/,retain
+root,starlette,1.11.2,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/starlette/1.11.2/,retain + no endorsement
+root,truststore,0.10.5,dev indirect,MIT,installed METADATA,https://pypi.org/project/truststore/0.10.5/,retain
+root,types-psutil,7.2.2.20261223,dev direct,Apache-2.0,installed METADATA,https://pypi.org/project/types-psutil/7.2.2.20261223/,Apache
+root,typing-extensions,4.16.0,runtime indirect,PSF-2.0,installed METADATA,https://pypi.org/project/typing-extensions/4.16.0/,PSF
+root,typing-inspection,0.4.5,runtime indirect,MIT,installed METADATA,https://pypi.org/project/typing-inspection/0.4.5/,retain
+root,tzdata,2026.6,runtime indirect,Apache-2.0,PyPI version metadata,https://pypi.org/project/tzdata/2026.6/,Apache
+root,uvicorn,0.58.0,runtime direct,BSD-3-Clause,installed METADATA,https://pypi.org/project/uvicorn/0.58.0/,retain + no endorsement
+bridge,annotated-types,0.9.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/annotated-types/0.9.0/,retain
+bridge,anyio,4.16.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/anyio/4.16.0/,retain
+bridge,ast-serialize,0.13.1,dev indirect,MIT,installed METADATA,https://pypi.org/project/ast-serialize/0.13.1/,retain
+bridge,attrs,26.1.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/attrs/26.1.0/,retain
+bridge,certifi,2026.11.20,runtime indirect,MPL-2.0,installed METADATA,https://pypi.org/project/certifi/2026.11.20/,MPL
+bridge,cffi,2.1.1,runtime indirect,MIT-0,installed METADATA,https://pypi.org/project/cffi/2.1.1/,permissive
+bridge,click,8.5.1,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/click/8.5.1/,retain + no endorsement
+bridge,colorama,0.4.6,dev indirect,BSD-3-Clause,tag 0.4.6 LICENSE.txt,https://pypi.org/project/colorama/0.4.6/,retain + no endorsement
+bridge,cryptography,51.0.1,runtime indirect,Apache-2.0 OR BSD-3-Clause,installed METADATA,https://pypi.org/project/cryptography/51.0.1/,Apache or retain + no endorsement
+bridge,h11,0.16.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/h11/0.16.0/,retain
+bridge,httpcore,1.0.9,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpcore/1.0.9/,retain + no endorsement
+bridge,httpx,0.29.0,runtime direct,BSD-3-Clause,installed METADATA,https://pypi.org/project/httpx/0.29.0/,retain + no endorsement
+bridge,httpx-sse,0.4.3,runtime indirect,MIT,installed METADATA,https://pypi.org/project/httpx-sse/0.4.3/,retain
+bridge,idna,3.22,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/idna/3.22/,retain + no endorsement
+bridge,iniconfig,2.3.1,dev indirect,MIT,installed METADATA,https://pypi.org/project/iniconfig/2.3.1/,retain
+bridge,jsonschema,4.26.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/jsonschema/4.26.0/,retain
+bridge,jsonschema-specifications,2025.9.1,runtime indirect,MIT,installed METADATA,https://pypi.org/project/jsonschema-specifications/2025.9.1/,retain
+bridge,librt,0.17.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/librt/0.17.0/,retain
+bridge,mcp,1.30.0,runtime direct,MIT,installed METADATA,https://pypi.org/project/mcp/1.30.0/,retain
+bridge,mypy,2.5.0,dev direct,MIT,installed METADATA,https://pypi.org/project/mypy/2.5.0/,retain
+bridge,mypy-extensions,1.2.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/mypy-extensions/1.2.0/,retain
+bridge,packaging,26.4,dev indirect,Apache-2.0 OR BSD-2-Clause,installed METADATA,https://pypi.org/project/packaging/26.4/,Apache or retain
+bridge,pathspec,1.1.1,dev indirect,MPL-2.0,installed METADATA,https://pypi.org/project/pathspec/1.1.1/,MPL
+bridge,pluggy,1.7.0,dev indirect,MIT,installed METADATA,https://pypi.org/project/pluggy/1.7.0/,retain
+bridge,pycparser,3.12,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/pycparser/3.12/,retain + no endorsement
+bridge,pydantic,2.14.4,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pydantic/2.14.4/,retain
+bridge,pydantic-core,2.50.5,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pydantic-core/2.50.5/,retain
+bridge,pydantic-settings,2.16.4,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pydantic-settings/2.16.4/,retain
+bridge,pygments,2.21.1,dev indirect,BSD-2-Clause,installed METADATA,https://pypi.org/project/pygments/2.21.1/,retain
+bridge,pyjwt,2.15.1,runtime indirect,MIT,installed METADATA,https://pypi.org/project/pyjwt/2.15.1/,retain
+bridge,pytest,9.2.0,dev direct,MIT,installed METADATA,https://pypi.org/project/pytest/9.2.0/,retain
+bridge,pytest-socket,0.8.1,dev direct,MIT,installed METADATA,https://pypi.org/project/pytest-socket/0.8.1/,retain
+bridge,python-dotenv,1.2.5,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/python-dotenv/1.2.5/,retain + no endorsement
+bridge,python-multipart,0.0.37,runtime indirect,Apache-2.0,installed METADATA,https://pypi.org/project/python-multipart/0.0.37/,Apache
+bridge,pywin32,312,runtime indirect,PSF metadata / mixed upstream,PyPI + b312 component files,https://pypi.org/project/pywin32/312/,review exact wheel
+bridge,referencing,0.37.0,runtime indirect,MIT,installed METADATA,https://pypi.org/project/referencing/0.37.0/,retain
+bridge,rpds-py,2026.12.2,runtime indirect,MIT,installed METADATA,https://pypi.org/project/rpds-py/2026.12.2/,retain
+bridge,sse-starlette,5.0.0,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/sse-starlette/5.0.0/,retain + no endorsement
+bridge,starlette,1.11.2,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/starlette/1.11.2/,retain + no endorsement
+bridge,typing-extensions,4.16.0,runtime indirect,PSF-2.0,installed METADATA,https://pypi.org/project/typing-extensions/4.16.0/,PSF
+bridge,typing-inspection,0.4.5,runtime indirect,MIT,installed METADATA,https://pypi.org/project/typing-inspection/0.4.5/,retain
+bridge,uvicorn,0.58.0,runtime indirect,BSD-3-Clause,installed METADATA,https://pypi.org/project/uvicorn/0.58.0/,retain + no endorsement

@@ -1,0 +1,10 @@
+apiVersion: 1
+datasources:
+  - name: TensorShift metrics
+    type: prometheus
+    uid: ts-prom
+    url: ${TS_PROMETHEUS_URL}
+    access: proxy
+    editable: false
+    jsonData:
+      timeInterval: 15s

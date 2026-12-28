@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>TensorShift · Local CLI recording</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e5e9f1;background:#10151d;font:16px system-ui}
+main{width:min(100%,1080px);padding:clamp(16px,4vw,48px);margin:auto}header,footer{display:flex;align-items:center;gap:16px}
+header{margin-bottom:20px;justify-content:space-between}h1{font-size:clamp(19px,3vw,26px);font-weight:550;margin:0}
+header span{font-size:13px;color:#7adcca}pre{height:65vh;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere;border-radius:10px;
+border:1px solid #334053;background:#080e15;padding:18px;line-height:1.55;font:14px/1.55 ui-monospace,monospace}
+b{color:#7adcca}button{background:#96ebd5;border:0;border-radius:6px;color:#0b211f;font:inherit;padding:9px 16px;cursor:pointer}
+input{flex:1;min-width:40px;accent-color:#7adcca}p{color:#abb7ca;font-size:14px;line-height:1.5}output{font-variant-numeric:tabular-nums;font-size:14px}
+</style><main><header><h1>TensorShift / Terminal</h1><span>RECORDED LOCALLY</span></header>
+<pre tabindex="0" aria-label="Recorded terminal" id="screenOut"></pre><footer><button id="play">Play</button>
+<input aria-label="Recording time" type="range" min="0" value="0" step="0.001" id="pos"><output id="clock"></output></footer>
+<p>Recorded from the installed CLI. Each order has an independent verdict. The last two lines show the paired cost difference and the policy that remains active. All amounts are simulated.</p>
+</main><script>
+const data=[[0.0, "o", "$ tensorshift --version\r\n"], [0.029, "o", "tensorshift 1.0.0rc1\r\n"], [0.033, "o", "\r\n"], [1.193, "o", "$ tensorshift doctor\r\n"], [1.241, "o", "OK offline | fixed mock-b | local_only | 127.0.0.1:8787\r\n"], [1.244, "o", "\r\n"], [2.404, "o", "$ tensorshift demo\r\n"], [2.466, "o", "{\"id\": \"temporary-01\", \"order\": \"TS-101\", \"backend\": \"mock-b\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": true, \"elapsed_ms\": 35, \"synthetic_nusd\": 10000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-02\", \"order\": \"TS-102\", \"backend\": \"mock-a\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": false, \"elapsed_ms\": 49, \"synthetic_nusd\": 3000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-03\", \"order\": \"TS-103\", \"backend\": \"mock-b\", \"reason\": \"fixed\", \"status\": \"schema\", \"schema\": false, \"verified\": null, \"elapsed_ms\": 57, \"synthetic_nusd\": 10000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-04\", \"order\": \"TS-104\", \"backend\": \"mock-a\", \"reason\": \"fixed\", \"status\": \"schema\", \"schema\": false, \"verified\": null, \"elapsed_ms\": 64, \"synthetic_nusd\": 3000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-05\", \"order\": \"TS-105\", \"backend\": \"mock-b\", \"reason\": \"fixed\", \"status\": \"pre_dispatch\", \"schema\": null, \"verified\": null, \"elapsed_ms\": 1, \"synthetic_nusd\": 0}\r\n"], [2.466, "o", "{\"id\": \"temporary-06\", \"order\": \"TS-106\", \"backend\": \"mock-a\", \"reason\": \"fixed\", \"status\": \"deadline\", \"schema\": null, \"verified\": null, \"elapsed_ms\": 5000, \"synthetic_nusd\": null}\r\n"], [2.466, "o", "{\"id\": \"temporary-07\", \"order\": \"TS-107\", \"backend\": \"mock-b\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": true, \"elapsed_ms\": 40, \"synthetic_nusd\": 10000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-08\", \"order\": \"TS-108\", \"backend\": \"mock-a\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": true, \"elapsed_ms\": 66, \"synthetic_nusd\": 3000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-09\", \"order\": \"TS-109\", \"backend\": \"mock-b\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": true, \"elapsed_ms\": 31, \"synthetic_nusd\": 10000000}\r\n"], [2.466, "o", "{\"id\": \"temporary-10\", \"order\": \"TS-110\", \"backend\": \"mock-a\", \"reason\": \"fixed\", \"status\": \"succeeded\", \"schema\": true, \"verified\": true, \"elapsed_ms\": 35, \"synthetic_nusd\": 3000000}\r\n"], [2.47, "o", "\r\n"], [4.88, "o", "$ tensorshift bench --suite predictive\r\n"], [10.655, "o", "{\r\n"], [10.655, "o", "  \"directory\": \"runs/predictive-v1\",\r\n"], [10.655, "o", "  \"arms\": 144,\r\n"], [10.655, "o", "  \"jobs\": 136188,\r\n"], [10.655, "o", "  \"failed_gates\": [\r\n"], [10.655, "o", "    \"cost_upper_bound\"\r\n"], [10.655, "o", "  ],\r\n"], [10.655, "o", "  \"active\": \"fixed mock-b\"\r\n"], [10.655, "o", "}\r\n"], [10.659, "o", "\r\n"], [11.819, "o", "$ python scripts/brief.py\r\n"], [11.852, "o", "reactive     94.09% timely and verified   1,149,302 nUSD each\r\n"], [11.852, "o", "predictive   96.11% timely and verified   1,331,578 nUSD each\r\n"], [11.852, "o", "Paired 95% interval   +168,941 to +195,388 nUSD per success\r\n"], [11.852, "o", "Active policy         fixed/mock-b\r\n"], [11.855, "o", "\r\n"]], end=data.at(-1)[0], log=document.querySelector('pre'), slider=document.querySelector('input'), btn=document.querySelector('button');
+slider.max=end;let playing=false,stamp=0,t=0,last=-1;
+function render(x){
+ t=Math.min(x,end);slider.value=t;clock.textContent=t.toFixed(1)+' / '+end.toFixed(1)+' s';
+ let visible=data.filter(row=>row[0]<=t); if(visible.length!==last){last=visible.length;log.replaceChildren();
+ for(const [,kind,line] of visible){let el=document.createElement(line.startsWith('$ ')?'b':'span');el.textContent=line;log.append(el)}
+ log.scrollTop=log.scrollHeight}
+ if(t>=end)playing=false;btn.textContent=playing?'Pause':t>=end?'Replay':'Play'
+}
+function tick(now){if(playing){render((now-stamp)/1000);if(playing)requestAnimationFrame(tick)}}
+slider.oninput=()=>{playing=false;render(+slider.value)};
+btn.onclick=()=>{playing=!playing;if(t>=end)t=0;stamp=performance.now()-t*1000;render(t);if(playing)requestAnimationFrame(tick)};
+render(0);
+</script></html>

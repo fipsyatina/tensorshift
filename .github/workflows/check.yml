@@ -1,0 +1,74 @@
+name: Local gateway and research integrity
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TS_PGBIN: /usr/lib/postgresql/16/bin
+      PYTHONNOUSERSITE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+          checksum: 5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9
+          enable-cache: false
+      - name: Check tools and run the in-memory example
+        run: |
+          for tool in initdb postgres pg_ctl; do
+            "$TS_PGBIN/$tool" --version | grep -E 'PostgreSQL\) 16\.'
+          done
+          uv python install "$(cat .python-version)"
+          uv sync --frozen
+          .venv/bin/python -c 'import platform, pathlib; assert platform.python_version() == pathlib.Path(".python-version").read_text().strip()'
+          uv run --frozen tensorshift doctor --profile config/offline.toml
+          uv run --frozen tensorshift demo > "$RUNNER_TEMP/demo.jsonl"
+          diff -u fixtures/smoke/expected.jsonl "$RUNNER_TEMP/demo.jsonl"
+      - name: Verify the public subset and require refusal of full verification
+        run: |
+          git ls-files --error-unmatch reports/release/demo.cast
+          .venv/bin/python scripts/check-assets.py
+          .venv/bin/python docs/figures/render.py --check
+          .venv/bin/python scripts/public-evidence.py --restore
+          .venv/bin/python scripts/public-evidence.py --restore
+          .venv/bin/python scripts/public-evidence.py --check
+          .venv/bin/python scripts/check-links.py
+          .venv/bin/python -m pytest -q tests/test_public_evidence.py::test_strict_refusal
+      - name: Quality
+        run: |
+          uv run --frozen ruff format --check .
+          uv run --frozen ruff check .
+          uv run --frozen mypy src research/r05 research/r07
+          MYPYPATH=src uv run --frozen mypy --strict scripts/check-junit.py scripts/check-links.py scripts/check-assets.py scripts/check-roster.py scripts/restore-evidence.py scripts/public-evidence.py docs/figures/render.py tests/test_restore_evidence.py tests/test_public_*.py full_only
+          uv run --frozen mypy --strict --explicit-package-bases integrations/multica_live tests/test_r08_live.py
+      - name: Core
+        run: |
+          out="$RUNNER_TEMP"
+          .venv/bin/python -m pytest -q --collect-only > "$out/core.ids"
+          .venv/bin/python -m pytest -q --collect-only full_only > "$out/full.ids"
+          .venv/bin/python scripts/check-roster.py full_only "$out/full.ids"
+          uv run --frozen python scripts/postgres.py run -- .venv/bin/python -m pytest -q --tb=short -ra --junitxml="$out/core.xml"
+          .venv/bin/python scripts/check-junit.py "$out/core.xml"
+          .venv/bin/python scripts/check-roster.py core "$out/core.ids" "$out/core.xml"
+          uv run --frozen python scripts/postgres.py run -- .venv/bin/python scripts/walkthrough.py
+      - name: Bridge
+        run: |
+          out="$RUNNER_TEMP"
+          PYTEST_ADDOPTS="--junitxml=$out/bridge.xml" ./integrations/multica/run test
+          (cd integrations/multica && .venv/bin/python -m pytest -q tests --collect-only) > "$out/bridge.ids"
+          .venv/bin/python scripts/check-junit.py "$out/bridge.xml"
+          .venv/bin/python scripts/check-roster.py bridge "$out/bridge.ids" "$out/bridge.xml"
+      - name: Install a fresh wheel outside the checkout and recheck the tree
+        run: |
+          sh scripts/check-wheel.sh
+          .venv/bin/python scripts/public-evidence.py --check
+          .venv/bin/python scripts/check-assets.py
+          git diff --exit-code HEAD
+          test -z "$(git status --porcelain --untracked-files=normal)"

@@ -1,0 +1,24 @@
+{
+  "per_stratum": {
+    "calibration": 100,
+    "test": 100,
+    "validation": 50
+  },
+  "seed": 13217,
+  "sha256": "f506b96ad84c152653a46a3a82c692944f1bafd3bbdd4ea4b93a278b8f9bf774",
+  "strata": [
+    "single",
+    "multi"
+  ],
+  "versions": {
+    "dataset": "orders-v1",
+    "decoder": "greedy-128",
+    "generator": "orders-gen-v1",
+    "mock-a": "mock-a-v1",
+    "mock-b": "mock-b-v1",
+    "parser": "item-v1",
+    "price": "mock-price-v1",
+    "prompt": "order-v1",
+    "validator": "exact-v1"
+  }
+}

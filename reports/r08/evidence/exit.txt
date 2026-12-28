@@ -1,0 +1,9 @@
+preflight 1
+renderer 0
+model 0
+turn 0
+recovery 0
+smoke 1
+missing-flag 2
+types 0
+tests 0

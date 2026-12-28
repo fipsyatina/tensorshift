@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tensorshift_r06": {
+      "command": "/usr/bin/env",
+      "args": ["-i", "/absolute/venv/bin/tensorshift-mcp", "--scope", "/private/task/grant.sock"]
+    }
+  }
+}

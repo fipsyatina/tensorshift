@@ -1,0 +1,23 @@
+groups:
+  - name: tensorshift-local
+    rules:
+      - alert: TensorShiftDailyAllowance
+        expr: ts_daily_spend_ratio >= 0.80
+        annotations:
+          summary: At least 80% of today's UTC allowance is settled.
+      - alert: TensorShiftUnresolvedCharge
+        expr: ts_oldest_unknown_seconds > 900
+        annotations:
+          summary: An unresolved dispatch holds funds for more than 15 minutes.
+      - alert: TensorShiftTerminalFailures
+        expr: (ts_recent_terminal_jobs >= 20) and (ts_recent_failures >= 0.20 * ts_recent_terminal_jobs)
+        annotations:
+          summary: At least 20% of 20 or more terminal jobs failed in five minutes.
+      - alert: TensorShiftMemoryFalseAlarm
+        expr: ts_forecast_memory_false_alarms > 0
+        annotations:
+          summary: A comparable window predicted a memory breach that did not occur.
+      - alert: TensorShiftMissedPeak
+        expr: ts_forecast_queue_misses > 0
+        annotations:
+          summary: A comparable window missed a queue threshold crossing.

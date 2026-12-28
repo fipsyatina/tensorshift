@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Forecasting"
+  short_description: "Audit five-minute forecasts and routing experiments"
+  default_prompt: "Use $tensorshift-forecasting to check for future-data leakage and compare five-minute forecasts with observed outcomes."

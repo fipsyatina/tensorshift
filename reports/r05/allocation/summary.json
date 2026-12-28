@@ -1,0 +1,4888 @@
+{
+  "draws": 2000,
+  "effects": {
+    "burst": {
+      "api_only-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            2867757.0386801204,
+            2888454.4328380767
+          ],
+          "estimate": 2878506.8810474556,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.16313954431200844,
+            0.17376014067058304
+          ],
+          "estimate": 0.16853396901072704,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -4604.0,
+            -4582.0
+          ],
+          "estimate": -4595.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.1540822835273481,
+            -0.1439194240075541
+          ],
+          "estimate": -0.14894715931664682,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "local-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -158408.06573763175,
+            -138887.90514397726
+          ],
+          "estimate": -148924.4931409693,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.13171827370447617,
+            0.14961465869770368
+          ],
+          "estimate": 0.14080254270957487,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.14679044045032597,
+            -0.12884245917387127
+          ],
+          "estimate": -0.1378228049264998,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -483.2515925024636,
+            2358.967466212809
+          ],
+          "estimate": 1004.9059704018291,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.0013929793839051186,
+            0.001320528211284512
+          ],
+          "estimate": -7.945967421534028e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            134.0,
+            150.0
+          ],
+          "estimate": 141.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0015576323987538387,
+            0.0012639728245842363
+          ],
+          "estimate": -0.00011918951132294797,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-wait": {
+        "cost_nusd": {
+          "ci95": [
+            -454.45845875842497,
+            250.8788376969751
+          ],
+          "estimate": -101.25200443877839,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -16.0,
+            -10.0
+          ],
+          "estimate": -12.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.00019513718143859826,
+            0.00035788134245273717
+          ],
+          "estimate": 7.945967421540967e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2-disabled": {
+        "cost_nusd": {
+          "ci95": [
+            2958.919090874493,
+            4028.3916125257965
+          ],
+          "estimate": 3502.7901746151038,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.003993131813281155,
+            -0.0027634266490448103
+          ],
+          "estimate": -0.003416765991259438,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -40.0,
+            -23.0
+          ],
+          "estimate": -32.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.002423712650985399,
+            0.004075075428078834
+          ],
+          "estimate": 0.003297576479936337,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -1230.9998559248634,
+            1762.6627432177775
+          ],
+          "estimate": 331.5439501143992,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.0013694342280303647,
+            0.0017154711561477715
+          ],
+          "estimate": 7.945967421533334e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            148.0,
+            165.0
+          ],
+          "estimate": 156.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0016785899844130592,
+            0.0016602102933038765
+          ],
+          "estimate": 3.9729837107760346e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2_wait": {
+        "cost_nusd": {
+          "ci95": [
+            -303.77240033773705,
+            202.62741019227542
+          ],
+          "estimate": -50.540533010149375,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -11.0,
+            -5.0
+          ],
+          "estimate": -8.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0001586546089163976,
+            0.000239654896948438
+          ],
+          "estimate": 3.9729837107760346e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_wait-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -1228.3410457402933,
+            1848.726696461672
+          ],
+          "estimate": 382.08448312454857,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.0013694342280303647,
+            0.0017154711561477715
+          ],
+          "estimate": 7.945967421533334e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            155.0,
+            173.0
+          ],
+          "estimate": 164.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0017421602787456303,
+            0.0016170380595542655
+          ],
+          "estimate": 0.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "wait-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -388.6675874646753,
+            2449.4589322032407
+          ],
+          "estimate": 1106.1579748406075,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.0013929793839051186,
+            0.001320528211284512
+          ],
+          "estimate": -7.945967421534028e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            146.0,
+            161.0
+          ],
+          "estimate": 153.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0015986571280124373,
+            0.001153861457048433
+          ],
+          "estimate": -0.00019864918553835764,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      }
+    },
+    "mix": {
+      "api_only-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            2914994.874494293,
+            2925770.471080417
+          ],
+          "estimate": 2920424.803489184,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.17356943880175268,
+            0.1788760006567426
+          ],
+          "estimate": 0.17631368393966745,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -4602.0,
+            -4589.0
+          ],
+          "estimate": -4595.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.1589988213805814,
+            -0.15356091675993844
+          ],
+          "estimate": -0.15628807482617268,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "local-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -109786.65861036023,
+            -101864.58131359704
+          ],
+          "estimate": -105843.19984865445,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.09760789449136176,
+            0.105115608041153
+          ],
+          "estimate": 0.10136447836137753,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.10325444903083725,
+            -0.09577892472886096
+          ],
+          "estimate": -0.099488980555418,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -345.0283408658579,
+            728.4412313569337
+          ],
+          "estimate": 209.75616323854774,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.00046831301045993645,
+            0.000570248306168402
+          ],
+          "estimate": 4.7808336940249885e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            150.0,
+            159.0
+          ],
+          "estimate": 155.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.000589784257786552,
+            0.0005511478916330192
+          ],
+          "estimate": -3.044297523113748e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-wait": {
+        "cost_nusd": {
+          "ci95": [
+            -176.65088966675103,
+            91.70495831710286
+          ],
+          "estimate": -43.40143077028915,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -10.0,
+            -6.0
+          ],
+          "estimate": -7.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -7.568450602946086e-05,
+            0.0001444752218634493
+          ],
+          "estimate": 3.5773419948315066e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2-disabled": {
+        "cost_nusd": {
+          "ci95": [
+            4641.925952193094,
+            5491.949695233023
+          ],
+          "estimate": 5065.18625234277,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.00559953463022398,
+            -0.004796059438083464
+          ],
+          "estimate": -0.0051972806371184226,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -83.0,
+            -74.0
+          ],
+          "estimate": -78.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.004582151193325279,
+            0.005472439642379867
+          ],
+          "estimate": 0.0050461084574926485,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -1287.9000153446104,
+            -34.716301780659705
+          ],
+          "estimate": -656.3349561044015,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.00027502875288479625,
+            0.0014629101023097453
+          ],
+          "estimate": 0.0008530172650805731,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            162.0,
+            176.0
+          ],
+          "estimate": 168.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0014082882747192826,
+            -9.013615416186838e-05
+          ],
+          "estimate": -0.000738992532960836,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2_wait": {
+        "cost_nusd": {
+          "ci95": [
+            -154.26464923773892,
+            72.59035470616072
+          ],
+          "estimate": -38.56229939451441,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -8.0,
+            -5.0
+          ],
+          "estimate": -7.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -6.0311736149287754e-05,
+            0.0001273562228405467
+          ],
+          "estimate": 3.1817002788869786e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_wait-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -1218.21912990883,
+            -26.482883529970422
+          ],
+          "estimate": -617.7726567098871,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.00027502875288479625,
+            0.0014629101023097453
+          ],
+          "estimate": 0.0008530172650805731,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            169.0,
+            182.0
+          ],
+          "estimate": 175.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0014121508262735505,
+            -0.00012453881014262702
+          ],
+          "estimate": -0.0007708095357497058,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "wait-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -301.5654304877389,
+            791.9953064275905
+          ],
+          "estimate": 253.1575940088369,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.00046831301045993645,
+            0.000570248306168402
+          ],
+          "estimate": 4.7808336940249885e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            158.0,
+            167.0
+          ],
+          "estimate": 162.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0006150355343537139,
+            0.0005110067557307918
+          ],
+          "estimate": -6.621639517945255e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      }
+    },
+    "overload": {
+      "api_only-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            2843874.6005816627,
+            2859887.0542553375
+          ],
+          "estimate": 2852031.1199557898,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.1533411554363616,
+            0.16070235975066785
+          ],
+          "estimate": 0.15718942412169504,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -4668.0,
+            -4657.0
+          ],
+          "estimate": -4663.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.1425377460045819,
+            -0.13470401545467092
+          ],
+          "estimate": -0.13871785584932994,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "local-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -178849.0372474749,
+            -166335.64815161668
+          ],
+          "estimate": -172684.16949496523,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.15744885816286056,
+            0.1690117392390309
+          ],
+          "estimate": 0.1632908923745577,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.16643077179252352,
+            -0.15489229902857948
+          ],
+          "estimate": -0.1606441367397543,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -1205.7202300336212,
+            531.6638882532716
+          ],
+          "estimate": -366.8800188177265,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.000613172050503083,
+            0.0010497527556009786
+          ],
+          "estimate": 0.000222884685036083,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            172.0,
+            184.0
+          ],
+          "estimate": 178.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0009165393695319546,
+            0.0010095061832253727
+          ],
+          "estimate": 2.7860585629535528e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-wait": {
+        "cost_nusd": {
+          "ci95": [
+            -290.00413425127044,
+            217.63469645380974
+          ],
+          "estimate": -36.32137470925227,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -8.0,
+            -4.0
+          ],
+          "estimate": -5.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.00016739670228504977,
+            0.00022150847269908347
+          ],
+          "estimate": 2.7860585629535528e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2-disabled": {
+        "cost_nusd": {
+          "ci95": [
+            9753.810261951294,
+            11918.879038495244
+          ],
+          "estimate": 10834.990856819786,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.013205282112845142,
+            -0.011156356334021306
+          ],
+          "estimate": -0.012175075920095837,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -72.0,
+            -62.0
+          ],
+          "estimate": -67.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.010788711600704048,
+            0.012853825740822722
+          ],
+          "estimate": 0.01184074889254172,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -3257.178080839105,
+            -1079.1176826013252
+          ],
+          "estimate": -2147.189886582317,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0014652014652014635,
+            0.0034315205753973725
+          ],
+          "estimate": 0.0024795921210263826,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            162.0,
+            177.0
+          ],
+          "estimate": 170.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.003293771777003407,
+            -0.0012042456661158774
+          ],
+          "estimate": -0.0022567074359902684,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2_wait": {
+        "cost_nusd": {
+          "ci95": [
+            -294.01507396949455,
+            180.848907208303
+          ],
+          "estimate": -72.44243238586932,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -2.0,
+            0.0
+          ],
+          "estimate": -1.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.00013948946854513977,
+            0.00022668669065761815
+          ],
+          "estimate": 5.5721171259071056e-05,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_wait-v2": {
+        "cost_nusd": {
+          "ci95": [
+            -3069.1853198306635,
+            -1094.955967868911
+          ],
+          "estimate": -2074.7474541964475,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0014652014652014635,
+            0.0034315205753973725
+          ],
+          "estimate": 0.0024795921210263826,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            163.0,
+            179.0
+          ],
+          "estimate": 171.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.0033619515990108706,
+            -0.0012088159226357753
+          ],
+          "estimate": -0.0023124286072493394,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "wait-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            -1166.7729381783865,
+            499.3096965420991
+          ],
+          "estimate": -330.55864410847425,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            -0.000613172050503083,
+            0.0010497527556009786
+          ],
+          "estimate": 0.000222884685036083,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            178.0,
+            189.0
+          ],
+          "estimate": 183.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.000890571078704161,
+            0.0009894187165040425
+          ],
+          "estimate": 0.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      }
+    },
+    "steady": {
+      "api_only-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            3017989.3224155884,
+            3035338.5286117694
+          ],
+          "estimate": 3026500.440999025,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.19872744226866326,
+            0.20766948686957476
+          ],
+          "estimate": 0.2032176586865803,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            -1741.0,
+            -1609.0
+          ],
+          "estimate": -1668.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            -0.18615234586629104,
+            -0.17627193710900735
+          ],
+          "estimate": -0.1811992093125412,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "local-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            244.0,
+            250.0
+          ],
+          "estimate": 247.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "swap-wait": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2-disabled": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            244.0,
+            250.0
+          ],
+          "estimate": 247.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_swap-v2_wait": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "v2_wait-v2": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            244.0,
+            250.0
+          ],
+          "estimate": 247.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      },
+      "wait-reactive": {
+        "cost_nusd": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "denial_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        },
+        "p95_ms": {
+          "ci95": [
+            244.0,
+            250.0
+          ],
+          "estimate": 247.0,
+          "informative": true,
+          "missing": 0,
+          "valid": 2000
+        },
+        "timely_rate": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "informative": false,
+          "missing": 0,
+          "valid": 2000
+        }
+      }
+    }
+  },
+  "energy_j": null,
+  "export": {
+    "baseline": "Reactive at the same 250 ms maximum wait without swaps",
+    "decision": "NOT_SUPPORTED",
+    "effect": 0.0035773419948315066,
+    "limitations": "Simulated timely verified rate. 23 discordant jobs. Complete policy savings vs immediate Reactive: NOT_SUPPORTED. No physical or energy claim.",
+    "lower": -0.007568450602946086,
+    "unit": "percentage_points",
+    "upper": 0.01444752218634493
+  },
+  "external_sends": 0,
+  "gates": {
+    "fixed_spend": {
+      "checks": {
+        "complete": true,
+        "denials": true,
+        "exact_slots_spend_privacy": true,
+        "hard_limits": true,
+        "item_loss": true,
+        "latency": true,
+        "positive_lower": false,
+        "quality_by_item": true
+      },
+      "decision": "NOT_SUPPORTED",
+      "support": {
+        "discordant": true,
+        "informative_traces": true,
+        "populated": true,
+        "quality_interval": true
+      }
+    },
+    "savings": {
+      "checks": {
+        "complete": true,
+        "denials": false,
+        "hard_limits": true,
+        "latency": true,
+        "negative_cost_upper": false,
+        "quality_by_item": true,
+        "quality_lower": true
+      },
+      "decision": "NOT_SUPPORTED",
+      "support": {
+        "cost_interval": true,
+        "populated": true,
+        "quality_interval": true
+      }
+    }
+  },
+  "pairs": {
+    "burst": {
+      "swap": {
+        "changed": 10,
+        "co_present": 470,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 0,
+        "discretionary_swaps": 0,
+        "feasible": 390,
+        "gpu": 3562,
+        "gpu_single_public": 1841,
+        "informative": 20,
+        "multi_gains": 6,
+        "necessary": 3562,
+        "private_changes": 0,
+        "single_losses": 4,
+        "slot_mismatches": 0,
+        "swaps": 390,
+        "traces": 20,
+        "unequal": 0
+      },
+      "v2_swap": {
+        "changed": 9,
+        "co_present": 471,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 493,
+        "discretionary_swaps": 75,
+        "feasible": 393,
+        "gpu": 3678,
+        "gpu_single_public": 1890,
+        "informative": 20,
+        "multi_gains": 5,
+        "necessary": 3185,
+        "private_changes": 0,
+        "single_losses": 4,
+        "slot_mismatches": 0,
+        "swaps": 393,
+        "traces": 20,
+        "unequal": 0
+      }
+    },
+    "mix": {
+      "swap": {
+        "changed": 23,
+        "co_present": 1317,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 0,
+        "discretionary_swaps": 0,
+        "feasible": 1162,
+        "gpu": 9420,
+        "gpu_single_public": 4799,
+        "informative": 40,
+        "multi_gains": 13,
+        "necessary": 9420,
+        "private_changes": 0,
+        "single_losses": 10,
+        "slot_mismatches": 0,
+        "swaps": 1162,
+        "traces": 60,
+        "unequal": 0
+      },
+      "v2_swap": {
+        "changed": 25,
+        "co_present": 1417,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 2267,
+        "discretionary_swaps": 348,
+        "feasible": 1266,
+        "gpu": 9899,
+        "gpu_single_public": 5027,
+        "informative": 40,
+        "multi_gains": 14,
+        "necessary": 7632,
+        "private_changes": 0,
+        "single_losses": 11,
+        "slot_mismatches": 0,
+        "swaps": 1266,
+        "traces": 60,
+        "unequal": 0
+      }
+    },
+    "overload": {
+      "swap": {
+        "changed": 13,
+        "co_present": 847,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 0,
+        "discretionary_swaps": 0,
+        "feasible": 772,
+        "gpu": 5858,
+        "gpu_single_public": 2958,
+        "informative": 20,
+        "multi_gains": 7,
+        "necessary": 5858,
+        "private_changes": 0,
+        "single_losses": 6,
+        "slot_mismatches": 0,
+        "swaps": 772,
+        "traces": 20,
+        "unequal": 0
+      },
+      "v2_swap": {
+        "changed": 16,
+        "co_present": 946,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 1774,
+        "discretionary_swaps": 273,
+        "feasible": 873,
+        "gpu": 6221,
+        "gpu_single_public": 3137,
+        "informative": 20,
+        "multi_gains": 9,
+        "necessary": 4447,
+        "private_changes": 0,
+        "single_losses": 7,
+        "slot_mismatches": 0,
+        "swaps": 873,
+        "traces": 20,
+        "unequal": 0
+      }
+    },
+    "steady": {
+      "swap": {
+        "changed": 0,
+        "co_present": 0,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 0,
+        "discretionary_swaps": 0,
+        "feasible": 0,
+        "gpu": 0,
+        "gpu_single_public": 0,
+        "informative": 0,
+        "multi_gains": 0,
+        "necessary": 0,
+        "private_changes": 0,
+        "single_losses": 0,
+        "slot_mismatches": 0,
+        "swaps": 0,
+        "traces": 20,
+        "unequal": 0
+      },
+      "v2_swap": {
+        "changed": 0,
+        "co_present": 0,
+        "delta_nusd": 0,
+        "denial_changes": 0,
+        "discretionary": 0,
+        "discretionary_swaps": 0,
+        "feasible": 0,
+        "gpu": 0,
+        "gpu_single_public": 0,
+        "informative": 0,
+        "multi_gains": 0,
+        "necessary": 0,
+        "private_changes": 0,
+        "single_losses": 0,
+        "slot_mismatches": 0,
+        "swaps": 0,
+        "traces": 20,
+        "unequal": 0
+      }
+    }
+  },
+  "repeats": 20,
+  "totals": {
+    "burst": {
+      "api_only": {
+        "all": {
+          "api": 20012,
+          "cost_nusd": 4064175.467099919,
+          "denial_rate": 0.2049264998013508,
+          "denied": 5158,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 80048000000,
+          "offers": 25170,
+          "p95_ms": 277,
+          "paid_failures": 316,
+          "timely": 19696,
+          "timely_rate": 0.7825188716726261,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 9995,
+          "cost_nusd": 4088770.7097565965,
+          "denial_rate": 0.20529538045638865,
+          "denied": 2582,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 39980000000,
+          "offers": 12577,
+          "p95_ms": 278,
+          "paid_failures": 217,
+          "timely": 9778,
+          "timely_rate": 0.7774509024409637,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": null,
+          "denial_rate": 1.0,
+          "denied": 5158,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 0,
+          "offers": 5158,
+          "p95_ms": 0,
+          "paid_failures": 0,
+          "timely": 0,
+          "timely_rate": 0.0,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 20012,
+          "cost_nusd": 4064175.467099919,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 80048000000,
+          "offers": 20012,
+          "p95_ms": 302,
+          "paid_failures": 316,
+          "timely": 19696,
+          "timely_rate": 0.9842094743154107,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 10017,
+          "cost_nusd": 4039927.4047186933,
+          "denial_rate": 0.2045580878265703,
+          "denied": 2576,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 40068000000,
+          "offers": 12593,
+          "p95_ms": 277,
+          "paid_failures": 99,
+          "timely": 9918,
+          "timely_rate": 0.7875804018105297,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "disabled": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1186647.920927062,
+          "denial_rate": 0.03531982518871673,
+          "denied": 889,
+          "gpu": 3572,
+          "hard_violations": 0,
+          "mac": 20709,
+          "nusd": 27853000000,
+          "offers": 25170,
+          "p95_ms": 4858,
+          "paid_failures": 809,
+          "timely": 23472,
+          "timely_rate": 0.93253873659118,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1198392.1161825727,
+          "denial_rate": 0.03450743420529538,
+          "denied": 434,
+          "gpu": 1720,
+          "hard_violations": 0,
+          "mac": 10423,
+          "nusd": 13863000000,
+          "offers": 12577,
+          "p95_ms": 4853,
+          "paid_failures": 575,
+          "timely": 11568,
+          "timely_rate": 0.9197741909835414,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032406.2877871826,
+          "denial_rate": 0.17235362543621557,
+          "denied": 889,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4269,
+          "nusd": 4269000000,
+          "offers": 5158,
+          "p95_ms": 4879,
+          "paid_failures": 134,
+          "timely": 4135,
+          "timely_rate": 0.8016673129119813,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1219630.7596835082,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3572,
+          "hard_violations": 0,
+          "mac": 16440,
+          "nusd": 23584000000,
+          "offers": 20012,
+          "p95_ms": 4851,
+          "paid_failures": 675,
+          "timely": 19337,
+          "timely_rate": 0.9662702378572856,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1175235.2150537635,
+          "denial_rate": 0.03613118399110617,
+          "denied": 455,
+          "gpu": 1852,
+          "hard_violations": 0,
+          "mac": 10286,
+          "nusd": 13990000000,
+          "offers": 12593,
+          "p95_ms": 4863,
+          "paid_failures": 234,
+          "timely": 11904,
+          "timely_rate": 0.9452870642420392,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "local": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1036744.0929114938,
+          "denial_rate": 0.17719507350019864,
+          "denied": 4460,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 20710,
+          "nusd": 20710000000,
+          "offers": 25170,
+          "p95_ms": 4872,
+          "paid_failures": 734,
+          "timely": 19976,
+          "timely_rate": 0.7936432260627732,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1051824.9647106272,
+          "denial_rate": 0.17054941559990458,
+          "denied": 2145,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 10432,
+          "nusd": 10432000000,
+          "offers": 12577,
+          "p95_ms": 4870,
+          "paid_failures": 514,
+          "timely": 9918,
+          "timely_rate": 0.7885823328297686,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032619.2794547225,
+          "denial_rate": 0.17758821248545947,
+          "denied": 916,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4242,
+          "nusd": 4242000000,
+          "offers": 5158,
+          "p95_ms": 4877,
+          "paid_failures": 134,
+          "timely": 4108,
+          "timely_rate": 0.7964327258627375,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1037811.94857575,
+          "denial_rate": 0.17709374375374776,
+          "denied": 3544,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 16468,
+          "nusd": 16468000000,
+          "offers": 20012,
+          "p95_ms": 4871,
+          "paid_failures": 600,
+          "timely": 15868,
+          "timely_rate": 0.7929242454527283,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1021873.1358122887,
+          "denial_rate": 0.1838322877789248,
+          "denied": 2315,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 10278,
+          "nusd": 10278000000,
+          "offers": 12593,
+          "p95_ms": 4874,
+          "paid_failures": 220,
+          "timely": 10058,
+          "timely_rate": 0.7986976891924085,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "reactive": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1185668.5860524632,
+          "denial_rate": 0.03639253079062376,
+          "denied": 916,
+          "gpu": 3544,
+          "hard_violations": 0,
+          "mac": 20710,
+          "nusd": 27798000000,
+          "offers": 25170,
+          "p95_ms": 4872,
+          "paid_failures": 809,
+          "timely": 23445,
+          "timely_rate": 0.9314660309892729,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1196607.822776047,
+          "denial_rate": 0.03554106702711298,
+          "denied": 447,
+          "gpu": 1698,
+          "hard_violations": 0,
+          "mac": 10432,
+          "nusd": 13828000000,
+          "offers": 12577,
+          "p95_ms": 4870,
+          "paid_failures": 574,
+          "timely": 11556,
+          "timely_rate": 0.9188200683787867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032619.2794547225,
+          "denial_rate": 0.17758821248545947,
+          "denied": 916,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4242,
+          "nusd": 4242000000,
+          "offers": 5158,
+          "p95_ms": 4877,
+          "paid_failures": 134,
+          "timely": 4108,
+          "timely_rate": 0.7964327258627375,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1218182.7584423644,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3544,
+          "hard_violations": 0,
+          "mac": 16468,
+          "nusd": 23556000000,
+          "offers": 20012,
+          "p95_ms": 4871,
+          "paid_failures": 675,
+          "timely": 19337,
+          "timely_rate": 0.9662702378572856,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1175035.7473294642,
+          "denial_rate": 0.03724291272929405,
+          "denied": 469,
+          "gpu": 1846,
+          "hard_violations": 0,
+          "mac": 10278,
+          "nusd": 13970000000,
+          "offers": 12593,
+          "p95_ms": 4874,
+          "paid_failures": 235,
+          "timely": 11889,
+          "timely_rate": 0.9440959263082664,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1186673.492022865,
+          "denial_rate": 0.03631307111640842,
+          "denied": 914,
+          "gpu": 3562,
+          "hard_violations": 0,
+          "mac": 20694,
+          "nusd": 27818000000,
+          "offers": 25170,
+          "p95_ms": 5013,
+          "paid_failures": 814,
+          "timely": 23442,
+          "timely_rate": 0.93134684147795,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1232053.2779795884,
+          "denial_rate": 0.035223026158861415,
+          "denied": 443,
+          "gpu": 2111,
+          "hard_violations": 0,
+          "mac": 10023,
+          "nusd": 14245000000,
+          "offers": 12577,
+          "p95_ms": 4961,
+          "paid_failures": 572,
+          "timely": 11562,
+          "timely_rate": 0.9192971296811641,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032352.2257358307,
+          "denial_rate": 0.17720046529662659,
+          "denied": 914,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4244,
+          "nusd": 4244000000,
+          "offers": 5158,
+          "p95_ms": 5033,
+          "paid_failures": 133,
+          "timely": 4111,
+          "timely_rate": 0.7970143466459868,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1219492.0076560965,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3562,
+          "hard_violations": 0,
+          "mac": 16450,
+          "nusd": 23574000000,
+          "offers": 20012,
+          "p95_ms": 5009,
+          "paid_failures": 681,
+          "timely": 19331,
+          "timely_rate": 0.9659704177493504,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1142508.4175084175,
+          "denial_rate": 0.03740173112046375,
+          "denied": 471,
+          "gpu": 1451,
+          "hard_violations": 0,
+          "mac": 10671,
+          "nusd": 13573000000,
+          "offers": 12593,
+          "p95_ms": 5051,
+          "paid_failures": 242,
+          "timely": 11880,
+          "timely_rate": 0.9433812435480029,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1190150.711101677,
+          "denial_rate": 0.03190305919745729,
+          "denied": 803,
+          "gpu": 3667,
+          "hard_violations": 0,
+          "mac": 20700,
+          "nusd": 28034000000,
+          "offers": 25170,
+          "p95_ms": 4826,
+          "paid_failures": 812,
+          "timely": 23555,
+          "timely_rate": 0.9358363130711164,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1202809.8603689019,
+          "denial_rate": 0.03164506639103125,
+          "denied": 398,
+          "gpu": 1776,
+          "hard_violations": 0,
+          "mac": 10403,
+          "nusd": 13955000000,
+          "offers": 12577,
+          "p95_ms": 4823,
+          "paid_failures": 577,
+          "timely": 11602,
+          "timely_rate": 0.9224775383636797,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032724.6857955892,
+          "denial_rate": 0.1556804963164017,
+          "denied": 803,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4355,
+          "nusd": 4355000000,
+          "offers": 5158,
+          "p95_ms": 4878,
+          "paid_failures": 138,
+          "timely": 4217,
+          "timely_rate": 0.8175649476541295,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1224480.2978591374,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3667,
+          "hard_violations": 0,
+          "mac": 16345,
+          "nusd": 23679000000,
+          "offers": 20012,
+          "p95_ms": 4808,
+          "paid_failures": 674,
+          "timely": 19338,
+          "timely_rate": 0.9663202078752748,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1177863.297916841,
+          "denial_rate": 0.03216072421186374,
+          "denied": 405,
+          "gpu": 1891,
+          "hard_violations": 0,
+          "mac": 10297,
+          "nusd": 14079000000,
+          "offers": 12593,
+          "p95_ms": 4831,
+          "paid_failures": 235,
+          "timely": 11953,
+          "timely_rate": 0.9491781148256968,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1190482.2550517914,
+          "denial_rate": 0.031982518871672624,
+          "denied": 805,
+          "gpu": 3678,
+          "hard_violations": 0,
+          "mac": 20687,
+          "nusd": 28043000000,
+          "offers": 25170,
+          "p95_ms": 4982,
+          "paid_failures": 809,
+          "timely": 23556,
+          "timely_rate": 0.9358760429082241,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1236635.9645347337,
+          "denial_rate": 0.031168005088653892,
+          "denied": 392,
+          "gpu": 2181,
+          "hard_violations": 0,
+          "mac": 10004,
+          "nusd": 14366000000,
+          "offers": 12577,
+          "p95_ms": 4904,
+          "paid_failures": 568,
+          "timely": 11617,
+          "timely_rate": 0.9236701916196232,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1031761.08082484,
+          "denial_rate": 0.1560682435052346,
+          "denied": 805,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4353,
+          "nusd": 4353000000,
+          "offers": 5158,
+          "p95_ms": 5032,
+          "paid_failures": 134,
+          "timely": 4219,
+          "timely_rate": 0.8179526948429624,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1225112.478667839,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3678,
+          "hard_violations": 0,
+          "mac": 16334,
+          "nusd": 23690000000,
+          "offers": 20012,
+          "p95_ms": 4966,
+          "paid_failures": 675,
+          "timely": 19337,
+          "timely_rate": 0.9662702378572856,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1145573.331099757,
+          "denial_rate": 0.032795997776542525,
+          "denied": 413,
+          "gpu": 1497,
+          "hard_violations": 0,
+          "mac": 10683,
+          "nusd": 13677000000,
+          "offers": 12593,
+          "p95_ms": 5023,
+          "paid_failures": 241,
+          "timely": 11939,
+          "timely_rate": 0.9480663860875089,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1190532.7955848016,
+          "denial_rate": 0.031982518871672624,
+          "denied": 805,
+          "gpu": 3678,
+          "hard_violations": 0,
+          "mac": 20687,
+          "nusd": 28043000000,
+          "offers": 25170,
+          "p95_ms": 4990,
+          "paid_failures": 810,
+          "timely": 23555,
+          "timely_rate": 0.9358363130711164,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1203324.1474336893,
+          "denial_rate": 0.031168005088653892,
+          "denied": 392,
+          "gpu": 1788,
+          "hard_violations": 0,
+          "mac": 10397,
+          "nusd": 13973000000,
+          "offers": 12577,
+          "p95_ms": 4981,
+          "paid_failures": 573,
+          "timely": 11612,
+          "timely_rate": 0.9232726405343087,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1031761.08082484,
+          "denial_rate": 0.1560682435052346,
+          "denied": 805,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4353,
+          "nusd": 4353000000,
+          "offers": 5158,
+          "p95_ms": 5032,
+          "paid_failures": 134,
+          "timely": 4219,
+          "timely_rate": 0.8179526948429624,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1225175.8378154738,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3678,
+          "hard_violations": 0,
+          "mac": 16334,
+          "nusd": 23690000000,
+          "offers": 20012,
+          "p95_ms": 4976,
+          "paid_failures": 676,
+          "timely": 19336,
+          "timely_rate": 0.9662202678392964,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1178095.9557900026,
+          "denial_rate": 0.032795997776542525,
+          "denied": 413,
+          "gpu": 1890,
+          "hard_violations": 0,
+          "mac": 10290,
+          "nusd": 14070000000,
+          "offers": 12593,
+          "p95_ms": 4999,
+          "paid_failures": 237,
+          "timely": 11943,
+          "timely_rate": 0.9483840228698484,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1186774.7440273038,
+          "denial_rate": 0.03631307111640842,
+          "denied": 914,
+          "gpu": 3562,
+          "hard_violations": 0,
+          "mac": 20694,
+          "nusd": 27818000000,
+          "offers": 25170,
+          "p95_ms": 5025,
+          "paid_failures": 816,
+          "timely": 23440,
+          "timely_rate": 0.9312673818037346,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1198944.271374178,
+          "denial_rate": 0.035223026158861415,
+          "denied": 443,
+          "gpu": 1721,
+          "hard_violations": 0,
+          "mac": 10413,
+          "nusd": 13855000000,
+          "offers": 12577,
+          "p95_ms": 5024,
+          "paid_failures": 578,
+          "timely": 11556,
+          "timely_rate": 0.9188200683787867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1032352.2257358307,
+          "denial_rate": 0.17720046529662659,
+          "denied": 914,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 4244,
+          "nusd": 4244000000,
+          "offers": 5158,
+          "p95_ms": 5033,
+          "paid_failures": 133,
+          "timely": 4111,
+          "timely_rate": 0.7970143466459868,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1219618.190284029,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 3562,
+          "hard_violations": 0,
+          "mac": 16450,
+          "nusd": 23574000000,
+          "offers": 20012,
+          "p95_ms": 5023,
+          "paid_failures": 683,
+          "timely": 19329,
+          "timely_rate": 0.965870477713372,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1174941.0972736452,
+          "denial_rate": 0.03740173112046375,
+          "denied": 471,
+          "gpu": 1841,
+          "hard_violations": 0,
+          "mac": 10281,
+          "nusd": 13963000000,
+          "offers": 12593,
+          "p95_ms": 5026,
+          "paid_failures": 238,
+          "timely": 11884,
+          "timely_rate": 0.9436988803303422,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      }
+    },
+    "mix": {
+      "api_only": {
+        "all": {
+          "api": 63253,
+          "cost_nusd": 4062363.389502616,
+          "denial_rate": 0.20256984445070358,
+          "denied": 16022,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 253012000000,
+          "offers": 79275,
+          "p95_ms": 259,
+          "paid_failures": 969,
+          "timely": 62284,
+          "timely_rate": 0.7851884029970361,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 31453,
+          "cost_nusd": 4083876.4413697035,
+          "denial_rate": 0.20219411724698694,
+          "denied": 7948,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 125812000000,
+          "offers": 39401,
+          "p95_ms": 260,
+          "paid_failures": 645,
+          "timely": 30808,
+          "timely_rate": 0.7814201964302667,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": null,
+          "denial_rate": 1.0,
+          "denied": 16022,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 0,
+          "offers": 16022,
+          "p95_ms": 0,
+          "paid_failures": 0,
+          "timely": 0,
+          "timely_rate": 0.0,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 63253,
+          "cost_nusd": 4062363.389502616,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 253012000000,
+          "offers": 63253,
+          "p95_ms": 268,
+          "paid_failures": 969,
+          "timely": 62284,
+          "timely_rate": 0.9846484955866414,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 31800,
+          "cost_nusd": 4041338.54169565,
+          "denial_rate": 0.2029405629956227,
+          "denied": 8074,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 127200000000,
+          "offers": 39874,
+          "p95_ms": 258,
+          "paid_failures": 324,
+          "timely": 31476,
+          "timely_rate": 0.7889063772122886,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "disabled": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1142278.4113171874,
+          "denial_rate": 0.02589859197706711,
+          "denied": 2410,
+          "gpu": 9433,
+          "hard_violations": 0,
+          "mac": 67432,
+          "nusd": 86298000000,
+          "offers": 79275,
+          "p95_ms": 4850,
+          "paid_failures": 2526,
+          "timely": 74339,
+          "timely_rate": 0.9418340463571778,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1158056.5685182672,
+          "denial_rate": 0.025746810174074784,
+          "denied": 1192,
+          "gpu": 4635,
+          "hard_violations": 0,
+          "mac": 33574,
+          "nusd": 42844000000,
+          "offers": 39401,
+          "p95_ms": 4847,
+          "paid_failures": 1795,
+          "timely": 36414,
+          "timely_rate": 0.9279563763260431,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034439.3842870359,
+          "denial_rate": 0.1278501844501819,
+          "denied": 2410,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 13612,
+          "nusd": 13612000000,
+          "offers": 16022,
+          "p95_ms": 4859,
+          "paid_failures": 452,
+          "timely": 13160,
+          "timely_rate": 0.8431135055351047,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1166165.1720623109,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9433,
+          "hard_violations": 0,
+          "mac": 53820,
+          "nusd": 72686000000,
+          "offers": 63253,
+          "p95_ms": 4847,
+          "paid_failures": 2074,
+          "timely": 61179,
+          "timely_rate": 0.9669118597045318,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1127159.7730923223,
+          "denial_rate": 0.026048350441702933,
+          "denied": 1218,
+          "gpu": 4798,
+          "hard_violations": 0,
+          "mac": 33858,
+          "nusd": 43454000000,
+          "offers": 39874,
+          "p95_ms": 4852,
+          "paid_failures": 731,
+          "timely": 37925,
+          "timely_rate": 0.9555267190993139,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "local": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1036095.3861647777,
+          "denial_rate": 0.12762063887241365,
+          "denied": 11842,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 67433,
+          "nusd": 67433000000,
+          "offers": 79275,
+          "p95_ms": 4854,
+          "paid_failures": 2356,
+          "timely": 65077,
+          "timely_rate": 0.8419874972677908,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052265.818090423,
+          "denial_rate": 0.12587960789720773,
+          "denied": 5818,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 33583,
+          "nusd": 33583000000,
+          "offers": 39401,
+          "p95_ms": 4852,
+          "paid_failures": 1667,
+          "timely": 31916,
+          "timely_rate": 0.8307030192134186,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034511.6386428761,
+          "denial_rate": 0.1296153461648419,
+          "denied": 2437,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 13585,
+          "nusd": 13585000000,
+          "offers": 16022,
+          "p95_ms": 4859,
+          "paid_failures": 452,
+          "timely": 13133,
+          "timely_rate": 0.8413483438204447,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1036497.3199853522,
+          "denial_rate": 0.12711392672572597,
+          "denied": 9405,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 53848,
+          "nusd": 53848000000,
+          "offers": 63253,
+          "p95_ms": 4853,
+          "paid_failures": 1904,
+          "timely": 51944,
+          "timely_rate": 0.8421498603456202,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1020559.7811841847,
+          "denial_rate": 0.12933846090766404,
+          "denied": 6024,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 33850,
+          "nusd": 33850000000,
+          "offers": 39874,
+          "p95_ms": 4856,
+          "paid_failures": 689,
+          "timely": 33161,
+          "timely_rate": 0.8531215467672874,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "reactive": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1141938.5860134321,
+          "denial_rate": 0.02625616051103612,
+          "denied": 2437,
+          "gpu": 9405,
+          "hard_violations": 0,
+          "mac": 67433,
+          "nusd": 86243000000,
+          "offers": 79275,
+          "p95_ms": 4854,
+          "paid_failures": 2526,
+          "timely": 74312,
+          "timely_rate": 0.9414764778232088,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1157449.9404540507,
+          "denial_rate": 0.026093461462788747,
+          "denied": 1205,
+          "gpu": 4613,
+          "hard_violations": 0,
+          "mac": 33583,
+          "nusd": 42809000000,
+          "offers": 39401,
+          "p95_ms": 4852,
+          "paid_failures": 1794,
+          "timely": 36402,
+          "timely_rate": 0.9276363905210764,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034511.6386428761,
+          "denial_rate": 0.1296153461648419,
+          "denied": 2437,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 13585,
+          "nusd": 13585000000,
+          "offers": 16022,
+          "p95_ms": 4859,
+          "paid_failures": 452,
+          "timely": 13133,
+          "timely_rate": 0.8413483438204447,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1165684.2507549226,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9405,
+          "hard_violations": 0,
+          "mac": 53848,
+          "nusd": 72658000000,
+          "offers": 63253,
+          "p95_ms": 4853,
+          "paid_failures": 2074,
+          "timely": 61179,
+          "timely_rate": 0.9669118597045318,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1127074.5844021232,
+          "denial_rate": 0.02641669068779564,
+          "denied": 1232,
+          "gpu": 4792,
+          "hard_violations": 0,
+          "mac": 33850,
+          "nusd": 43434000000,
+          "offers": 39874,
+          "p95_ms": 4856,
+          "paid_failures": 732,
+          "timely": 37910,
+          "timely_rate": 0.9551320688356432,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1142148.3421766707,
+          "denial_rate": 0.02630396884797637,
+          "denied": 2443,
+          "gpu": 9420,
+          "hard_violations": 0,
+          "mac": 67412,
+          "nusd": 86252000000,
+          "offers": 79275,
+          "p95_ms": 5009,
+          "paid_failures": 2522,
+          "timely": 74310,
+          "timely_rate": 0.9414460348479776,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1184159.5674804328,
+          "denial_rate": 0.025874604354492885,
+          "denied": 1195,
+          "gpu": 5783,
+          "hard_violations": 0,
+          "mac": 32423,
+          "nusd": 43989000000,
+          "offers": 39401,
+          "p95_ms": 4976,
+          "paid_failures": 1779,
+          "timely": 36427,
+          "timely_rate": 0.9281516681390317,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034610.0819082804,
+          "denial_rate": 0.1298513553155123,
+          "denied": 2443,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 13579,
+          "nusd": 13579000000,
+          "offers": 16022,
+          "p95_ms": 5018,
+          "paid_failures": 454,
+          "timely": 13125,
+          "timely_rate": 0.8410401753282234,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1165908.9193953574,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9420,
+          "hard_violations": 0,
+          "mac": 53833,
+          "nusd": 72673000000,
+          "offers": 63253,
+          "p95_ms": 5006,
+          "paid_failures": 2068,
+          "timely": 61185,
+          "timely_rate": 0.9669519668764014,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1101844.0507005788,
+          "denial_rate": 0.026727609666872657,
+          "denied": 1248,
+          "gpu": 3637,
+          "hard_violations": 0,
+          "mac": 34989,
+          "nusd": 42263000000,
+          "offers": 39874,
+          "p95_ms": 5032,
+          "paid_failures": 743,
+          "timely": 37883,
+          "timely_rate": 0.9545631800352566,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1147343.5975695301,
+          "denial_rate": 0.020701311339948687,
+          "denied": 1887,
+          "gpu": 9970,
+          "hard_violations": 0,
+          "mac": 67418,
+          "nusd": 87358000000,
+          "offers": 79275,
+          "p95_ms": 4772,
+          "paid_failures": 2541,
+          "timely": 74847,
+          "timely_rate": 0.9468801548146705,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1163659.0244920724,
+          "denial_rate": 0.02095351767118715,
+          "denied": 951,
+          "gpu": 4915,
+          "hard_violations": 0,
+          "mac": 33535,
+          "nusd": 43365000000,
+          "offers": 39401,
+          "p95_ms": 4766,
+          "paid_failures": 1808,
+          "timely": 36642,
+          "timely_rate": 0.9324906467103735,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034661.9414226491,
+          "denial_rate": 0.10219345034342689,
+          "denied": 1887,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14135,
+          "nusd": 14135000000,
+          "offers": 16022,
+          "p95_ms": 4848,
+          "paid_failures": 473,
+          "timely": 13662,
+          "timely_rate": 0.8677293652283168,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1173029.75597633,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9970,
+          "hard_violations": 0,
+          "mac": 53283,
+          "nusd": 73223000000,
+          "offers": 63253,
+          "p95_ms": 4744,
+          "paid_failures": 2068,
+          "timely": 61185,
+          "timely_rate": 0.9669866970906064,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1131724.4965645885,
+          "denial_rate": 0.02045246706353951,
+          "denied": 936,
+          "gpu": 5055,
+          "hard_violations": 0,
+          "mac": 33883,
+          "nusd": 43993000000,
+          "offers": 39874,
+          "p95_ms": 4775,
+          "paid_failures": 733,
+          "timely": 38205,
+          "timely_rate": 0.9610778425353335,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1146687.2626134257,
+          "denial_rate": 0.02155432860502926,
+          "denied": 1978,
+          "gpu": 9899,
+          "hard_violations": 0,
+          "mac": 67398,
+          "nusd": 87196000000,
+          "offers": 79275,
+          "p95_ms": 4940,
+          "paid_failures": 2530,
+          "timely": 74767,
+          "timely_rate": 0.9461411622817096,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1191082.0184451267,
+          "denial_rate": 0.02122360626638042,
+          "denied": 968,
+          "gpu": 6138,
+          "hard_violations": 0,
+          "mac": 32295,
+          "nusd": 44571000000,
+          "offers": 39401,
+          "p95_ms": 4895,
+          "paid_failures": 1786,
+          "timely": 36647,
+          "timely_rate": 0.9327036370110704,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034572.5913315024,
+          "denial_rate": 0.1064044288698391,
+          "denied": 1978,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14044,
+          "nusd": 14044000000,
+          "offers": 16022,
+          "p95_ms": 5012,
+          "paid_failures": 470,
+          "timely": 13574,
+          "timely_rate": 0.863734046907329,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1172124.1819989115,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9899,
+          "hard_violations": 0,
+          "mac": 53354,
+          "nusd": 73152000000,
+          "offers": 63253,
+          "p95_ms": 4916,
+          "paid_failures": 2060,
+          "timely": 61193,
+          "timely_rate": 0.967074903533971,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1104103.1600075434,
+          "denial_rate": 0.021880642225505374,
+          "denied": 1010,
+          "gpu": 3761,
+          "hard_violations": 0,
+          "mac": 35103,
+          "nusd": 42625000000,
+          "offers": 39874,
+          "p95_ms": 4976,
+          "paid_failures": 744,
+          "timely": 38120,
+          "timely_rate": 0.9593995576450705,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1146725.8249128202,
+          "denial_rate": 0.02155432860502926,
+          "denied": 1978,
+          "gpu": 9899,
+          "hard_violations": 0,
+          "mac": 67398,
+          "nusd": 87196000000,
+          "offers": 79275,
+          "p95_ms": 4947,
+          "paid_failures": 2533,
+          "timely": 74764,
+          "timely_rate": 0.9461093452789208,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1162720.1337857435,
+          "denial_rate": 0.02122360626638042,
+          "denied": 968,
+          "gpu": 4872,
+          "hard_violations": 0,
+          "mac": 33561,
+          "nusd": 43305000000,
+          "offers": 39401,
+          "p95_ms": 4945,
+          "paid_failures": 1800,
+          "timely": 36633,
+          "timely_rate": 0.9324020168323738,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034572.5913315024,
+          "denial_rate": 0.1064044288698391,
+          "denied": 1978,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14044,
+          "nusd": 14044000000,
+          "offers": 16022,
+          "p95_ms": 5012,
+          "paid_failures": 470,
+          "timely": 13574,
+          "timely_rate": 0.863734046907329,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1172172.54330735,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9899,
+          "hard_violations": 0,
+          "mac": 53354,
+          "nusd": 73152000000,
+          "offers": 63253,
+          "p95_ms": 4926,
+          "paid_failures": 2063,
+          "timely": 61190,
+          "timely_rate": 0.9670350041113476,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1131392.5560283484,
+          "denial_rate": 0.021880642225505374,
+          "denied": 1010,
+          "gpu": 5027,
+          "hard_violations": 0,
+          "mac": 33837,
+          "nusd": 43891000000,
+          "offers": 39874,
+          "p95_ms": 4948,
+          "paid_failures": 733,
+          "timely": 38131,
+          "timely_rate": 0.9596339471873431,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1142191.743607441,
+          "denial_rate": 0.02630396884797637,
+          "denied": 2443,
+          "gpu": 9420,
+          "hard_violations": 0,
+          "mac": 67412,
+          "nusd": 86252000000,
+          "offers": 79275,
+          "p95_ms": 5016,
+          "paid_failures": 2525,
+          "timely": 74307,
+          "timely_rate": 0.9414102614280293,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1157764.594024832,
+          "denial_rate": 0.025874604354492885,
+          "denied": 1195,
+          "gpu": 4621,
+          "hard_violations": 0,
+          "mac": 33585,
+          "nusd": 42827000000,
+          "offers": 39401,
+          "p95_ms": 5013,
+          "paid_failures": 1792,
+          "timely": 36414,
+          "timely_rate": 0.9278607808676902,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034610.0819082804,
+          "denial_rate": 0.1298513553155123,
+          "denied": 2443,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 13579,
+          "nusd": 13579000000,
+          "offers": 16022,
+          "p95_ms": 5018,
+          "paid_failures": 454,
+          "timely": 13125,
+          "timely_rate": 0.8410401753282234,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1165963.0132187384,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 9420,
+          "hard_violations": 0,
+          "mac": 53833,
+          "nusd": 72673000000,
+          "offers": 63253,
+          "p95_ms": 5016,
+          "paid_failures": 2071,
+          "timely": 61182,
+          "timely_rate": 0.9669071059946059,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1127259.6848903599,
+          "denial_rate": 0.026727609666872657,
+          "denied": 1248,
+          "gpu": 4799,
+          "hard_violations": 0,
+          "mac": 33827,
+          "nusd": 43425000000,
+          "offers": 39874,
+          "p95_ms": 5019,
+          "paid_failures": 733,
+          "timely": 37893,
+          "timely_rate": 0.9547791196529635,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      }
+    },
+    "overload": {
+      "api_only": {
+        "all": {
+          "api": 28730,
+          "cost_nusd": 4061064.3861757014,
+          "denial_rate": 0.19956537486417963,
+          "denied": 7163,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 114920000000,
+          "offers": 35893,
+          "p95_ms": 265,
+          "paid_failures": 432,
+          "timely": 28298,
+          "timely_rate": 0.7883988521438721,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 14295,
+          "cost_nusd": 4081370.449678801,
+          "denial_rate": 0.19884548562461468,
+          "denied": 3548,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 57180000000,
+          "offers": 17843,
+          "p95_ms": 266,
+          "paid_failures": 285,
+          "timely": 14010,
+          "timely_rate": 0.7851818640363167,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": null,
+          "denial_rate": 1.0,
+          "denied": 7163,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 0,
+          "offers": 7163,
+          "p95_ms": 0,
+          "paid_failures": 0,
+          "timely": 0,
+          "timely_rate": 0.0,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 28730,
+          "cost_nusd": 4061064.3861757014,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 114920000000,
+          "offers": 28730,
+          "p95_ms": 272,
+          "paid_failures": 432,
+          "timely": 28298,
+          "timely_rate": 0.984963452836756,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 14435,
+          "cost_nusd": 4041153.4154535276,
+          "denial_rate": 0.2002770083102493,
+          "denied": 3615,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 57740000000,
+          "offers": 18050,
+          "p95_ms": 265,
+          "paid_failures": 147,
+          "timely": 14288,
+          "timely_rate": 0.791578947368421,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "disabled": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1209033.2662199116,
+          "denial_rate": 0.042375950742484604,
+          "denied": 1521,
+          "gpu": 5861,
+          "hard_violations": 0,
+          "mac": 28511,
+          "nusd": 40233000000,
+          "offers": 35893,
+          "p95_ms": 4928,
+          "paid_failures": 1095,
+          "timely": 33277,
+          "timely_rate": 0.927116707993202,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1225940.9096481549,
+          "denial_rate": 0.04248164546320686,
+          "denied": 758,
+          "gpu": 2915,
+          "hard_violations": 0,
+          "mac": 14170,
+          "nusd": 20000000000,
+          "offers": 17843,
+          "p95_ms": 4927,
+          "paid_failures": 771,
+          "timely": 16314,
+          "timely_rate": 0.9143081320405761,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034849.5964783565,
+          "denial_rate": 0.21234119782214156,
+          "denied": 1521,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5642,
+          "nusd": 5642000000,
+          "offers": 7163,
+          "p95_ms": 4932,
+          "paid_failures": 190,
+          "timely": 5452,
+          "timely_rate": 0.7611336032388664,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1243162.6235399821,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 5861,
+          "hard_violations": 0,
+          "mac": 22869,
+          "nusd": 34591000000,
+          "offers": 28730,
+          "p95_ms": 4927,
+          "paid_failures": 905,
+          "timely": 27825,
+          "timely_rate": 0.9684998259658893,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1192772.5048635264,
+          "denial_rate": 0.042271468144044325,
+          "denied": 763,
+          "gpu": 2946,
+          "hard_violations": 0,
+          "mac": 14341,
+          "nusd": 20233000000,
+          "offers": 18050,
+          "p95_ms": 4929,
+          "paid_failures": 324,
+          "timely": 16963,
+          "timely_rate": 0.9397783933518006,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "local": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1036349.0967249464,
+          "denial_rate": 0.2056668431170423,
+          "denied": 7382,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 28511,
+          "nusd": 28511000000,
+          "offers": 35893,
+          "p95_ms": 4928,
+          "paid_failures": 1000,
+          "timely": 27511,
+          "timely_rate": 0.7664725712534477,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052279.815832467,
+          "denial_rate": 0.205851034018943,
+          "denied": 3673,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14170,
+          "nusd": 14170000000,
+          "offers": 17843,
+          "p95_ms": 4927,
+          "paid_failures": 704,
+          "timely": 13466,
+          "timely_rate": 0.7546937174242,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034849.5964783565,
+          "denial_rate": 0.21234119782214156,
+          "denied": 1521,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5642,
+          "nusd": 5642000000,
+          "offers": 7163,
+          "p95_ms": 4932,
+          "paid_failures": 190,
+          "timely": 5452,
+          "timely_rate": 0.7611336032388664,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1036719.70624235,
+          "denial_rate": 0.20400278454577098,
+          "denied": 5861,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 22869,
+          "nusd": 22869000000,
+          "offers": 28730,
+          "p95_ms": 4927,
+          "paid_failures": 810,
+          "timely": 22059,
+          "timely_rate": 0.7678036895231465,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1021075.1156995372,
+          "denial_rate": 0.2054847645429363,
+          "denied": 3709,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14341,
+          "nusd": 14341000000,
+          "offers": 18050,
+          "p95_ms": 4929,
+          "paid_failures": 296,
+          "timely": 14045,
+          "timely_rate": 0.7781163434903047,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "reactive": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1209033.2662199116,
+          "denial_rate": 0.042375950742484604,
+          "denied": 1521,
+          "gpu": 5861,
+          "hard_violations": 0,
+          "mac": 28511,
+          "nusd": 40233000000,
+          "offers": 35893,
+          "p95_ms": 4928,
+          "paid_failures": 1095,
+          "timely": 33277,
+          "timely_rate": 0.927116707993202,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1225940.9096481549,
+          "denial_rate": 0.04248164546320686,
+          "denied": 758,
+          "gpu": 2915,
+          "hard_violations": 0,
+          "mac": 14170,
+          "nusd": 20000000000,
+          "offers": 17843,
+          "p95_ms": 4927,
+          "paid_failures": 771,
+          "timely": 16314,
+          "timely_rate": 0.9143081320405761,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1034849.5964783565,
+          "denial_rate": 0.21234119782214156,
+          "denied": 1521,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5642,
+          "nusd": 5642000000,
+          "offers": 7163,
+          "p95_ms": 4932,
+          "paid_failures": 190,
+          "timely": 5452,
+          "timely_rate": 0.7611336032388664,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1243162.6235399821,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 5861,
+          "hard_violations": 0,
+          "mac": 22869,
+          "nusd": 34591000000,
+          "offers": 28730,
+          "p95_ms": 4927,
+          "paid_failures": 905,
+          "timely": 27825,
+          "timely_rate": 0.9684998259658893,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1192772.5048635264,
+          "denial_rate": 0.042271468144044325,
+          "denied": 763,
+          "gpu": 2946,
+          "hard_violations": 0,
+          "mac": 14341,
+          "nusd": 20233000000,
+          "offers": 18050,
+          "p95_ms": 4929,
+          "paid_failures": 324,
+          "timely": 16963,
+          "timely_rate": 0.9397783933518006,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1208666.386201094,
+          "denial_rate": 0.04259883542752069,
+          "denied": 1529,
+          "gpu": 5858,
+          "hard_violations": 0,
+          "mac": 28506,
+          "nusd": 40222000000,
+          "offers": 35893,
+          "p95_ms": 5106,
+          "paid_failures": 1086,
+          "timely": 33278,
+          "timely_rate": 0.9271445685788315,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1271230.0251025532,
+          "denial_rate": 0.042145379140279104,
+          "denied": 752,
+          "gpu": 3672,
+          "hard_violations": 0,
+          "mac": 13419,
+          "nusd": 20763000000,
+          "offers": 17843,
+          "p95_ms": 5092,
+          "paid_failures": 758,
+          "timely": 16333,
+          "timely_rate": 0.9153729753965141,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035471.4206947252,
+          "denial_rate": 0.21345804830378334,
+          "denied": 1529,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5634,
+          "nusd": 5634000000,
+          "offers": 7163,
+          "p95_ms": 5112,
+          "paid_failures": 193,
+          "timely": 5441,
+          "timely_rate": 0.759597933826609,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1242518.949599454,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 5858,
+          "hard_violations": 0,
+          "mac": 22872,
+          "nusd": 34588000000,
+          "offers": 28730,
+          "p95_ms": 5104,
+          "paid_failures": 893,
+          "timely": 27837,
+          "timely_rate": 0.968917507831535,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1148362.34877545,
+          "denial_rate": 0.043047091412742385,
+          "denied": 777,
+          "gpu": 2186,
+          "hard_violations": 0,
+          "mac": 15087,
+          "nusd": 19459000000,
+          "offers": 18050,
+          "p95_ms": 5117,
+          "paid_failures": 328,
+          "timely": 16945,
+          "timely_rate": 0.938781163434903,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1219868.2570767314,
+          "denial_rate": 0.030200874822388767,
+          "denied": 1084,
+          "gpu": 6303,
+          "hard_violations": 0,
+          "mac": 28506,
+          "nusd": 41112000000,
+          "offers": 35893,
+          "p95_ms": 4861,
+          "paid_failures": 1107,
+          "timely": 33702,
+          "timely_rate": 0.9389574568857437,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1237521.2018415313,
+          "denial_rate": 0.030992546096508436,
+          "denied": 553,
+          "gpu": 3139,
+          "hard_violations": 0,
+          "mac": 14151,
+          "nusd": 20429000000,
+          "offers": 17843,
+          "p95_ms": 4859,
+          "paid_failures": 782,
+          "timely": 16508,
+          "timely_rate": 0.9251807431485737,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035252.0435967302,
+          "denial_rate": 0.15133324026245987,
+          "denied": 1084,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 6079,
+          "nusd": 6079000000,
+          "offers": 7163,
+          "p95_ms": 4920,
+          "paid_failures": 207,
+          "timely": 5872,
+          "timely_rate": 0.8197682535250593,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1258821.4157384117,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 6303,
+          "hard_violations": 0,
+          "mac": 22427,
+          "nusd": 35033000000,
+          "offers": 28730,
+          "p95_ms": 4835,
+          "paid_failures": 900,
+          "timely": 27830,
+          "timely_rate": 0.968673860076575,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1202919.6231243457,
+          "denial_rate": 0.029418282548476456,
+          "denied": 531,
+          "gpu": 3164,
+          "hard_violations": 0,
+          "mac": 14355,
+          "nusd": 20683000000,
+          "offers": 18050,
+          "p95_ms": 4863,
+          "paid_failures": 325,
+          "timely": 17194,
+          "timely_rate": 0.9525761772853185,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1217721.067190149,
+          "denial_rate": 0.03268046694341515,
+          "denied": 1173,
+          "gpu": 6221,
+          "hard_violations": 0,
+          "mac": 28499,
+          "nusd": 40941000000,
+          "offers": 35893,
+          "p95_ms": 5031,
+          "paid_failures": 1099,
+          "timely": 33621,
+          "timely_rate": 0.9367007494497535,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1286458.9647229968,
+          "denial_rate": 0.03228156700106485,
+          "denied": 576,
+          "gpu": 3957,
+          "hard_violations": 0,
+          "mac": 13310,
+          "nusd": 21224000000,
+          "offers": 17843,
+          "p95_ms": 5007,
+          "paid_failures": 769,
+          "timely": 16498,
+          "timely_rate": 0.9246202992770274,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035973.7115185057,
+          "denial_rate": 0.16375820187072457,
+          "denied": 1173,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5990,
+          "nusd": 5990000000,
+          "offers": 7163,
+          "p95_ms": 5096,
+          "paid_failures": 208,
+          "timely": 5782,
+          "timely_rate": 0.8072036856065894,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1255468.9464420418,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 6221,
+          "hard_violations": 0,
+          "mac": 22509,
+          "nusd": 34951000000,
+          "offers": 28730,
+          "p95_ms": 5007,
+          "paid_failures": 891,
+          "timely": 27839,
+          "timely_rate": 0.9689871214758092,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1151492.145068037,
+          "denial_rate": 0.03307479224376731,
+          "denied": 597,
+          "gpu": 2264,
+          "hard_violations": 0,
+          "mac": 15189,
+          "nusd": 19717000000,
+          "offers": 18050,
+          "p95_ms": 5051,
+          "paid_failures": 330,
+          "timely": 17123,
+          "timely_rate": 0.9486426592797784,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1217793.509622535,
+          "denial_rate": 0.03268046694341515,
+          "denied": 1173,
+          "gpu": 6221,
+          "hard_violations": 0,
+          "mac": 28499,
+          "nusd": 40941000000,
+          "offers": 35893,
+          "p95_ms": 5032,
+          "paid_failures": 1101,
+          "timely": 33619,
+          "timely_rate": 0.9366450282784944,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1234216.75056098,
+          "denial_rate": 0.03228156700106485,
+          "denied": 576,
+          "gpu": 3084,
+          "hard_violations": 0,
+          "mac": 14183,
+          "nusd": 20351000000,
+          "offers": 17843,
+          "p95_ms": 5030,
+          "paid_failures": 778,
+          "timely": 16489,
+          "timely_rate": 0.9241158997926358,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035973.7115185057,
+          "denial_rate": 0.16375820187072457,
+          "denied": 1173,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5990,
+          "nusd": 5990000000,
+          "offers": 7163,
+          "p95_ms": 5096,
+          "paid_failures": 208,
+          "timely": 5782,
+          "timely_rate": 0.8072036856065894,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1255559.1478966842,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 6221,
+          "hard_violations": 0,
+          "mac": 22509,
+          "nusd": 34951000000,
+          "offers": 28730,
+          "p95_ms": 5010,
+          "paid_failures": 893,
+          "timely": 27837,
+          "timely_rate": 0.968917507831535,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1201984.8219497956,
+          "denial_rate": 0.03307479224376731,
+          "denied": 597,
+          "gpu": 3137,
+          "hard_violations": 0,
+          "mac": 14316,
+          "nusd": 20590000000,
+          "offers": 18050,
+          "p95_ms": 5034,
+          "paid_failures": 323,
+          "timely": 17130,
+          "timely_rate": 0.9490304709141274,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1208702.7075758032,
+          "denial_rate": 0.04259883542752069,
+          "denied": 1529,
+          "gpu": 5858,
+          "hard_violations": 0,
+          "mac": 28506,
+          "nusd": 40222000000,
+          "offers": 35893,
+          "p95_ms": 5111,
+          "paid_failures": 1087,
+          "timely": 33277,
+          "timely_rate": 0.927116707993202,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1224488.545877741,
+          "denial_rate": 0.042145379140279104,
+          "denied": 752,
+          "gpu": 2900,
+          "hard_violations": 0,
+          "mac": 14191,
+          "nusd": 19991000000,
+          "offers": 17843,
+          "p95_ms": 5109,
+          "paid_failures": 765,
+          "timely": 16326,
+          "timely_rate": 0.9149806646864317,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035471.4206947252,
+          "denial_rate": 0.21345804830378334,
+          "denied": 1529,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 5634,
+          "nusd": 5634000000,
+          "offers": 7163,
+          "p95_ms": 5112,
+          "paid_failures": 193,
+          "timely": 5441,
+          "timely_rate": 0.759597933826609,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1242563.5867222303,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 5858,
+          "hard_violations": 0,
+          "mac": 22872,
+          "nusd": 34588000000,
+          "offers": 28730,
+          "p95_ms": 5111,
+          "paid_failures": 894,
+          "timely": 27836,
+          "timely_rate": 0.9688827010093979,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1193498.9086189605,
+          "denial_rate": 0.043047091412742385,
+          "denied": 777,
+          "gpu": 2958,
+          "hard_violations": 0,
+          "mac": 14315,
+          "nusd": 20231000000,
+          "offers": 18050,
+          "p95_ms": 5114,
+          "paid_failures": 322,
+          "timely": 16951,
+          "timely_rate": 0.9391135734072023,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      }
+    },
+    "steady": {
+      "api_only": {
+        "all": {
+          "api": 14511,
+          "cost_nusd": 4061861.44156753,
+          "denial_rate": 0.2032176586865803,
+          "denied": 3701,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 58044000000,
+          "offers": 18212,
+          "p95_ms": 207,
+          "paid_failures": 221,
+          "timely": 14290,
+          "timely_rate": 0.7846474851746101,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 7163,
+          "cost_nusd": 4081481.4814814813,
+          "denial_rate": 0.20242734662064357,
+          "denied": 1818,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 28652000000,
+          "offers": 8981,
+          "p95_ms": 211,
+          "paid_failures": 143,
+          "timely": 7020,
+          "timely_rate": 0.7816501503173366,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": null,
+          "denial_rate": 1.0,
+          "denied": 3701,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 0,
+          "offers": 3701,
+          "p95_ms": 0,
+          "paid_failures": 0,
+          "timely": 0,
+          "timely_rate": 0.0,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 14511,
+          "cost_nusd": 4061861.44156753,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 58044000000,
+          "offers": 14511,
+          "p95_ms": 225,
+          "paid_failures": 221,
+          "timely": 14290,
+          "timely_rate": 0.9847701743504927,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 7348,
+          "cost_nusd": 4042916.0935350754,
+          "denial_rate": 0.2039865670024916,
+          "denied": 1883,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 0,
+          "nusd": 29392000000,
+          "offers": 9231,
+          "p95_ms": 201,
+          "paid_failures": 78,
+          "timely": 7270,
+          "timely_rate": 0.7875636442422272,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "disabled": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 1875,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 1860,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 1831,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 1887,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 1892,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "local": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 1875,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 1860,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 1831,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 1887,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 1892,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "reactive": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 1875,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 1860,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 1831,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 1887,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 1892,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 2122,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 2110,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 2081,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 2136,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 2139,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 1875,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 1860,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 1831,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 1887,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 1892,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_swap": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 2122,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 2110,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 2081,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 2136,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 2139,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "v2_wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 2122,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 2110,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 2081,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 2136,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 2139,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      },
+      "wait": {
+        "all": {
+          "api": 0,
+          "cost_nusd": 1035361.0005685048,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 18212,
+          "nusd": 18212000000,
+          "offers": 18212,
+          "p95_ms": 2122,
+          "paid_failures": 622,
+          "timely": 17590,
+          "timely_rate": 0.9658466944871513,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "multi": {
+          "api": 0,
+          "cost_nusd": 1052625.4102203469,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 8981,
+          "nusd": 8981000000,
+          "offers": 8981,
+          "p95_ms": 2110,
+          "paid_failures": 449,
+          "timely": 8532,
+          "timely_rate": 0.950005567308763,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "private": {
+          "api": 0,
+          "cost_nusd": 1035824.2373355724,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 3701,
+          "nusd": 3701000000,
+          "offers": 3701,
+          "p95_ms": 2081,
+          "paid_failures": 128,
+          "timely": 3573,
+          "timely_rate": 0.9654147527695217,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "public": {
+          "api": 0,
+          "cost_nusd": 1035242.9193122637,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 14511,
+          "nusd": 14511000000,
+          "offers": 14511,
+          "p95_ms": 2136,
+          "paid_failures": 494,
+          "timely": 14017,
+          "timely_rate": 0.9659568603128661,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        },
+        "single": {
+          "api": 0,
+          "cost_nusd": 1019099.1388827555,
+          "denial_rate": 0.0,
+          "denied": 0,
+          "gpu": 0,
+          "hard_violations": 0,
+          "mac": 9231,
+          "nusd": 9231000000,
+          "offers": 9231,
+          "p95_ms": 2139,
+          "paid_failures": 173,
+          "timely": 9058,
+          "timely_rate": 0.9812588018632867,
+          "unknown_charges": 0,
+          "unknown_verdicts": 0
+        }
+      }
+    }
+  },
+  "wait_ms": 250
+}

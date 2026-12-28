@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Local Release"
+  short_description: "Verify load, isolated restore and local packaging"
+  default_prompt: "Use $tensorshift-release to review the local release candidate against the recovery and clean-install requirements."

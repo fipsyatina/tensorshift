@@ -1,0 +1,14 @@
+{
+  "config_sha256": "32f93aecf1cf490678aaa88d2d491acc4e2fcbb1522b479841031a47ca068e14",
+  "development": {
+    "traces.json": "d8536de62183059be0723b1c36828a0058300e28798a190ca09d671f9d7e94be"
+  },
+  "implementation": "CPython",
+  "protocol_sha256": "bd14725356c0fc6f838b20c77021a1f5a8bc0600d1879d8e0d5d6e406fe78b15",
+  "python": "3.13.18",
+  "r04_source_sha256": "64b693ec4a27b3d50202054ed7dc38010dcb55700bd3cc793495f2111b42ef2c",
+  "root_lock_sha256": "0904e1066d03440e9d6205c0bc41d60dbb084ceb96792c1f9df992e54f483e46",
+  "selection_sha256": "7de2cfc9b44380d522a3cfd2b33c99ce7835ed4b3f00f56d5fecab67eb0b38b4",
+  "source_sha256": "82d3e1ceae796df42cdf87cdcff540ca2ea52b7d9be145a95626f420f3a80af3",
+  "study": "allocation"
+}

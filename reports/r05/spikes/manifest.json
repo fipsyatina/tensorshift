@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "audit.json": "0502d63791dde0bf0590d7a5a1def834a503cd347325dd502eaa9726ab0707e3",
+    "data.json": "b35d12f211195c51c46fcd9c5bdb017b564483fb2695c47f02d12aa3fb0f9e19",
+    "events.jsonl.gz": "c67f9d4bd4e3f9210e5564559cd36ecee4c77ca4f5052f3b66929b89027b26c4",
+    "freeze.json": "15717a062b9cd9dcb17013b1d3eb9b46a7eabaa3d787079477596650a11b9909",
+    "matches.json": "bb7de57d5c7580f9c0d0d1cc9f19315449906471af52820621d9ea5c9960a6a8",
+    "report.md": "b3112b60a0a44dbbeee36f8763ae539bd5bb9ffb06a0b98b8f8d3155ec1dad89",
+    "summary.json": "bb865ea566465a0d66c19b0a3f795baea2fb502dcd0bce1bc63b9a622fa9ec7b"
+  },
+  "study": "spikes"
+}

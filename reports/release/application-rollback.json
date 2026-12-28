@@ -1,0 +1,88 @@
+{
+  "started_utc": "2026-12-28T01:19:06.765250+00:00",
+  "evidence": "Disposable PostgreSQL, synthetic fixed mock-b, disconnected collector. No live data or external services.",
+  "builds": [
+    {
+      "revision": "93139f825378b293db1976f2ca773f4cda979e72",
+      "wheel_sha256": "4a77c09cffa178f5ad01d99245774d17350d2f3e4aa1b864f417f1e9c001fcc7",
+      "lock_sha256": "3ceed696fe7bff6af4d1e7c74c4d5141348b6e7f338c4aecbac04b02e1530f5a",
+      "installed_module": "isolated site-packages",
+      "wheel": "tensorshift-0.1.0.dev1-py3-none-any.whl"
+    },
+    {
+      "revision": "7439b14aeeba89a25e1b43a32157b21a0d7d20b7",
+      "wheel_sha256": "d92d06ed4f76b1ed58e32437f0f007d987ce8cd7611024d385327209dc8957b6",
+      "lock_sha256": "0904e1066d03440e9d6205c0bc41d60dbb084ceb96792c1f9df992e54f483e46",
+      "installed_module": "isolated site-packages",
+      "wheel": "tensorshift-1.0.0rc1-py3-none-any.whl"
+    }
+  ],
+  "steps": [
+    {
+      "revision": "93139f825378b293db1976f2ca773f4cda979e72",
+      "migration": "upgrade",
+      "schema": "0003_forecast",
+      "jobs": 1,
+      "attempts": 1,
+      "receipts": 1,
+      "known_nusd": 10000000,
+      "held_nusd": 0,
+      "external": 0,
+      "collector": "transport drops observed",
+      "anchor_replay": "metadata only",
+      "changed_payload": 409,
+      "protected_lookup": 401,
+      "explain": "same verified receipt"
+    },
+    {
+      "revision": "7439b14aeeba89a25e1b43a32157b21a0d7d20b7",
+      "migration": "upgrade",
+      "schema": "0004_dashboard",
+      "jobs": 2,
+      "attempts": 2,
+      "receipts": 2,
+      "known_nusd": 20000000,
+      "held_nusd": 0,
+      "external": 0,
+      "collector": "transport drops observed",
+      "anchor_replay": "metadata only",
+      "changed_payload": 409,
+      "protected_lookup": 401,
+      "explain": "same verified receipt"
+    },
+    {
+      "revision": "93139f825378b293db1976f2ca773f4cda979e72",
+      "migration": "downgrade",
+      "schema": "0003_forecast",
+      "jobs": 3,
+      "attempts": 3,
+      "receipts": 3,
+      "known_nusd": 30000000,
+      "held_nusd": 0,
+      "external": 0,
+      "collector": "transport drops observed",
+      "anchor_replay": "metadata only",
+      "changed_payload": 409,
+      "protected_lookup": 401,
+      "explain": "same verified receipt"
+    },
+    {
+      "revision": "7439b14aeeba89a25e1b43a32157b21a0d7d20b7",
+      "migration": "upgrade",
+      "schema": "0004_dashboard",
+      "jobs": 4,
+      "attempts": 4,
+      "receipts": 4,
+      "known_nusd": 40000000,
+      "held_nusd": 0,
+      "external": 0,
+      "collector": "transport drops observed",
+      "anchor_replay": "metadata only",
+      "changed_payload": 409,
+      "protected_lookup": 401,
+      "explain": "same verified receipt"
+    }
+  ],
+  "older_app_rejected_newer_schema_exit": 1,
+  "finished_utc": "2026-12-28T01:19:18.860724+00:00"
+}

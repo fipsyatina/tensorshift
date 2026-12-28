@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · PostgreSQL Ledger"
+  short_description: "Verify concurrent reservations and recovery"
+  default_prompt: "Use $tensorshift-ledger to review the last-credit race and show what happens when dispatch acknowledgment is lost."

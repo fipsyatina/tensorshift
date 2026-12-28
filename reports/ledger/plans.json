@@ -1,0 +1,90 @@
+{
+  "postgres": 160016,
+  "utc": "2026-12-28T00:47:30.473933+00:00",
+  "scenario": "300 sequential synthetic first-attempt deliveries with no labels",
+  "plans": {
+    "request": {
+      "server_ms": 0.007,
+      "operator": "Index Scan",
+      "index": "requests_pkey",
+      "rows": 1,
+      "buffer_hits": 4,
+      "children": []
+    },
+    "attempts": {
+      "server_ms": 0.003,
+      "operator": "Index Scan",
+      "index": "attempts_request_id_ordinal_key",
+      "rows": 1,
+      "buffer_hits": 4,
+      "children": []
+    },
+    "duplicate": {
+      "server_ms": 0.003,
+      "operator": "Index Scan",
+      "index": "requests_key_hmac_key",
+      "rows": 0,
+      "buffer_hits": 2,
+      "children": []
+    },
+    "recovery": {
+      "server_ms": 0.002,
+      "operator": "Index Scan",
+      "index": "requests_pending",
+      "rows": 0,
+      "buffer_hits": 1,
+      "children": []
+    },
+    "budget": {
+      "server_ms": 0.003,
+      "operator": "Seq Scan",
+      "index": null,
+      "rows": 1,
+      "buffer_hits": 1,
+      "children": []
+    },
+    "receipt": {
+      "server_ms": 0.008,
+      "operator": "Seq Scan",
+      "index": null,
+      "rows": 1,
+      "buffer_hits": 4,
+      "children": []
+    }
+  },
+  "wall_ms_including_pool_checkout_commit": {
+    "claim": {
+      "p50": 0.07,
+      "p95": 0.103375
+    },
+    "reserve": {
+      "p50": 0.143583,
+      "p95": 0.186375
+    },
+    "dispatch": {
+      "p50": 0.117,
+      "p95": 0.16225
+    },
+    "settle": {
+      "p50": 0.196708,
+      "p95": 0.26175
+    }
+  },
+  "totals": {
+    "days": [
+      {
+        "budget_day": "2026-12-28",
+        "cap_nusd": 1000000000,
+        "held_nusd": 0,
+        "spent_nusd": 900000000,
+        "blocked": false,
+        "receipts_nusd": 900000000,
+        "open_nusd": 0,
+        "mismatches": 0,
+        "unknown": 0,
+        "oldest_open_s": null
+      }
+    ],
+    "balanced": true
+  }
+}

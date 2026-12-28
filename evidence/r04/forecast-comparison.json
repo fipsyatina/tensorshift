@@ -1,0 +1,50 @@
+{
+  "persistence-v1": {
+    "events": 67,
+    "hits": 0,
+    "misses": 67,
+    "false_alarms": 0,
+    "missing": 0,
+    "unknown_onset_samples": 0,
+    "spike_hits": 0,
+    "spike_events": 11,
+    "traces": 36,
+    "exposure_hours": 5.550000000000001,
+    "false_per_hour": 0.0,
+    "mean_lead_s": null,
+    "score": 0.0,
+    "recall": 0.0
+  },
+  "trend-v1": {
+    "events": 67,
+    "hits": 36,
+    "misses": 31,
+    "false_alarms": 20,
+    "missing": 0,
+    "unknown_onset_samples": 0,
+    "spike_hits": 1,
+    "spike_events": 11,
+    "traces": 36,
+    "exposure_hours": 5.550000000000001,
+    "false_per_hour": 3.603603603603603,
+    "mean_lead_s": 120.83333333333333,
+    "score": 34.625,
+    "recall": 0.5373134328358209
+  },
+  "flow-smooth-v2": {
+    "events": 67,
+    "hits": 40,
+    "misses": 27,
+    "false_alarms": 13,
+    "missing": 0,
+    "unknown_onset_samples": 0,
+    "spike_hits": 5,
+    "spike_events": 11,
+    "traces": 36,
+    "exposure_hours": 5.550000000000001,
+    "false_per_hour": 2.342342342342342,
+    "mean_lead_s": 157.125,
+    "score": 41.9875,
+    "recall": 0.5970149253731343
+  }
+}

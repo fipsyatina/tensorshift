@@ -1,0 +1,97 @@
+{
+  "burden": {
+    "gradual": {
+      "alarm": false,
+      "candidate15": 13,
+      "candidate5": 11,
+      "exposure_s": 3240,
+      "flow5": 8
+    },
+    "surprise": {
+      "alarm": false,
+      "candidate15": 10,
+      "candidate5": 11,
+      "exposure_s": 3240,
+      "flow5": 7
+    }
+  },
+  "decision": "NO_TRIAL",
+  "evidence": "INCONCLUSIVE",
+  "families": 6,
+  "intervals": {
+    "gradual": {
+      "false_h": {
+        "informative": 2,
+        "lower": -2.2222222222222223,
+        "point": -2.2222222222222223,
+        "support": false,
+        "upper": -2.2222222222222223
+      },
+      "placebo": {
+        "informative": 0,
+        "lower": 0.0,
+        "point": 0.0,
+        "support": false,
+        "upper": 0.0
+      },
+      "shock": {
+        "informative": 2,
+        "lower": -5.0,
+        "point": -5.0,
+        "support": false,
+        "upper": -5.0
+      },
+      "specific": {
+        "informative": 2,
+        "lower": -5.0,
+        "point": -5.0,
+        "support": false,
+        "upper": -5.0
+      }
+    },
+    "surprise": {
+      "false_h": {
+        "informative": 2,
+        "lower": 1.1111111111111112,
+        "point": 1.1111111111111112,
+        "support": false,
+        "upper": 1.1111111111111112
+      },
+      "placebo": {
+        "informative": 1,
+        "lower": -1.0,
+        "point": -1.0,
+        "support": false,
+        "upper": -1.0
+      },
+      "shock": {
+        "informative": 3,
+        "lower": -8.333333333333334,
+        "point": -8.333333333333334,
+        "support": false,
+        "upper": -8.333333333333334
+      },
+      "specific": {
+        "informative": 3,
+        "lower": -7.333333333333333,
+        "point": -7.333333333333333,
+        "support": false,
+        "upper": -7.333333333333333
+      }
+    }
+  },
+  "scope": "Raw timestamps are inputs. Independent draw replay, Reactive FIFO, charges, event spans, telemetry, forecasts, responses, matches, clusters and paired resampling.",
+  "totals": {
+    "attempts": 15014,
+    "attributed": 6,
+    "eligible_onsets": 8,
+    "jobs": 15531,
+    "nusd": 17108000000,
+    "paired_prefix_issues": 485,
+    "projections": 13560,
+    "spans": 2304,
+    "sustained_15s": 0,
+    "sustained_1s": 132,
+    "telemetry_samples": 2880
+  }
+}

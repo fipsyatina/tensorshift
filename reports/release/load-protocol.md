@@ -1,0 +1,9 @@
+# TS-056 local load protocol
+
+Frozen before the series on the behavior at 19157b1. Exercise one installed loopback service against one empty, disposable PostgreSQL cluster. Use synthetic orders with distinct keys, fixed mock-b, no external traffic, passive shadow disabled, no collector and 100 USD of isolated mock credit. Keep default API concurrency 32 and pool maximum eight. The harness shares the same machine and consumes some resources.
+
+Run three blocks with client order 1/10/30, 10/30/1 and 30/1/10. Each series has a new set of HTTP/1.1 connections. Each client warms up with one unique order before the concurrent release barrier. Then run exactly 300 equally divided new orders, each client waiting for the complete prior response. Do not retry. This is a closed-loop test with no target request rate or deliberate think time. Keep all 123 warm-up jobs in the journal and outside the 2,700 measured requests.
+
+Measure wire duration from the start of each POST until the body is read, and separately the service duration from PostgreSQL request creation to terminal state. The persisted dispatcher duration includes simulated mock milliseconds. Use nearest-rank p95 for submitted and successful responses. Keep the 10-second job deadline and five-second per-attempt limit. Independently check the exact response in memory. Report offered and verified throughput over the measured series wall clock. Do not send evaluator traffic during measurement.
+
+Sample service RSS and the counts of total and active application database sessions about every 10 ms. Exclude the monitoring connection. Check one local mock-b attempt and a 10,000,000 nUSD synthetic receipt per job, no missing or duplicate key, and zero remaining holds after each series. Record HTTP and transport errors. This short synthetic check cannot certify sustained capacity, performance with real models, long-term memory stability or a production service-level objective.

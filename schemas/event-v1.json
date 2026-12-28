@@ -1,0 +1,400 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TensorShift sanitized synthetic job v1",
+  "$defs": {
+    "candidate": {
+      "type": "object",
+      "properties": {
+        "backend": {
+          "enum": [
+            "mock-a",
+            "mock-b"
+          ]
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "price_nusd": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "context": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tasks": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 2,
+          "items": {
+            "enum": [
+              "extract_order",
+              "chat"
+            ]
+          }
+        },
+        "external": {
+          "type": "boolean"
+        },
+        "ready": {
+          "type": "boolean"
+        },
+        "permitted": {
+          "type": "boolean"
+        },
+        "min_ms": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "backend",
+        "revision",
+        "price_nusd",
+        "context",
+        "tasks",
+        "external",
+        "ready",
+        "permitted",
+        "min_ms"
+      ],
+      "additionalProperties": false
+    },
+    "decision": {
+      "type": "object",
+      "properties": {
+        "backend": {
+          "enum": [
+            "mock-a",
+            "mock-b",
+            null
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "excluded": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 2,
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9_-]+$"
+            }
+          }
+        }
+      },
+      "required": [
+        "backend",
+        "reason",
+        "excluded"
+      ],
+      "additionalProperties": false
+    },
+    "usage": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "const": "synthetic"
+        },
+        "cost_nusd": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "prompt_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "completion_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [
+        "source",
+        "cost_nusd",
+        "prompt_tokens",
+        "completion_tokens"
+      ],
+      "additionalProperties": false
+    },
+    "attempt": {
+      "type": "object",
+      "properties": {
+        "ordinal": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^mock-v1/[a-z]+/[a-z-]+/c[0-9]{5}/[12]$"
+        },
+        "backend": {
+          "enum": [
+            "mock-a",
+            "mock-b"
+          ]
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "schema_ok": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "cost_nusd": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "source": {
+          "const": "synthetic"
+        },
+        "elapsed_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "usage": {
+          "$ref": "#/$defs/usage"
+        }
+      },
+      "required": [
+        "ordinal",
+        "id",
+        "backend",
+        "revision",
+        "reason",
+        "schema_ok",
+        "cost_nusd",
+        "source",
+        "elapsed_ms",
+        "usage"
+      ],
+      "additionalProperties": false
+    },
+    "before": {
+      "type": "object",
+      "properties": {
+        "baseline": {
+          "enum": [
+            "mock-a",
+            "mock-b"
+          ]
+        },
+        "budget": {
+          "const": 20000000
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/candidate"
+          }
+        },
+        "fallback": {
+          "type": "boolean"
+        },
+        "input_units": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_tokens": {
+          "const": 128
+        },
+        "policy": {
+          "enum": [
+            "fixed",
+            "cheapest",
+            "adaptive"
+          ]
+        },
+        "privacy": {
+          "const": "local_only"
+        },
+        "ranked": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 2,
+          "items": {
+            "enum": [
+              "mock-a",
+              "mock-b"
+            ]
+          }
+        },
+        "remaining_ms": {
+          "const": 10000
+        },
+        "task": {
+          "const": "extract_order"
+        }
+      },
+      "required": [
+        "baseline",
+        "budget",
+        "candidates",
+        "fallback",
+        "input_units",
+        "max_tokens",
+        "policy",
+        "privacy",
+        "ranked",
+        "remaining_ms",
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "event-v1"
+    },
+    "key": {
+      "type": "string",
+      "pattern": "^mock-v1/[a-z]+/[a-z-]+/c[0-9]{5}$"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^c[0-9]{5}$"
+    },
+    "stage": {
+      "enum": [
+        "calibration",
+        "validation",
+        "test"
+      ]
+    },
+    "stratum": {
+      "enum": [
+        "single",
+        "multi"
+      ]
+    },
+    "policy": {
+      "enum": [
+        "fixed",
+        "cheapest",
+        "adaptive",
+        "mock-a",
+        "mock-b"
+      ]
+    },
+    "policy_version": {
+      "enum": [
+        "fixed-v1",
+        "cheapest-v1",
+        "adaptive-v1"
+      ]
+    },
+    "snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "versions": {
+      "const": {
+        "dataset": "orders-v1",
+        "generator": "orders-gen-v1",
+        "parser": "item-v1",
+        "prompt": "order-v1",
+        "decoder": "greedy-128",
+        "validator": "exact-v1",
+        "price": "mock-price-v1",
+        "mock-a": "mock-a-v1",
+        "mock-b": "mock-b-v1"
+      }
+    },
+    "before": {
+      "$ref": "#/$defs/before"
+    },
+    "decisions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "items": {
+        "$ref": "#/$defs/decision"
+      }
+    },
+    "attempts": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 2,
+      "items": {
+        "$ref": "#/$defs/attempt"
+      }
+    },
+    "status": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$"
+    },
+    "cost_nusd": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "elapsed_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "verified": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "version",
+    "key",
+    "case_id",
+    "stage",
+    "stratum",
+    "policy",
+    "policy_version",
+    "snapshot_id",
+    "versions",
+    "before",
+    "decisions",
+    "attempts",
+    "status",
+    "cost_nusd",
+    "elapsed_ms",
+    "verified"
+  ],
+  "additionalProperties": false
+}

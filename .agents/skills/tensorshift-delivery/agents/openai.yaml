@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Milestone Delivery"
+  short_description: "Resume a task and verify a local package"
+  default_prompt: "Use $tensorshift-delivery to identify the next unverified task and its smallest reproducible acceptance test."

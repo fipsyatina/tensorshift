@@ -1,0 +1,26 @@
+{
+  "flow-smooth-v2": {
+    "first_warning_within_30s_of_onset": 4,
+    "nonspike_events": 56,
+    "nonspike_hits": 35,
+    "stress_events": 11,
+    "stress_hits": 5,
+    "stress_within_30s": 0
+  },
+  "persistence-v1": {
+    "first_warning_within_30s_of_onset": 0,
+    "nonspike_events": 56,
+    "nonspike_hits": 0,
+    "stress_events": 11,
+    "stress_hits": 0,
+    "stress_within_30s": 0
+  },
+  "trend-v1": {
+    "first_warning_within_30s_of_onset": 9,
+    "nonspike_events": 56,
+    "nonspike_hits": 35,
+    "stress_events": 11,
+    "stress_hits": 1,
+    "stress_within_30s": 0
+  }
+}

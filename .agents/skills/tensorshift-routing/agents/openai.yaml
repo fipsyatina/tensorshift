@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Routing Policies"
+  short_description: "Test model selection, fallback and abstention"
+  default_prompt: "Use $tensorshift-routing to check the fallback matrix and prove the maximum number of backend calls."

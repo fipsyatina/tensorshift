@@ -1,0 +1,129 @@
+{
+  "seed": 39441,
+  "repeats_per_profile": 12,
+  "replicates": 2000,
+  "mix": "Equal profile weights per submitted job. Counts are raw. Ratios and percentiles are weighted.",
+  "paired_differences": {
+    "steady": {
+      "cost_per_timely_nusd": {
+        "estimate": 70432.68283067213,
+        "ci95": [
+          37048.05758421193,
+          100669.85628588358
+        ],
+        "undefined": 0
+      },
+      "timely_rate": {
+        "estimate": 0.000679717238,
+        "ci95": [
+          0.000137475942,
+          0.001336541032
+        ],
+        "undefined": 0
+      },
+      "denial_rate": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "undefined": 0
+      }
+    },
+    "burst": {
+      "cost_per_timely_nusd": {
+        "estimate": 136642.9235643088,
+        "ci95": [
+          114607.85287432815,
+          158638.0690528967
+        ],
+        "undefined": 0
+      },
+      "timely_rate": {
+        "estimate": 0.021709056082,
+        "ci95": [
+          0.018082422204,
+          0.025393115172
+        ],
+        "undefined": 0
+      },
+      "denial_rate": {
+        "estimate": -0.019793551133,
+        "ci95": [
+          -0.023199664077,
+          -0.016536861197
+        ],
+        "undefined": 0
+      }
+    },
+    "overload": {
+      "cost_per_timely_nusd": {
+        "estimate": 336265.65764154284,
+        "ci95": [
+          326972.48771355837,
+          346698.98335834895
+        ],
+        "undefined": 0
+      },
+      "timely_rate": {
+        "estimate": 0.038105701399,
+        "ci95": [
+          0.034721002401,
+          0.041130206816
+        ],
+        "undefined": 0
+      },
+      "denial_rate": {
+        "estimate": -0.035156701746,
+        "ci95": [
+          -0.037877043518,
+          -0.031949626866
+        ],
+        "undefined": 0
+      }
+    },
+    "mix": {
+      "cost_per_timely_nusd": {
+        "estimate": 182275.1375432713,
+        "ci95": [
+          168941.1336170917,
+          195388.07541745552
+        ],
+        "undefined": 0
+      },
+      "timely_rate": {
+        "estimate": 0.020164824906,
+        "ci95": [
+          0.018490277415,
+          0.02179589907
+        ],
+        "undefined": 0
+      },
+      "denial_rate": {
+        "estimate": -0.01831675096,
+        "ci95": [
+          -0.019749059502,
+          -0.016781158179
+        ],
+        "undefined": 0
+      }
+    }
+  },
+  "energy_comparable": false,
+  "gates": {
+    "independent_repeats": true,
+    "complete_evidence": true,
+    "hard_limits": true,
+    "defined": true,
+    "timely_by_stratum": true,
+    "quality_lower_bound": true,
+    "latency": true,
+    "denials": true,
+    "cost_upper_bound": false
+  },
+  "failed_gates": [
+    "cost_upper_bound"
+  ],
+  "recommendation": "retain_fixed",
+  "active": "fixed/mock-b"
+}

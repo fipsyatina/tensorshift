@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Multica MCP"
+  short_description: "Verify scoped synthetic tools and recovery"
+  default_prompt: "Use $tensorshift-multica to reconcile one offline task and its restart under the same grant."

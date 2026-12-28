@@ -1,0 +1,19 @@
+{
+  "config_sha256": "d166bd840affb416535960d9138c32a3adf7d2478107ceac6bdc3be421893633",
+  "development": {
+    "calibration/data.json": "c2dbf20600ec098c0e949787ddea93bd07b13a4c6c0677e034ec308af68fa4fe",
+    "calibration/events.jsonl.gz": "d5a2faec39feac08d6b8661f8c5677273c3105c394b05fa8e2c4f691a17a07cb",
+    "calibration/matches.json": "1c020980cedcb9530209015b0947ca6dc3fb633a5fc3281203b0a9fd9f98c83e",
+    "validation/data.json": "d353040392cbaa1997a37adb8032e875a5207aca7ef186357781702429da7940",
+    "validation/events.jsonl.gz": "2778214fe99efe500e8c6a40b47d1e1ada8b9eced726c105fc0036ded41a318c",
+    "validation/matches.json": "15bf81dfe2195e7faa480a8b3bd7cb3e72b6022ef20a7bb296b9a929b8c73f7f"
+  },
+  "implementation": "CPython",
+  "protocol_sha256": "dcfaad1c4400cc130f7988018ef41edf93f822f373266d2e810663a7a5ebe102",
+  "python": "3.13.18",
+  "r04_source_sha256": "64b693ec4a27b3d50202054ed7dc38010dcb55700bd3cc793495f2111b42ef2c",
+  "root_lock_sha256": "0904e1066d03440e9d6205c0bc41d60dbb084ceb96792c1f9df992e54f483e46",
+  "selection_sha256": "5d9353d35fa1ae7866ee1bbc907a70129848a9206c24fcc37d734acad2ff511d",
+  "source_sha256": "cf1368c92c7344ff2855e6df388704432a47503b7a468a475a0235f4fd36e692",
+  "study": "spikes"
+}

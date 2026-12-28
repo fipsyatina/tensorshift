@@ -1,0 +1,121 @@
+{
+  "scope": "disposable synthetic fixtures, no provider access",
+  "drill_sha256": "1f58398afcba52cc8e602d54ab05e9fb4ccc52aa18d57fdc5fa74c555fbcc7e5",
+  "postgres": "16.16",
+  "cryptography": "51.0.1",
+  "cluster_start_ms": 404.793,
+  "encryption": "Fernet",
+  "truncated_archive": "rejected",
+  "snapshot": {
+    "snapshot_utc": "2026-12-28T01:18:45.419053+00:00",
+    "archive_bytes": 54840,
+    "restore_ms": 18.576,
+    "snapshot_age_ms": 493.328,
+    "constraints": 63,
+    "indexes": 23,
+    "jobs": 2,
+    "attempts": 2,
+    "receipts": 1,
+    "spent_nusd": 10000000,
+    "receipts_nusd": 10000000,
+    "held_nusd": 10000000,
+    "open_nusd": 10000000,
+    "unknown": 1
+  },
+  "gap": {
+    "jobs": 2,
+    "attempts": 2,
+    "receipts": 1,
+    "spent_nusd": 10000000,
+    "receipts_nusd": 10000000,
+    "held_nusd": 10000000,
+    "open_nusd": 10000000,
+    "unknown": 1,
+    "to_last_finish_ms": 4.573
+  },
+  "quiescent_source": {
+    "jobs": 4,
+    "attempts": 4,
+    "receipts": 2,
+    "spent_nusd": 20000000,
+    "receipts_nusd": 20000000,
+    "held_nusd": 20000000,
+    "open_nusd": 20000000,
+    "unknown": 2
+  },
+  "fresh_full_restore": {
+    "snapshot_utc": "2026-12-28T01:18:46.004903+00:00",
+    "archive_bytes": 55288,
+    "restore_ms": 18.126,
+    "snapshot_age_ms": 73.792,
+    "constraints": 63,
+    "indexes": 23,
+    "jobs": 4,
+    "attempts": 4,
+    "receipts": 2,
+    "spent_nusd": 20000000,
+    "receipts_nusd": 20000000,
+    "held_nusd": 20000000,
+    "open_nusd": 20000000,
+    "unknown": 2
+  },
+  "post_refresh_gap_jobs": 0,
+  "migration_copy": [
+    "0004_dashboard",
+    "0003_forecast",
+    "0004_dashboard"
+  ],
+  "reader_base_tables": "denied",
+  "negative_hold": "rejected",
+  "mature_forecast_link": "unchanged",
+  "anonymous_lookup": 401,
+  "duplicate_keys": 3,
+  "conflicting_payloads_rejected": 3,
+  "recovery_dispatches": 0,
+  "repeated_receipt": "ignored",
+  "offline_rollback": {
+    "policy": {
+      "policy": "reactive",
+      "estimator": "trend-v1",
+      "missing_local_sensor": "no_route",
+      "peak_queue": 13,
+      "allowed": "mac",
+      "private": "mac",
+      "stale": "mac",
+      "no_credit": null
+    },
+    "estimator": {
+      "policy": "predictive",
+      "estimator": "persistence-v1",
+      "missing_local_sensor": "no_route",
+      "peak_queue": 5,
+      "allowed": "mac",
+      "private": "mac",
+      "stale": "mac",
+      "no_credit": null
+    },
+    "both": {
+      "policy": "reactive",
+      "estimator": "persistence-v1",
+      "missing_local_sensor": "no_route",
+      "peak_queue": 5,
+      "allowed": "mac",
+      "private": "mac",
+      "stale": "mac",
+      "no_credit": null
+    }
+  },
+  "last_credit": {
+    "contenders": 2,
+    "mock_calls": 1,
+    "denied": 1,
+    "jobs": 6,
+    "attempts": 5,
+    "receipts": 3,
+    "spent_nusd": 30000000,
+    "receipts_nusd": 30000000,
+    "held_nusd": 20000000,
+    "open_nusd": 20000000,
+    "unknown": 2
+  }
+}

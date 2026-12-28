@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="357" viewBox="0 0 640 357" role="img" aria-labelledby="title description">
+<title id="title">R04 simulated cost per timely verified answer</title>
+<desc id="description">Both versions cost more than Reactive. The intervals refer to differences in simulated nano-US dollars per timely verified answer.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.5" y="0.5" width="639.000" height="356" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="22" y="32" text-anchor="start" fill="#3250a5" font-size="17" font-weight="700">R04    /    SIMULATED ROUTING</text>
+<text x="618" y="32" text-anchor="end" fill="#415772" font-size="18" font-weight="400">Lower is better</text>
+<text x="22" y="68" text-anchor="start" fill="#16263d" font-size="26" font-weight="700">Cost premium per timely verified answer</text>
+<text x="22" y="96" text-anchor="start" fill="#415772" font-size="19" font-weight="400">36 matched traces  ·  47,242 submissions per policy</text>
+<line x1="140.0" y1="116" x2="140.0" y2="225" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<text x="140.0" y="246" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">0%</text>
+<line x1="226.0" y1="116" x2="226.0" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="226.0" y="246" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">4%</text>
+<line x1="312.0" y1="116" x2="312.0" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="312.0" y="246" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">8%</text>
+<line x1="398.0" y1="116" x2="398.0" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="398.0" y="246" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">12%</text>
+<line x1="484.0" y1="116" x2="484.0" y2="225" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="484.0" y="246" text-anchor="middle" fill="#415772" font-size="17" font-weight="400">16%</text>
+<line x1="140" y1="225" x2="484" y2="225" stroke="#415772" stroke-width="1" stroke-dasharray="none"/>
+<text x="22" y="141" text-anchor="start" fill="#16263d" font-size="20" font-weight="700">Reactive</text>
+<rect x="138" y="121" width="4.000" height="23" fill="#16263d" stroke="none"/>
+<text x="618" y="141" text-anchor="end" fill="#16263d" font-size="19" font-weight="700">0% baseline</text>
+<line x1="22" y1="264" x2="618" y2="264" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none"/>
+<text x="22" y="290" text-anchor="start" fill="#415772" font-size="19" font-weight="400">Extra nUSD per timely verified answer  ·  paired 95% intervals</text>
+<text x="22" y="179" text-anchor="start" fill="#3250a5" font-size="21" font-weight="700">v1</text>
+<rect x="140" y="161" width="335.126" height="22" fill="#3250a5" stroke="none"/>
+<text x="618" y="179" text-anchor="end" fill="#3250a5" font-size="22" font-weight="700">+15.59%</text>
+<text x="22" y="316" text-anchor="start" fill="#3250a5" font-size="19" font-weight="700">v1   +177,887   (168,216 to 186,489)</text>
+<text x="22" y="215" text-anchor="start" fill="#006c60" font-size="21" font-weight="700">v2</text>
+<rect x="140" y="197" width="9.387" height="22" fill="#006c60" stroke="none"/>
+<text x="618" y="215" text-anchor="end" fill="#006c60" font-size="22" font-weight="700">+0.44%</text>
+<text x="22" y="342" text-anchor="start" fill="#006c60" font-size="19" font-weight="700">v2   +4,983   (4,628 to 5,374)</text>
+</g>
+</svg>

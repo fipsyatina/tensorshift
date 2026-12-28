@@ -1,0 +1,51 @@
+{
+  "accounting": {
+    "gradual_placebo": {
+      "attempts": 68575,
+      "denied": 1468,
+      "nusd": 74561000000,
+      "submitted": 70043,
+      "timely": 66118
+    },
+    "gradual_shock": {
+      "attempts": 80977,
+      "denied": 3427,
+      "nusd": 94626000000,
+      "submitted": 84404,
+      "timely": 78221
+    },
+    "surprise_placebo": {
+      "attempts": 68451,
+      "denied": 1442,
+      "nusd": 74479000000,
+      "submitted": 69893,
+      "timely": 66107
+    },
+    "surprise_shock": {
+      "attempts": 78989,
+      "denied": 3196,
+      "nusd": 92128000000,
+      "submitted": 82185,
+      "timely": 76384
+    }
+  },
+  "basis": "Independent FIFO, clock, charge, verdict, episode matching, attribution, placebo and paired interval calculations. Reuses the frozen generator and issue estimators for input and forecast replay.",
+  "classes": {
+    "gradual": {
+      "decision": "NOT_SUPPORTED",
+      "events": 55,
+      "pairs": 60,
+      "pre_change_mismatches": 0,
+      "primary_intervals": 4
+    },
+    "surprise": {
+      "decision": "INCONCLUSIVE",
+      "events": 56,
+      "pairs": 60,
+      "pre_change_mismatches": 0,
+      "primary_intervals": 4
+    }
+  },
+  "forecast_joins": 53760,
+  "signals": 19200
+}

@@ -1,0 +1,21 @@
+{
+  "jobs": 6,
+  "attempts": 6,
+  "verified": 4,
+  "labeled": 5,
+  "unknowns": 1,
+  "held_nusd": 10000000,
+  "mock_nusd": 50000000,
+  "p95_ms": 35,
+  "from_ms": 1798420476041,
+  "to_ms": 1798420536054,
+  "request_ids": {
+    "matched": "req_1126487c-3354-412b-8a49-23ce7bc5cc5f",
+    "missed": "req_6f6a305a-3305-4d9c-a1c7-d540665bddcc",
+    "diverted": "req_521625b4-b3bc-4009-b20e-5ad451373520",
+    "false_alarm": "req_6333b7ae-70d5-4ae1-9284-cc6f513a4c1c",
+    "unknown": "req_3ed8840a-4f77-4fc0-b063-6d8c4d4be61a",
+    "wrong": "req_e7cbbc40-b83d-41c0-be4e-02cc675ca9ef"
+  },
+  "reader_restricted": true
+}

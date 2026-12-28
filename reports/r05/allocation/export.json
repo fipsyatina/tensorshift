@@ -1,0 +1,11 @@
+{
+  "baseline": "Reactive at the same 250 ms maximum wait without swaps",
+  "decision": "NOT_SUPPORTED",
+  "effect": 0.0035773419948315066,
+  "limitations": "Simulated timely verified rate. 23 discordant jobs. Complete policy savings vs immediate Reactive: NOT_SUPPORTED. No physical or energy claim.",
+  "lower": -0.007568450602946086,
+  "manifest_sha256": "91ecedb73c7968678ec0024952bd9123115f839cb1254c16bc9b3c02900c6ee8",
+  "study": "allocation",
+  "unit": "percentage_points",
+  "upper": 0.01444752218634493
+}

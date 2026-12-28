@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-12-28T00:51:40.189365+00:00",
+  "version": "otelcol version 0.167.0",
+  "evidence": "synthetic fixed-v1 mock-b-v1, real OTLP and PostgreSQL",
+  "queue_limit": 256,
+  "before": {
+    "backend_calls": 4,
+    "jobs": 4,
+    "attempts": 4,
+    "known_synthetic_nusd": 40000000,
+    "held_nusd": 0,
+    "exported_spans": 20,
+    "dropped_spans": 0,
+    "collector_received": 20
+  },
+  "interrupted": {
+    "backend_calls": 4,
+    "jobs": 4,
+    "attempts": 4,
+    "known_synthetic_nusd": 40000000,
+    "held_nusd": 0,
+    "exported_spans": 0,
+    "dropped_spans": 20
+  },
+  "restored": {
+    "backend_calls": 4,
+    "jobs": 4,
+    "attempts": 4,
+    "known_synthetic_nusd": 40000000,
+    "held_nusd": 0,
+    "exported_spans": 20,
+    "dropped_spans": 0,
+    "collector_received": 20
+  },
+  "finished_utc": "2026-12-28T00:51:40.796735+00:00"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Observability"
+  short_description: "Reconcile metrics and test private diagnostics"
+  default_prompt: "Use $tensorshift-observability to trace a mock failure to its receipt and check the dashboard during a collector outage."

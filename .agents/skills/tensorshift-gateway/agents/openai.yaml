@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · API and Adapters"
+  short_description: "Check local API contracts and provider behavior"
+  default_prompt: "Use $tensorshift-gateway to test the local contract for duplicate requests, verifier roles and data locality."

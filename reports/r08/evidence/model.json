@@ -1,0 +1,16 @@
+{
+  "arguments_match": true,
+  "bridge": false,
+  "codex": false,
+  "engine": "llama-server 1.2.0-dev 868803eb5",
+  "engine_sha256": "e5447ee6b1b893e3ce55365e50cd3e9fa0332bc0e03158456f8f224a70f33a2e",
+  "ip_sandbox": true,
+  "layer": "direct_model_only",
+  "model": "Qwen2.5 0.5B",
+  "model_sha256": "c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+  "socket_removed": true,
+  "tool": "synthetic_echo",
+  "tool_calls": 1,
+  "transport": "private Unix socket",
+  "turns": 1
+}

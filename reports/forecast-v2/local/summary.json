@@ -1,0 +1,78 @@
+{
+  "elapsed_from_origin_ms": 600003.63575,
+  "first_grid_observed_ms": 0.04675,
+  "last_grid_observed_ms": 600003.548,
+  "windows": [
+    {
+      "scheduled_s": [
+        0,
+        300
+      ],
+      "grid_samples": 61,
+      "scheduled_samples": 61,
+      "max_grid_gap_ms": 5009.099499999982,
+      "samples_including_post_dispatch": 126,
+      "minimum_headroom_bytes": 5506990080,
+      "peak_host_cpu_pct": 53.8,
+      "offered": 65,
+      "delivered": 65,
+      "timely_verified": 65,
+      "paired_queued": 5,
+      "max_offer_lag_ms": 10.247334000014234,
+      "median_wait_ms": 2.1986659999820404,
+      "p95_wait_ms": 224.50254100000166,
+      "median_service_ms": 222.21908399999666,
+      "p95_service_ms": 239.02045900002122,
+      "resident_before": 64,
+      "estimated_nusd": 1474200
+    },
+    {
+      "scheduled_s": [
+        300,
+        600
+      ],
+      "grid_samples": 61,
+      "scheduled_samples": 61,
+      "max_grid_gap_ms": 5008.218916999991,
+      "samples_including_post_dispatch": 126,
+      "minimum_headroom_bytes": 5476876288,
+      "peak_host_cpu_pct": 51.6,
+      "offered": 65,
+      "delivered": 65,
+      "timely_verified": 65,
+      "paired_queued": 5,
+      "max_offer_lag_ms": 10.579666999983601,
+      "median_wait_ms": 2.0315419998951256,
+      "p95_wait_ms": 214.68620900000678,
+      "median_service_ms": 225.23741599998903,
+      "p95_service_ms": 240.89354100002674,
+      "resident_before": 65,
+      "estimated_nusd": 1411200
+    }
+  ],
+  "whole_trace": {
+    "scheduled_s": [
+      0,
+      600
+    ],
+    "grid_samples": 121,
+    "scheduled_samples": 121,
+    "max_grid_gap_ms": 5009.099499999982,
+    "samples_including_post_dispatch": 251,
+    "minimum_headroom_bytes": 5476876288,
+    "peak_host_cpu_pct": 53.8,
+    "offered": 130,
+    "delivered": 130,
+    "timely_verified": 130,
+    "paired_queued": 10,
+    "max_offer_lag_ms": 10.579666999983601,
+    "median_wait_ms": 2.174082999998973,
+    "p95_wait_ms": 224.50254100000166,
+    "median_service_ms": 222.59641649999685,
+    "p95_service_ms": 240.89354100002674,
+    "resident_before": 129,
+    "estimated_nusd": 2885400
+  },
+  "invoice_nusd": null,
+  "energy_j": null
+}

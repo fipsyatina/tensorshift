@@ -1,0 +1,2 @@
+usage: __main__.py smoke [-h] [--control CONTROL] --isolated-local
+__main__.py smoke: error: the following arguments are required: --isolated-local

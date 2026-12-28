@@ -1,0 +1,6051 @@
+{
+  "decision": "NO_TRIAL",
+  "evidence": "INCONCLUSIVE",
+  "gradual": {
+    "clocks": {
+      "placebo": {
+        "counts": {
+          "busy": 0,
+          "high_at_change": 0,
+          "long_count": 0,
+          "spans": 385,
+          "sustained_count": 19
+        },
+        "first_duration": {
+          "mean_s": 0.81,
+          "median_s": 0.81,
+          "n": 1,
+          "p90_s": 0.81
+        },
+        "from_change": {
+          "added": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          },
+          "first": {
+            "mean_s": 94.075,
+            "median_s": 94.075,
+            "n": 1,
+            "p90_s": 94.075
+          },
+          "observable": {
+            "mean_s": 79.04966666666667,
+            "median_s": 83.366,
+            "n": 3,
+            "p90_s": 109.84
+          },
+          "sampled": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          },
+          "sustained": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          },
+          "sustained_clear": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          }
+        },
+        "work": {
+          "attempts": 3445,
+          "nusd": 3786000000,
+          "offers": 3518,
+          "timely": 3332
+        }
+      },
+      "shock": {
+        "counts": {
+          "busy": 0,
+          "high_at_change": 0,
+          "long_count": 0,
+          "spans": 684,
+          "sustained_count": 45
+        },
+        "first_duration": {
+          "mean_s": 0.3933333333333333,
+          "median_s": 0.315,
+          "n": 3,
+          "p90_s": 0.777
+        },
+        "from_change": {
+          "added": {
+            "mean_s": 7.434666666666667,
+            "median_s": 5.43,
+            "n": 3,
+            "p90_s": 11.512
+          },
+          "first": {
+            "mean_s": 38.01833333333334,
+            "median_s": 36.187,
+            "n": 3,
+            "p90_s": 42.744
+          },
+          "observable": {
+            "mean_s": 25.711333333333332,
+            "median_s": 31.274,
+            "n": 3,
+            "p90_s": 33.324
+          },
+          "sampled": {
+            "mean_s": 61.333333333333336,
+            "median_s": 56.0,
+            "n": 3,
+            "p90_s": 79.0
+          },
+          "sustained": {
+            "mean_s": 51.009,
+            "median_s": 55.279,
+            "n": 3,
+            "p90_s": 56.882
+          },
+          "sustained_clear": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          }
+        },
+        "work": {
+          "attempts": 4014,
+          "nusd": 4670000000,
+          "offers": 4170,
+          "timely": 3893
+        }
+      }
+    },
+    "grids": {
+      "15": {
+        "cap": false,
+        "counts": {
+          "current": 0,
+          "dual-2-4-4": 13,
+          "flow-smooth-v2": 10,
+          "persistence-v1": 0,
+          "trend-v1": 10
+        },
+        "flow": false,
+        "opening": {
+          "attributed": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "change_action_ticks": [
+              6,
+              6,
+              6,
+              1
+            ],
+            "change_ticks": [
+              9,
+              6,
+              6,
+              3
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              1,
+              1,
+              0
+            ],
+            "observable_action": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "observable_action_ticks": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "observable_ticks": [
+              4,
+              1,
+              1,
+              0
+            ]
+          },
+          "first": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "change_action_ticks": [
+              6,
+              6,
+              6,
+              1
+            ],
+            "change_ticks": [
+              9,
+              6,
+              6,
+              3
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              1,
+              1,
+              0
+            ],
+            "observable_action": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "observable_action_ticks": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "observable_ticks": [
+              4,
+              1,
+              1,
+              0
+            ]
+          },
+          "sampled": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action_ticks": [
+              11,
+              11,
+              11,
+              5
+            ],
+            "change_ticks": [
+              11,
+              11,
+              11,
+              8
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "observable_action": [
+              3,
+              3,
+              3,
+              1
+            ],
+            "observable_action_ticks": [
+              6,
+              6,
+              6,
+              1
+            ],
+            "observable_ticks": [
+              6,
+              6,
+              6,
+              3
+            ]
+          },
+          "sustained": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action_ticks": [
+              10,
+              8,
+              8,
+              4
+            ],
+            "change_ticks": [
+              10,
+              10,
+              8,
+              5
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              3,
+              3,
+              0
+            ],
+            "observable_action": [
+              3,
+              3,
+              3,
+              0
+            ],
+            "observable_action_ticks": [
+              5,
+              3,
+              3,
+              0
+            ],
+            "observable_ticks": [
+              5,
+              5,
+              3,
+              0
+            ]
+          }
+        },
+        "pooled_false_h": {
+          "current": 0.0,
+          "dual-2-4-4": 14.444444444444445,
+          "flow-smooth-v2": 11.11111111111111,
+          "persistence-v1": 0.0,
+          "trend-v1": 11.11111111111111
+        },
+        "sides": {
+          "placebo": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {
+                  "absent": 1
+                },
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 5,
+              "drain_scheduled": 60,
+              "duty": 0.037037037037037035,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.046296296296296294,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 4,
+              "raw_h": 8.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 0.0,
+                "raw_h": 4.017857142857143
+              }
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 14.925,
+                  "median_s": 14.925,
+                  "n": 1,
+                  "p90_s": 14.925
+                }
+              },
+              "below": 12,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 21,
+              "drain_scheduled": 60,
+              "duty": 0.14814814814814814,
+              "exposure_s": 1620,
+              "false": 4,
+              "false_h": 8.88888888888889,
+              "latched": 0.1574074074074074,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 16,
+              "raw_h": 35.55555555555556,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 4.017857142857143,
+                "raw_h": 24.107142857142858
+              }
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 14.925,
+                  "median_s": 14.925,
+                  "n": 1,
+                  "p90_s": 14.925
+                }
+              },
+              "below": 10,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 19,
+              "drain_scheduled": 60,
+              "duty": 0.12962962962962962,
+              "exposure_s": 1620,
+              "false": 3,
+              "false_h": 6.666666666666667,
+              "latched": 0.12962962962962962,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 14,
+              "raw_h": 31.11111111111111,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 4.017857142857143,
+                "raw_h": 24.107142857142858
+              }
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {
+                  "absent": 1
+                },
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 5,
+              "drain_scheduled": 60,
+              "duty": 0.037037037037037035,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.046296296296296294,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 4,
+              "raw_h": 8.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 0.0,
+                "raw_h": 4.017857142857143
+              }
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 14.925,
+                  "median_s": 14.925,
+                  "n": 1,
+                  "p90_s": 14.925
+                }
+              },
+              "below": 8,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 7,
+              "drain_scheduled": 60,
+              "duty": 0.1111111111111111,
+              "exposure_s": 1620,
+              "false": 4,
+              "false_h": 8.88888888888889,
+              "latched": 0.1388888888888889,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                3
+              ],
+              "positives": 12,
+              "raw_h": 26.666666666666668,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 8.035714285714286,
+                "raw_h": 20.089285714285715
+              }
+            }
+          },
+          "shock": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 23.315,
+                  "median_s": 13.876,
+                  "n": 3,
+                  "p90_s": 42.813
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 23.315,
+                  "median_s": 13.876,
+                  "n": 3,
+                  "p90_s": 42.813
+                },
+                "sources": {},
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 2,
+              "capped": {
+                "mean_s": 55.0,
+                "median_s": 56.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 52.5,
+                "median_s": 52.5,
+                "n": 2,
+                "p90_s": 56.0
+              },
+              "drain_positive": 6,
+              "drain_scheduled": 60,
+              "duty": 0.12962962962962962,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.18518518518518517,
+              "misses": 1,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                5
+              ],
+              "positives": 14,
+              "raw_h": 31.11111111111111,
+              "response_rate": 0.6666666666666666,
+              "scheduled": 108
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 23,
+              "below_response": 2,
+              "breached": 1,
+              "capped": {
+                "mean_s": 41.333333333333336,
+                "median_s": 41.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 41.333333333333336,
+                "median_s": 41.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "drain_positive": 21,
+              "drain_scheduled": 60,
+              "duty": 0.3425925925925926,
+              "exposure_s": 1620,
+              "false": 9,
+              "false_h": 20.0,
+              "latched": 0.37037037037037035,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                4
+              ],
+              "positives": 37,
+              "raw_h": 82.22222222222223,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 20,
+              "below_response": 1,
+              "breached": 2,
+              "capped": {
+                "mean_s": 51.333333333333336,
+                "median_s": 49.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 51.333333333333336,
+                "median_s": 49.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "drain_positive": 19,
+              "drain_scheduled": 60,
+              "duty": 0.3148148148148148,
+              "exposure_s": 1620,
+              "false": 7,
+              "false_h": 15.555555555555555,
+              "latched": 0.3333333333333333,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                3
+              ],
+              "positives": 34,
+              "raw_h": 75.55555555555556,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 23.315,
+                  "median_s": 13.876,
+                  "n": 3,
+                  "p90_s": 42.813
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 23.315,
+                  "median_s": 13.876,
+                  "n": 3,
+                  "p90_s": 42.813
+                },
+                "sources": {},
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 2,
+              "capped": {
+                "mean_s": 55.0,
+                "median_s": 56.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 52.5,
+                "median_s": 52.5,
+                "n": 2,
+                "p90_s": 56.0
+              },
+              "drain_positive": 6,
+              "drain_scheduled": 60,
+              "duty": 0.12962962962962962,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.18518518518518517,
+              "misses": 1,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                5
+              ],
+              "positives": 14,
+              "raw_h": 31.11111111111111,
+              "response_rate": 0.6666666666666666,
+              "scheduled": 108
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 13.315,
+                  "median_s": 13.256,
+                  "n": 3,
+                  "p90_s": 13.876
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 12,
+              "below_response": 3,
+              "breached": 0,
+              "capped": {
+                "mean_s": 36.333333333333336,
+                "median_s": 34.0,
+                "n": 3,
+                "p90_s": 41.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 36.333333333333336,
+                "median_s": 34.0,
+                "n": 3,
+                "p90_s": 41.0
+              },
+              "drain_positive": 8,
+              "drain_scheduled": 60,
+              "duty": 0.24074074074074073,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.3055555555555556,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                5
+              ],
+              "positives": 26,
+              "raw_h": 57.77777777777778,
+              "response_rate": 1.0,
+              "scheduled": 108
+            }
+          }
+        }
+      },
+      "5": {
+        "cap": false,
+        "counts": {
+          "current": 0,
+          "dual-2-4-4": 11,
+          "flow-smooth-v2": 8,
+          "persistence-v1": 0,
+          "trend-v1": 14
+        },
+        "flow": false,
+        "opening": {
+          "attributed": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "change_action_ticks": [
+              20,
+              18,
+              15,
+              3
+            ],
+            "change_ticks": [
+              23,
+              20,
+              17,
+              5
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "observable_action": [
+              2,
+              1,
+              1,
+              0
+            ],
+            "observable_action_ticks": [
+              5,
+              3,
+              2,
+              0
+            ],
+            "observable_ticks": [
+              8,
+              5,
+              3,
+              0
+            ]
+          },
+          "first": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "change_action_ticks": [
+              20,
+              18,
+              15,
+              3
+            ],
+            "change_ticks": [
+              23,
+              20,
+              17,
+              5
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "observable_action": [
+              2,
+              1,
+              1,
+              0
+            ],
+            "observable_action_ticks": [
+              5,
+              3,
+              2,
+              0
+            ],
+            "observable_ticks": [
+              8,
+              5,
+              3,
+              0
+            ]
+          },
+          "sampled": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action_ticks": [
+              35,
+              32,
+              29,
+              17
+            ],
+            "change_ticks": [
+              35,
+              35,
+              32,
+              20
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "observable_action": [
+              3,
+              3,
+              3,
+              2
+            ],
+            "observable_action_ticks": [
+              20,
+              17,
+              14,
+              4
+            ],
+            "observable_ticks": [
+              20,
+              20,
+              17,
+              6
+            ]
+          },
+          "sustained": {
+            "change": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "change_action_ticks": [
+              28,
+              25,
+              22,
+              10
+            ],
+            "change_ticks": [
+              30,
+              28,
+              25,
+              13
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              3,
+              3,
+              0
+            ],
+            "observable_action": [
+              3,
+              3,
+              3,
+              0
+            ],
+            "observable_action_ticks": [
+              13,
+              10,
+              7,
+              0
+            ],
+            "observable_ticks": [
+              15,
+              13,
+              10,
+              0
+            ]
+          }
+        },
+        "pooled_false_h": {
+          "current": 0.0,
+          "dual-2-4-4": 12.222222222222221,
+          "flow-smooth-v2": 8.88888888888889,
+          "persistence-v1": 0.0,
+          "trend-v1": 15.555555555555555
+        },
+        "sides": {
+          "placebo": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 24.925,
+                  "median_s": 24.925,
+                  "n": 1,
+                  "p90_s": 24.925
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 19,
+              "drain_scheduled": 180,
+              "duty": 0.040123456790123455,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.08333333333333333,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 13,
+              "raw_h": 28.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 0.0,
+                "raw_h": 24.107142857142858
+              }
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 230.075,
+                  "median_s": 230.075,
+                  "n": 1,
+                  "p90_s": 230.075
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 4.925,
+                  "median_s": 4.925,
+                  "n": 1,
+                  "p90_s": 4.925
+                }
+              },
+              "below": 36,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 62,
+              "drain_scheduled": 180,
+              "duty": 0.15123456790123457,
+              "exposure_s": 1620,
+              "false": 4,
+              "false_h": 8.88888888888889,
+              "latched": 0.19444444444444445,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                3,
+                0,
+                2
+              ],
+              "positives": 49,
+              "raw_h": 108.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 8.035714285714286,
+                "raw_h": 84.375
+              }
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 9.925,
+                  "median_s": 9.925,
+                  "n": 1,
+                  "p90_s": 9.925
+                }
+              },
+              "below": 27,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 59,
+              "drain_scheduled": 180,
+              "duty": 0.12345679012345678,
+              "exposure_s": 1620,
+              "false": 2,
+              "false_h": 4.444444444444445,
+              "latched": 0.12962962962962962,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 40,
+              "raw_h": 88.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 4.017857142857143,
+                "raw_h": 68.30357142857143
+              }
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 24.925,
+                  "median_s": 24.925,
+                  "n": 1,
+                  "p90_s": 24.925
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 19,
+              "drain_scheduled": 180,
+              "duty": 0.040123456790123455,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.08333333333333333,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 13,
+              "raw_h": 28.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 0.0,
+                "raw_h": 24.107142857142858
+              }
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 4.925,
+                  "median_s": 4.925,
+                  "n": 1,
+                  "p90_s": 4.925
+                }
+              },
+              "below": 22,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 27,
+              "drain_scheduled": 180,
+              "duty": 0.10802469135802469,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.1728395061728395,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                3,
+                0,
+                3
+              ],
+              "positives": 35,
+              "raw_h": 77.77777777777777,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 896,
+                "false_h": 12.053571428571429,
+                "raw_h": 52.232142857142854
+              }
+            }
+          },
+          "shock": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 8.315,
+                  "median_s": 8.876,
+                  "n": 3,
+                  "p90_s": 13.256
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 8.315,
+                  "median_s": 8.876,
+                  "n": 3,
+                  "p90_s": 13.256
+                },
+                "sources": {},
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 46.333333333333336,
+                "median_s": 44.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 46.333333333333336,
+                "median_s": 44.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "drain_positive": 21,
+              "drain_scheduled": 180,
+              "duty": 0.12962962962962962,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.25,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                4
+              ],
+              "positives": 42,
+              "raw_h": 93.33333333333333,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 3,
+                "lead": {
+                  "mean_s": 208.35166666666666,
+                  "median_s": 172.187,
+                  "n": 3,
+                  "p90_s": 291.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.315,
+                  "median_s": 3.256,
+                  "n": 3,
+                  "p90_s": 3.876
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 3,
+                "lead": {
+                  "mean_s": 208.35166666666666,
+                  "median_s": 172.187,
+                  "n": 3,
+                  "p90_s": 291.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.315,
+                  "median_s": 3.256,
+                  "n": 3,
+                  "p90_s": 3.876
+                },
+                "sources": {
+                  "pre": 3,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 68,
+              "below_response": 3,
+              "breached": 0,
+              "capped": {
+                "mean_s": 36.333333333333336,
+                "median_s": 36.0,
+                "n": 3,
+                "p90_s": 39.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 36.333333333333336,
+                "median_s": 36.0,
+                "n": 3,
+                "p90_s": 39.0
+              },
+              "drain_positive": 62,
+              "drain_scheduled": 180,
+              "duty": 0.3395061728395062,
+              "exposure_s": 1620,
+              "false": 7,
+              "false_h": 15.555555555555555,
+              "latched": 0.4012345679012346,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                3,
+                0,
+                4
+              ],
+              "positives": 110,
+              "raw_h": 244.44444444444446,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 291.744,
+                  "median_s": 291.744,
+                  "n": 1,
+                  "p90_s": 291.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 6.648333333333333,
+                  "median_s": 3.876,
+                  "n": 3,
+                  "p90_s": 12.813
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 291.744,
+                  "median_s": 291.744,
+                  "n": 1,
+                  "p90_s": 291.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 6.648333333333333,
+                  "median_s": 3.876,
+                  "n": 3,
+                  "p90_s": 12.813
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 57,
+              "below_response": 3,
+              "breached": 0,
+              "capped": {
+                "mean_s": 44.666666666666664,
+                "median_s": 46.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 44.666666666666664,
+                "median_s": 46.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "drain_positive": 59,
+              "drain_scheduled": 180,
+              "duty": 0.30246913580246915,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.33024691358024694,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                3
+              ],
+              "positives": 98,
+              "raw_h": 217.77777777777777,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 8.315,
+                  "median_s": 8.876,
+                  "n": 3,
+                  "p90_s": 13.256
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 8.315,
+                  "median_s": 8.876,
+                  "n": 3,
+                  "p90_s": 13.256
+                },
+                "sources": {},
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 46.333333333333336,
+                "median_s": 44.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 46.333333333333336,
+                "median_s": 44.0,
+                "n": 3,
+                "p90_s": 56.0
+              },
+              "drain_positive": 21,
+              "drain_scheduled": 180,
+              "duty": 0.12962962962962962,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.25,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                4
+              ],
+              "positives": 42,
+              "raw_h": 93.33333333333333,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.315,
+                  "median_s": 3.256,
+                  "n": 3,
+                  "p90_s": 3.876
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": 0.0,
+                "conditional_all_sources": 0.0,
+                "feasible": 3,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 286.744,
+                  "median_s": 286.744,
+                  "n": 1,
+                  "p90_s": 286.744
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.315,
+                  "median_s": 3.256,
+                  "n": 3,
+                  "p90_s": 3.876
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 0,
+                "warning": "NONE_OBSERVED"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 27,
+              "below_response": 3,
+              "breached": 0,
+              "capped": {
+                "mean_s": 36.333333333333336,
+                "median_s": 34.0,
+                "n": 3,
+                "p90_s": 41.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 36.333333333333336,
+                "median_s": 34.0,
+                "n": 3,
+                "p90_s": 41.0
+              },
+              "drain_positive": 30,
+              "drain_scheduled": 180,
+              "duty": 0.21296296296296297,
+              "exposure_s": 1620,
+              "false": 8,
+              "false_h": 17.77777777777778,
+              "latched": 0.31790123456790126,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                3,
+                0,
+                5
+              ],
+              "positives": 69,
+              "raw_h": 153.33333333333334,
+              "response_rate": 1.0,
+              "scheduled": 324
+            }
+          }
+        }
+      }
+    },
+    "guards": {
+      "alarm": false,
+      "coverage": true,
+      "direct": true,
+      "specific": true,
+      "support": false,
+      "useful": true
+    },
+    "intervals": {
+      "false_h": {
+        "faster_or_lower": 1,
+        "informative": 2,
+        "invalid": 0,
+        "lower": -2.2222222222222223,
+        "point": -2.2222222222222223,
+        "slower_or_higher": 1,
+        "support": false,
+        "upper": -2.2222222222222223,
+        "valid": 2400
+      },
+      "placebo": {
+        "faster_or_lower": 0,
+        "informative": 0,
+        "invalid": 0,
+        "lower": 0.0,
+        "point": 0.0,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": 0.0,
+        "valid": 2400
+      },
+      "shock": {
+        "faster_or_lower": 2,
+        "informative": 2,
+        "invalid": 0,
+        "lower": -5.0,
+        "point": -5.0,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": -5.0,
+        "valid": 2400
+      },
+      "specific": {
+        "faster_or_lower": 2,
+        "informative": 2,
+        "invalid": 0,
+        "lower": -5.0,
+        "point": -5.0,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": -5.0,
+        "valid": 2400
+      }
+    },
+    "n": 3,
+    "profiles": {
+      "burst": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 286.744,
+                "median_s": 286.744,
+                "n": 1,
+                "p90_s": 286.744
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.256,
+                "median_s": 13.256,
+                "n": 1,
+                "p90_s": 13.256
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 286.744,
+                "median_s": 286.744,
+                "n": 1,
+                "p90_s": 286.744
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.256,
+                "median_s": 13.256,
+                "n": 1,
+                "p90_s": 13.256
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 9,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 41.0,
+              "median_s": 41.0,
+              "n": 1,
+              "p90_s": 41.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 41.0,
+              "median_s": 41.0,
+              "n": 1,
+              "p90_s": 41.0
+            },
+            "drain_positive": 0,
+            "drain_scheduled": 20,
+            "duty": 0.4166666666666667,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.4722222222222222,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              1,
+              0,
+              1
+            ],
+            "positives": 15,
+            "raw_h": 100.0,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 291.744,
+                "median_s": 291.744,
+                "n": 1,
+                "p90_s": 291.744
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.256,
+                "median_s": 3.256,
+                "n": 1,
+                "p90_s": 3.256
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 291.744,
+                "median_s": 291.744,
+                "n": 1,
+                "p90_s": 291.744
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.256,
+                "median_s": 3.256,
+                "n": 1,
+                "p90_s": 3.256
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 27,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 36.0,
+              "median_s": 36.0,
+              "n": 1,
+              "p90_s": 36.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 36.0,
+              "median_s": 36.0,
+              "n": 1,
+              "p90_s": 36.0
+            },
+            "drain_positive": 0,
+            "drain_scheduled": 60,
+            "duty": 0.4074074074074074,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.49074074074074076,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              1,
+              0,
+              1
+            ],
+            "positives": 44,
+            "raw_h": 293.3333333333333,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": 0.0,
+        "mean_shock_s": -5.0,
+        "n": 1
+      },
+      "overload": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 12.813,
+                "median_s": 12.813,
+                "n": 1,
+                "p90_s": 12.813
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 12.813,
+                "median_s": 12.813,
+                "n": 1,
+                "p90_s": 12.813
+              },
+              "sources": {},
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 8,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 34.0,
+              "median_s": 34.0,
+              "n": 1,
+              "p90_s": 34.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 34.0,
+              "median_s": 34.0,
+              "n": 1,
+              "p90_s": 34.0
+            },
+            "drain_positive": 20,
+            "drain_scheduled": 20,
+            "duty": 0.3611111111111111,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.3333333333333333,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              1
+            ],
+            "positives": 13,
+            "raw_h": 86.66666666666667,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 172.187,
+                "median_s": 172.187,
+                "n": 1,
+                "p90_s": 172.187
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 2.813,
+                "median_s": 2.813,
+                "n": 1,
+                "p90_s": 2.813
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 172.187,
+                "median_s": 172.187,
+                "n": 1,
+                "p90_s": 172.187
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 2.813,
+                "median_s": 2.813,
+                "n": 1,
+                "p90_s": 2.813
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 25,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 34.0,
+              "median_s": 34.0,
+              "n": 1,
+              "p90_s": 34.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 34.0,
+              "median_s": 34.0,
+              "n": 1,
+              "p90_s": 34.0
+            },
+            "drain_positive": 60,
+            "drain_scheduled": 60,
+            "duty": 0.35185185185185186,
+            "exposure_s": 540,
+            "false": 1,
+            "false_h": 6.666666666666667,
+            "latched": 0.37037037037037035,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              1,
+              0,
+              1
+            ],
+            "positives": 38,
+            "raw_h": 253.33333333333334,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": 0.0,
+        "mean_shock_s": 0.0,
+        "n": 1
+      },
+      "steady": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.876,
+                "median_s": 13.876,
+                "n": 1,
+                "p90_s": 13.876
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.876,
+                "median_s": 13.876,
+                "n": 1,
+                "p90_s": 13.876
+              },
+              "sources": {},
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 6,
+            "below_response": 0,
+            "breached": 1,
+            "capped": {
+              "mean_s": 49.0,
+              "median_s": 49.0,
+              "n": 1,
+              "p90_s": 49.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 49.0,
+              "median_s": 49.0,
+              "n": 1,
+              "p90_s": 49.0
+            },
+            "drain_positive": 1,
+            "drain_scheduled": 20,
+            "duty": 0.25,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.3055555555555556,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              2
+            ],
+            "positives": 9,
+            "raw_h": 60.0,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 161.124,
+                "median_s": 161.124,
+                "n": 1,
+                "p90_s": 161.124
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.876,
+                "median_s": 3.876,
+                "n": 1,
+                "p90_s": 3.876
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": 0.0,
+              "conditional_all_sources": 0.0,
+              "feasible": 1,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 161.124,
+                "median_s": 161.124,
+                "n": 1,
+                "p90_s": 161.124
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.876,
+                "median_s": 3.876,
+                "n": 1,
+                "p90_s": 3.876
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 0,
+              "warning": "NONE_OBSERVED"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 16,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 39.0,
+              "median_s": 39.0,
+              "n": 1,
+              "p90_s": 39.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 39.0,
+              "median_s": 39.0,
+              "n": 1,
+              "p90_s": 39.0
+            },
+            "drain_positive": 2,
+            "drain_scheduled": 60,
+            "duty": 0.25925925925925924,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.3425925925925926,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              1,
+              0,
+              2
+            ],
+            "positives": 28,
+            "raw_h": 186.66666666666666,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": 0.0,
+        "mean_shock_s": -10.0,
+        "n": 1
+      }
+    }
+  },
+  "operational": false,
+  "surprise": {
+    "clocks": {
+      "placebo": {
+        "counts": {
+          "busy": 0,
+          "high_at_change": 0,
+          "long_count": 0,
+          "spans": 474,
+          "sustained_count": 19
+        },
+        "first_duration": {
+          "mean_s": 0.084,
+          "median_s": 0.084,
+          "n": 1,
+          "p90_s": 0.084
+        },
+        "from_change": {
+          "added": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          },
+          "first": {
+            "mean_s": 39.368,
+            "median_s": 39.368,
+            "n": 1,
+            "p90_s": 39.368
+          },
+          "observable": {
+            "mean_s": 98.14866666666667,
+            "median_s": 102.814,
+            "n": 3,
+            "p90_s": 152.558
+          },
+          "sampled": {
+            "mean_s": 62.0,
+            "median_s": 62.0,
+            "n": 1,
+            "p90_s": 62.0
+          },
+          "sustained": {
+            "mean_s": 60.601,
+            "median_s": 60.601,
+            "n": 1,
+            "p90_s": 60.601
+          },
+          "sustained_clear": {
+            "mean_s": null,
+            "median_s": null,
+            "n": 0,
+            "p90_s": null
+          }
+        },
+        "work": {
+          "attempts": 3417,
+          "nusd": 3709000000,
+          "offers": 3496,
+          "timely": 3302
+        }
+      },
+      "shock": {
+        "counts": {
+          "busy": 0,
+          "high_at_change": 0,
+          "long_count": 0,
+          "spans": 761,
+          "sustained_count": 49
+        },
+        "first_duration": {
+          "mean_s": 0.809,
+          "median_s": 0.715,
+          "n": 3,
+          "p90_s": 1.348
+        },
+        "from_change": {
+          "added": {
+            "mean_s": 0.5253333333333333,
+            "median_s": 0.559,
+            "n": 3,
+            "p90_s": 0.775
+          },
+          "first": {
+            "mean_s": 3.801,
+            "median_s": 3.827,
+            "n": 3,
+            "p90_s": 4.278
+          },
+          "observable": {
+            "mean_s": 2.811,
+            "median_s": 2.689,
+            "n": 3,
+            "p90_s": 3.06
+          },
+          "sampled": {
+            "mean_s": 30.333333333333332,
+            "median_s": 32.0,
+            "n": 3,
+            "p90_s": 49.0
+          },
+          "sustained": {
+            "mean_s": 14.455,
+            "median_s": 15.114,
+            "n": 3,
+            "p90_s": 24.424
+          },
+          "sustained_clear": {
+            "mean_s": 3.827,
+            "median_s": 3.827,
+            "n": 1,
+            "p90_s": 3.827
+          }
+        },
+        "work": {
+          "attempts": 4138,
+          "nusd": 4943000000,
+          "offers": 4347,
+          "timely": 4014
+        }
+      }
+    },
+    "grids": {
+      "15": {
+        "cap": false,
+        "counts": {
+          "current": 0,
+          "dual-2-4-4": 10,
+          "flow-smooth-v2": 8,
+          "persistence-v1": 0,
+          "trend-v1": 8
+        },
+        "flow": false,
+        "opening": {
+          "attributed": {
+            "change": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "change_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_ticks": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_ticks": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "first": {
+            "change": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "change_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_ticks": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_ticks": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sampled": {
+            "change": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "change_action": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "change_action_ticks": [
+              5,
+              5,
+              5,
+              1
+            ],
+            "change_ticks": [
+              5,
+              5,
+              5,
+              3
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "observable_action": [
+              2,
+              2,
+              2,
+              1
+            ],
+            "observable_action_ticks": [
+              4,
+              4,
+              4,
+              1
+            ],
+            "observable_ticks": [
+              4,
+              4,
+              4,
+              2
+            ]
+          },
+          "sustained": {
+            "change": [
+              2,
+              2,
+              2,
+              0
+            ],
+            "change_action": [
+              2,
+              2,
+              1,
+              0
+            ],
+            "change_action_ticks": [
+              3,
+              3,
+              1,
+              0
+            ],
+            "change_ticks": [
+              3,
+              3,
+              2,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              2,
+              2,
+              1,
+              0
+            ],
+            "observable_action": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "observable_action_ticks": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "observable_ticks": [
+              2,
+              2,
+              1,
+              0
+            ]
+          }
+        },
+        "pooled_false_h": {
+          "current": 0.0,
+          "dual-2-4-4": 11.11111111111111,
+          "flow-smooth-v2": 8.88888888888889,
+          "persistence-v1": 0.0,
+          "trend-v1": 8.88888888888889
+        },
+        "sides": {
+          "placebo": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 22.632,
+                  "median_s": 22.632,
+                  "n": 1,
+                  "p90_s": 22.632
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 4,
+              "drain_scheduled": 60,
+              "duty": 0.08333333333333333,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.14814814814814814,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 9,
+              "raw_h": 20.0,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 0.0,
+                "raw_h": 12.013348164627363
+              }
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 22.632,
+                  "median_s": 22.632,
+                  "n": 1,
+                  "p90_s": 22.632
+                }
+              },
+              "below": 11,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 24,
+              "drain_scheduled": 60,
+              "duty": 0.18518518518518517,
+              "exposure_s": 1620,
+              "false": 3,
+              "false_h": 6.666666666666667,
+              "latched": 0.19444444444444445,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 20,
+              "raw_h": 44.44444444444444,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 4.004449388209121,
+                "raw_h": 20.022246941045605
+              }
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 22.632,
+                  "median_s": 22.632,
+                  "n": 1,
+                  "p90_s": 22.632
+                }
+              },
+              "below": 11,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 20,
+              "drain_scheduled": 60,
+              "duty": 0.18518518518518517,
+              "exposure_s": 1620,
+              "false": 2,
+              "false_h": 4.444444444444445,
+              "latched": 0.18518518518518517,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 20,
+              "raw_h": 44.44444444444444,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 4.004449388209121,
+                "raw_h": 24.026696329254726
+              }
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 22.632,
+                  "median_s": 22.632,
+                  "n": 1,
+                  "p90_s": 22.632
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 4,
+              "drain_scheduled": 60,
+              "duty": 0.08333333333333333,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.14814814814814814,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 9,
+              "raw_h": 20.0,
+              "response_rate": 0.0,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 0.0,
+                "raw_h": 12.013348164627363
+              }
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 7.632,
+                  "median_s": 7.632,
+                  "n": 1,
+                  "p90_s": 7.632
+                }
+              },
+              "below": 4,
+              "below_response": 1,
+              "breached": 0,
+              "capped": {
+                "mean_s": 55.666666666666664,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 47.0,
+                "median_s": 47.0,
+                "n": 1,
+                "p90_s": 47.0
+              },
+              "drain_positive": 9,
+              "drain_scheduled": 60,
+              "duty": 0.12037037037037036,
+              "exposure_s": 1620,
+              "false": 4,
+              "false_h": 8.88888888888889,
+              "latched": 0.18518518518518517,
+              "misses": 2,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                2
+              ],
+              "positives": 13,
+              "raw_h": 28.88888888888889,
+              "response_rate": 0.3333333333333333,
+              "scheduled": 108,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 4.004449388209121,
+                "raw_h": 16.017797552836484
+              }
+            }
+          },
+          "shock": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 26.532333333333334,
+                  "median_s": 28.702,
+                  "n": 3,
+                  "p90_s": 44.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 26.532333333333334,
+                  "median_s": 28.702,
+                  "n": 3,
+                  "p90_s": 44.722
+                },
+                "sources": {},
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 30.333333333333332,
+                "median_s": 32.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 30.333333333333332,
+                "median_s": 32.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "drain_positive": 4,
+              "drain_scheduled": 60,
+              "duty": 0.14814814814814814,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.2222222222222222,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                5
+              ],
+              "positives": 16,
+              "raw_h": 35.55555555555556,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 21,
+              "below_response": 2,
+              "breached": 1,
+              "capped": {
+                "mean_s": 15.333333333333334,
+                "median_s": 17.0,
+                "n": 3,
+                "p90_s": 19.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 15.333333333333334,
+                "median_s": 17.0,
+                "n": 3,
+                "p90_s": 19.0
+              },
+              "drain_positive": 24,
+              "drain_scheduled": 60,
+              "duty": 0.3425925925925926,
+              "exposure_s": 1620,
+              "false": 7,
+              "false_h": 15.555555555555555,
+              "latched": 0.37037037037037035,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                4
+              ],
+              "positives": 37,
+              "raw_h": 82.22222222222223,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 22,
+              "below_response": 2,
+              "breached": 1,
+              "capped": {
+                "mean_s": 15.333333333333334,
+                "median_s": 17.0,
+                "n": 3,
+                "p90_s": 19.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 15.333333333333334,
+                "median_s": 17.0,
+                "n": 3,
+                "p90_s": 19.0
+              },
+              "drain_positive": 20,
+              "drain_scheduled": 60,
+              "duty": 0.35185185185185186,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.37037037037037035,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                3
+              ],
+              "positives": 38,
+              "raw_h": 84.44444444444444,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 26.532333333333334,
+                  "median_s": 28.702,
+                  "n": 3,
+                  "p90_s": 44.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 26.532333333333334,
+                  "median_s": 28.702,
+                  "n": 3,
+                  "p90_s": 44.722
+                },
+                "sources": {},
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 30.333333333333332,
+                "median_s": 32.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 30.333333333333332,
+                "median_s": 32.0,
+                "n": 3,
+                "p90_s": 49.0
+              },
+              "drain_positive": 4,
+              "drain_scheduled": 60,
+              "duty": 0.14814814814814814,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.2222222222222222,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                5
+              ],
+              "positives": 16,
+              "raw_h": 35.55555555555556,
+              "response_rate": 1.0,
+              "scheduled": 108
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 225.278,
+                  "median_s": 225.278,
+                  "n": 1,
+                  "p90_s": 225.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 11.532333333333334,
+                  "median_s": 13.702,
+                  "n": 3,
+                  "p90_s": 14.722
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 8,
+              "below_response": 2,
+              "breached": 1,
+              "capped": {
+                "mean_s": 10.333333333333334,
+                "median_s": 10.0,
+                "n": 3,
+                "p90_s": 17.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 10.333333333333334,
+                "median_s": 10.0,
+                "n": 3,
+                "p90_s": 17.0
+              },
+              "drain_positive": 9,
+              "drain_scheduled": 60,
+              "duty": 0.2222222222222222,
+              "exposure_s": 1620,
+              "false": 4,
+              "false_h": 8.88888888888889,
+              "latched": 0.2962962962962963,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                5
+              ],
+              "positives": 24,
+              "raw_h": 53.333333333333336,
+              "response_rate": 1.0,
+              "scheduled": 108
+            }
+          }
+        }
+      },
+      "5": {
+        "cap": false,
+        "counts": {
+          "current": 0,
+          "dual-2-4-4": 11,
+          "flow-smooth-v2": 7,
+          "persistence-v1": 0,
+          "trend-v1": 14
+        },
+        "flow": false,
+        "opening": {
+          "attributed": {
+            "change": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "change_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_ticks": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_ticks": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "first": {
+            "change": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "change_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "change_ticks": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_action_ticks": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "observable_ticks": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sampled": {
+            "change": [
+              3,
+              3,
+              2,
+              2
+            ],
+            "change_action": [
+              3,
+              2,
+              2,
+              1
+            ],
+            "change_action_ticks": [
+              16,
+              13,
+              11,
+              3
+            ],
+            "change_ticks": [
+              16,
+              16,
+              13,
+              5
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              3,
+              3,
+              2,
+              1
+            ],
+            "observable_action": [
+              3,
+              2,
+              2,
+              1
+            ],
+            "observable_action_ticks": [
+              15,
+              12,
+              10,
+              3
+            ],
+            "observable_ticks": [
+              15,
+              15,
+              12,
+              4
+            ]
+          },
+          "sustained": {
+            "change": [
+              2,
+              2,
+              2,
+              0
+            ],
+            "change_action": [
+              2,
+              2,
+              1,
+              0
+            ],
+            "change_action_ticks": [
+              6,
+              5,
+              3,
+              0
+            ],
+            "change_ticks": [
+              8,
+              6,
+              4,
+              0
+            ],
+            "lead_s": [
+              1,
+              5,
+              10,
+              30
+            ],
+            "n": 3,
+            "observable": [
+              2,
+              2,
+              2,
+              0
+            ],
+            "observable_action": [
+              2,
+              2,
+              1,
+              0
+            ],
+            "observable_action_ticks": [
+              5,
+              4,
+              2,
+              0
+            ],
+            "observable_ticks": [
+              7,
+              5,
+              3,
+              0
+            ]
+          }
+        },
+        "pooled_false_h": {
+          "current": 0.0,
+          "dual-2-4-4": 12.222222222222221,
+          "flow-smooth-v2": 7.777777777777778,
+          "persistence-v1": 0.0,
+          "trend-v1": 15.555555555555555
+        },
+        "sides": {
+          "placebo": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 17.632,
+                  "median_s": 17.632,
+                  "n": 1,
+                  "p90_s": 17.632
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 1,
+              "capped": {
+                "mean_s": 59.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 57.0,
+                "median_s": 57.0,
+                "n": 1,
+                "p90_s": 57.0
+              },
+              "drain_positive": 22,
+              "drain_scheduled": 180,
+              "duty": 0.06481481481481481,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.15432098765432098,
+              "misses": 2,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                4
+              ],
+              "positives": 21,
+              "raw_h": 46.666666666666664,
+              "response_rate": 0.3333333333333333,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 0.0,
+                "raw_h": 24.026696329254726
+              }
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 17.632,
+                  "median_s": 17.632,
+                  "n": 1,
+                  "p90_s": 17.632
+                }
+              },
+              "below": 41,
+              "below_response": 0,
+              "breached": 1,
+              "capped": {
+                "mean_s": 59.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 57.0,
+                "median_s": 57.0,
+                "n": 1,
+                "p90_s": 57.0
+              },
+              "drain_positive": 69,
+              "drain_scheduled": 180,
+              "duty": 0.19135802469135801,
+              "exposure_s": 1620,
+              "false": 5,
+              "false_h": 11.11111111111111,
+              "latched": 0.22530864197530864,
+              "misses": 2,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                3
+              ],
+              "positives": 62,
+              "raw_h": 137.77777777777777,
+              "response_rate": 0.3333333333333333,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 8.008898776418242,
+                "raw_h": 68.07563959955506
+              }
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 22.632,
+                  "median_s": 22.632,
+                  "n": 1,
+                  "p90_s": 22.632
+                }
+              },
+              "below": 38,
+              "below_response": 0,
+              "breached": 0,
+              "capped": {
+                "mean_s": 60.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "drain_positive": 60,
+              "drain_scheduled": 180,
+              "duty": 0.17901234567901234,
+              "exposure_s": 1620,
+              "false": 2,
+              "false_h": 4.444444444444445,
+              "latched": 0.18518518518518517,
+              "misses": 3,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                1
+              ],
+              "positives": 58,
+              "raw_h": 128.88888888888889,
+              "response_rate": 0.0,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 4.004449388209121,
+                "raw_h": 72.08008898776419
+              }
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 17.632,
+                  "median_s": 17.632,
+                  "n": 1,
+                  "p90_s": 17.632
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 1,
+              "capped": {
+                "mean_s": 59.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 57.0,
+                "median_s": 57.0,
+                "n": 1,
+                "p90_s": 57.0
+              },
+              "drain_positive": 22,
+              "drain_scheduled": 180,
+              "duty": 0.06481481481481481,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.15432098765432098,
+              "misses": 2,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                4
+              ],
+              "positives": 21,
+              "raw_h": 46.666666666666664,
+              "response_rate": 0.3333333333333333,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 0.0,
+                "raw_h": 24.026696329254726
+              }
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 1,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 2.632,
+                  "median_s": 2.632,
+                  "n": 1,
+                  "p90_s": 2.632
+                }
+              },
+              "below": 19,
+              "below_response": 1,
+              "breached": 0,
+              "capped": {
+                "mean_s": 54.0,
+                "median_s": 60.0,
+                "n": 3,
+                "p90_s": 60.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 42.0,
+                "median_s": 42.0,
+                "n": 1,
+                "p90_s": 42.0
+              },
+              "drain_positive": 35,
+              "drain_scheduled": 180,
+              "duty": 0.12345679012345678,
+              "exposure_s": 1620,
+              "false": 8,
+              "false_h": 17.77777777777778,
+              "latched": 0.2222222222222222,
+              "misses": 2,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                6
+              ],
+              "positives": 40,
+              "raw_h": 88.88888888888889,
+              "response_rate": 0.3333333333333333,
+              "scheduled": 324,
+              "unaffected_prefix": {
+                "exposure_s": 899,
+                "false_h": 4.004449388209121,
+                "raw_h": 44.048943270300335
+              }
+            }
+          },
+          "shock": {
+            "current": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                },
+                "sources": {},
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "drain_positive": 22,
+              "drain_scheduled": 180,
+              "duty": 0.15432098765432098,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.25617283950617287,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                7
+              ],
+              "positives": 50,
+              "raw_h": 111.11111111111111,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "dual-2-4-4": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 65,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "drain_positive": 69,
+              "drain_scheduled": 180,
+              "duty": 0.3549382716049383,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.39814814814814814,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                4
+              ],
+              "positives": 115,
+              "raw_h": 255.55555555555554,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "flow-smooth-v2": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 6.532333333333333,
+                  "median_s": 6.173,
+                  "n": 3,
+                  "p90_s": 8.702
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 6.532333333333333,
+                  "median_s": 6.173,
+                  "n": 3,
+                  "p90_s": 8.702
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 64,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 10.333333333333334,
+                "median_s": 10.0,
+                "n": 3,
+                "p90_s": 12.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 10.333333333333334,
+                "median_s": 10.0,
+                "n": 3,
+                "p90_s": 12.0
+              },
+              "drain_positive": 60,
+              "drain_scheduled": 180,
+              "duty": 0.345679012345679,
+              "exposure_s": 1620,
+              "false": 5,
+              "false_h": 11.11111111111111,
+              "latched": 0.37037037037037035,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                3
+              ],
+              "positives": 112,
+              "raw_h": 248.88888888888889,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "persistence-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                },
+                "sources": {},
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 0,
+              "below_response": 0,
+              "breached": 3,
+              "capped": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 7.0,
+                "median_s": 7.0,
+                "n": 3,
+                "p90_s": 9.0
+              },
+              "drain_positive": 22,
+              "drain_scheduled": 180,
+              "duty": 0.15432098765432098,
+              "exposure_s": 1620,
+              "false": 0,
+              "false_h": 0.0,
+              "latched": 0.25617283950617287,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                2,
+                0,
+                7
+              ],
+              "positives": 50,
+              "raw_h": 111.11111111111111,
+              "response_rate": 1.0,
+              "scheduled": 324
+            },
+            "trend-v1": {
+              "active": 0,
+              "active_fraction": 0.0,
+              "all_episodes": {
+                "accurate": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                }
+              },
+              "attributed": {
+                "accurate": 0,
+                "accurate_post": 0,
+                "conditional": null,
+                "conditional_all_sources": null,
+                "feasible": 0,
+                "feasible_accurate_all_sources": 0,
+                "hits": 1,
+                "lead": {
+                  "mean_s": 250.278,
+                  "median_s": 250.278,
+                  "n": 1,
+                  "p90_s": 250.278
+                },
+                "missing_reaction": {},
+                "n": 3,
+                "over_all": 0.0,
+                "rate": 0.0,
+                "reaction": {
+                  "mean_s": 3.199,
+                  "median_s": 3.702,
+                  "n": 3,
+                  "p90_s": 4.722
+                },
+                "sources": {
+                  "pre": 1,
+                  "pre_accurate": 0
+                },
+                "too_fast": 3,
+                "warning": "INFEASIBLE"
+              },
+              "background": {
+                "accurate": 0,
+                "hits": 0,
+                "lead": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                },
+                "missing_reaction": {},
+                "n": 0,
+                "rate": null,
+                "reaction": {
+                  "mean_s": null,
+                  "median_s": null,
+                  "n": 0,
+                  "p90_s": null
+                }
+              },
+              "below": 18,
+              "below_response": 1,
+              "breached": 2,
+              "capped": {
+                "mean_s": 5.333333333333333,
+                "median_s": 5.0,
+                "n": 3,
+                "p90_s": 7.0
+              },
+              "coverage": 1.0,
+              "detected": {
+                "mean_s": 5.333333333333333,
+                "median_s": 5.0,
+                "n": 3,
+                "p90_s": 7.0
+              },
+              "drain_positive": 35,
+              "drain_scheduled": 180,
+              "duty": 0.20987654320987653,
+              "exposure_s": 1620,
+              "false": 6,
+              "false_h": 13.333333333333334,
+              "latched": 0.30246913580246915,
+              "misses": 0,
+              "n": 3,
+              "new_pre_at_post": [
+                1,
+                0,
+                8
+              ],
+              "positives": 68,
+              "raw_h": 151.11111111111111,
+              "response_rate": 1.0,
+              "scheduled": 324
+            }
+          }
+        }
+      }
+    },
+    "guards": {
+      "alarm": false,
+      "coverage": true,
+      "direct": false,
+      "specific": true,
+      "support": false,
+      "useful": true
+    },
+    "intervals": {
+      "false_h": {
+        "faster_or_lower": 1,
+        "informative": 2,
+        "invalid": 0,
+        "lower": 1.1111111111111112,
+        "point": 1.1111111111111112,
+        "slower_or_higher": 1,
+        "support": false,
+        "upper": 1.1111111111111112,
+        "valid": 2400
+      },
+      "placebo": {
+        "faster_or_lower": 1,
+        "informative": 1,
+        "invalid": 0,
+        "lower": -1.0,
+        "point": -1.0,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": -1.0,
+        "valid": 2400
+      },
+      "shock": {
+        "faster_or_lower": 3,
+        "informative": 3,
+        "invalid": 0,
+        "lower": -8.333333333333334,
+        "point": -8.333333333333334,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": -8.333333333333334,
+        "valid": 2400
+      },
+      "specific": {
+        "faster_or_lower": 3,
+        "informative": 3,
+        "invalid": 0,
+        "lower": -7.333333333333333,
+        "point": -7.333333333333333,
+        "slower_or_higher": 0,
+        "support": false,
+        "upper": -7.333333333333333,
+        "valid": 2400
+      }
+    },
+    "n": 3,
+    "profiles": {
+      "burst": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 225.278,
+                "median_s": 225.278,
+                "n": 1,
+                "p90_s": 225.278
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 14.722,
+                "median_s": 14.722,
+                "n": 1,
+                "p90_s": 14.722
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 225.278,
+                "median_s": 225.278,
+                "n": 1,
+                "p90_s": 225.278
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 14.722,
+                "median_s": 14.722,
+                "n": 1,
+                "p90_s": 14.722
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 6,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 19.0,
+              "median_s": 19.0,
+              "n": 1,
+              "p90_s": 19.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 19.0,
+              "median_s": 19.0,
+              "n": 1,
+              "p90_s": 19.0
+            },
+            "drain_positive": 3,
+            "drain_scheduled": 20,
+            "duty": 0.3055555555555556,
+            "exposure_s": 540,
+            "false": 2,
+            "false_h": 13.333333333333334,
+            "latched": 0.3611111111111111,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              1,
+              0,
+              1
+            ],
+            "positives": 11,
+            "raw_h": 73.33333333333333,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 250.278,
+                "median_s": 250.278,
+                "n": 1,
+                "p90_s": 250.278
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 4.722,
+                "median_s": 4.722,
+                "n": 1,
+                "p90_s": 4.722
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 1,
+              "lead": {
+                "mean_s": 250.278,
+                "median_s": 250.278,
+                "n": 1,
+                "p90_s": 250.278
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 4.722,
+                "median_s": 4.722,
+                "n": 1,
+                "p90_s": 4.722
+              },
+              "sources": {
+                "pre": 1,
+                "pre_accurate": 0
+              },
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 23,
+            "below_response": 0,
+            "breached": 1,
+            "capped": {
+              "mean_s": 9.0,
+              "median_s": 9.0,
+              "n": 1,
+              "p90_s": 9.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 9.0,
+              "median_s": 9.0,
+              "n": 1,
+              "p90_s": 9.0
+            },
+            "drain_positive": 8,
+            "drain_scheduled": 60,
+            "duty": 0.3425925925925926,
+            "exposure_s": 540,
+            "false": 2,
+            "false_h": 13.333333333333334,
+            "latched": 0.42592592592592593,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              2,
+              0,
+              1
+            ],
+            "positives": 37,
+            "raw_h": 246.66666666666666,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": 0.0,
+        "mean_shock_s": -10.0,
+        "n": 1
+      },
+      "overload": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.702,
+                "median_s": 13.702,
+                "n": 1,
+                "p90_s": 13.702
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 13.702,
+                "median_s": 13.702,
+                "n": 1,
+                "p90_s": 13.702
+              },
+              "sources": {},
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 11,
+            "below_response": 1,
+            "breached": 0,
+            "capped": {
+              "mean_s": 17.0,
+              "median_s": 17.0,
+              "n": 1,
+              "p90_s": 17.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 17.0,
+              "median_s": 17.0,
+              "n": 1,
+              "p90_s": 17.0
+            },
+            "drain_positive": 20,
+            "drain_scheduled": 20,
+            "duty": 0.4722222222222222,
+            "exposure_s": 540,
+            "false": 3,
+            "false_h": 20.0,
+            "latched": 0.4444444444444444,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              1
+            ],
+            "positives": 17,
+            "raw_h": 113.33333333333333,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.702,
+                "median_s": 3.702,
+                "n": 1,
+                "p90_s": 3.702
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 3.702,
+                "median_s": 3.702,
+                "n": 1,
+                "p90_s": 3.702
+              },
+              "sources": {},
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 30,
+            "below_response": 0,
+            "breached": 1,
+            "capped": {
+              "mean_s": 7.0,
+              "median_s": 7.0,
+              "n": 1,
+              "p90_s": 7.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 7.0,
+              "median_s": 7.0,
+              "n": 1,
+              "p90_s": 7.0
+            },
+            "drain_positive": 60,
+            "drain_scheduled": 60,
+            "duty": 0.4722222222222222,
+            "exposure_s": 540,
+            "false": 2,
+            "false_h": 13.333333333333334,
+            "latched": 0.46296296296296297,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              1
+            ],
+            "positives": 51,
+            "raw_h": 340.0,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": -3.0,
+        "mean_shock_s": -10.0,
+        "n": 1
+      },
+      "steady": {
+        "by_grid": {
+          "15": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 6.173,
+                "median_s": 6.173,
+                "n": 1,
+                "p90_s": 6.173
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 6.173,
+                "median_s": 6.173,
+                "n": 1,
+                "p90_s": 6.173
+              },
+              "sources": {},
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 4,
+            "below_response": 0,
+            "breached": 1,
+            "capped": {
+              "mean_s": 10.0,
+              "median_s": 10.0,
+              "n": 1,
+              "p90_s": 10.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 10.0,
+              "median_s": 10.0,
+              "n": 1,
+              "p90_s": 10.0
+            },
+            "drain_positive": 1,
+            "drain_scheduled": 20,
+            "duty": 0.25,
+            "exposure_s": 540,
+            "false": 2,
+            "false_h": 13.333333333333334,
+            "latched": 0.3055555555555556,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              2
+            ],
+            "positives": 9,
+            "raw_h": 60.0,
+            "response_rate": 1.0,
+            "scheduled": 36
+          },
+          "5": {
+            "active": 0,
+            "active_fraction": 0.0,
+            "all_episodes": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 1.173,
+                "median_s": 1.173,
+                "n": 1,
+                "p90_s": 1.173
+              }
+            },
+            "attributed": {
+              "accurate": 0,
+              "accurate_post": 0,
+              "conditional": null,
+              "conditional_all_sources": null,
+              "feasible": 0,
+              "feasible_accurate_all_sources": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 1,
+              "over_all": 0.0,
+              "rate": 0.0,
+              "reaction": {
+                "mean_s": 1.173,
+                "median_s": 1.173,
+                "n": 1,
+                "p90_s": 1.173
+              },
+              "sources": {},
+              "too_fast": 1,
+              "warning": "INFEASIBLE"
+            },
+            "background": {
+              "accurate": 0,
+              "hits": 0,
+              "lead": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              },
+              "missing_reaction": {},
+              "n": 0,
+              "rate": null,
+              "reaction": {
+                "mean_s": null,
+                "median_s": null,
+                "n": 0,
+                "p90_s": null
+              }
+            },
+            "below": 12,
+            "below_response": 0,
+            "breached": 1,
+            "capped": {
+              "mean_s": 5.0,
+              "median_s": 5.0,
+              "n": 1,
+              "p90_s": 5.0
+            },
+            "coverage": 1.0,
+            "detected": {
+              "mean_s": 5.0,
+              "median_s": 5.0,
+              "n": 1,
+              "p90_s": 5.0
+            },
+            "drain_positive": 1,
+            "drain_scheduled": 60,
+            "duty": 0.25,
+            "exposure_s": 540,
+            "false": 2,
+            "false_h": 13.333333333333334,
+            "latched": 0.3055555555555556,
+            "misses": 0,
+            "n": 1,
+            "new_pre_at_post": [
+              0,
+              0,
+              2
+            ],
+            "positives": 27,
+            "raw_h": 180.0,
+            "response_rate": 1.0,
+            "scheduled": 108
+          }
+        },
+        "mean_placebo_s": 0.0,
+        "mean_shock_s": -5.0,
+        "n": 1
+      }
+    }
+  }
+}

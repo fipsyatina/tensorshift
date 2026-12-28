@@ -1,0 +1,97 @@
+{
+  "burden": {
+    "gradual": {
+      "alarm": false,
+      "candidate15": 237,
+      "candidate5": 228,
+      "exposure_s": 77760,
+      "flow5": 147
+    },
+    "surprise": {
+      "alarm": false,
+      "candidate15": 204,
+      "candidate5": 206,
+      "exposure_s": 77760,
+      "flow5": 130
+    }
+  },
+  "decision": "NO_TRIAL",
+  "evidence": "NOT_SUPPORTED",
+  "families": 144,
+  "intervals": {
+    "gradual": {
+      "false_h": {
+        "informative": 49,
+        "lower": -1.4351851851851851,
+        "point": -0.4166666666666667,
+        "support": true,
+        "upper": 0.6944444444444444
+      },
+      "placebo": {
+        "informative": 9,
+        "lower": -6.180555555555555,
+        "point": -3.1805555555555554,
+        "support": false,
+        "upper": -0.7916666666666666
+      },
+      "shock": {
+        "informative": 46,
+        "lower": -10.125,
+        "point": -7.152777777777778,
+        "support": true,
+        "upper": -4.736111111111111
+      },
+      "specific": {
+        "informative": 48,
+        "lower": -6.333333333333333,
+        "point": -3.9722222222222223,
+        "support": true,
+        "upper": -1.5277777777777777
+      }
+    },
+    "surprise": {
+      "false_h": {
+        "informative": 36,
+        "lower": -0.8796296296296297,
+        "point": 0.09259259259259259,
+        "support": true,
+        "upper": 1.0648148148148149
+      },
+      "placebo": {
+        "informative": 8,
+        "lower": -3.3055555555555554,
+        "point": -0.7638888888888888,
+        "support": false,
+        "upper": 1.9444444444444444
+      },
+      "shock": {
+        "informative": 44,
+        "lower": -6.236111111111111,
+        "point": -4.0,
+        "support": true,
+        "upper": -1.3472222222222223
+      },
+      "specific": {
+        "informative": 47,
+        "lower": -5.597222222222222,
+        "point": -3.236111111111111,
+        "support": true,
+        "upper": -0.75
+      }
+    }
+  },
+  "scope": "Raw timestamps are inputs. Independent draw replay, Reactive FIFO, charges, event spans, telemetry, forecasts, responses, matches, clusters and paired resampling.",
+  "totals": {
+    "attempts": 356080,
+    "attributed": 134,
+    "eligible_onsets": 321,
+    "jobs": 367462,
+    "nusd": 402042000000,
+    "paired_prefix_issues": 11835,
+    "projections": 325440,
+    "spans": 52013,
+    "sustained_15s": 0,
+    "sustained_1s": 2752,
+    "telemetry_samples": 69120
+  }
+}

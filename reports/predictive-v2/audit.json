@@ -1,0 +1,112 @@
+{
+  "by_arm": {
+    "api_only": {
+      "attempts": 37822,
+      "diversions": 0,
+      "known_nusd": 151288000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 37255
+    },
+    "disabled": {
+      "attempts": 45838,
+      "diversions": 61,
+      "known_nusd": 51474000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 44320
+    },
+    "local": {
+      "attempts": 40204,
+      "diversions": 0,
+      "known_nusd": 40204000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 38790
+    },
+    "new_original": {
+      "attempts": 47090,
+      "diversions": 17983,
+      "forecast_joins": 2016,
+      "intervened": 1215,
+      "known_nusd": 65710000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 45691
+    },
+    "reactive": {
+      "attempts": 45821,
+      "diversions": 0,
+      "known_nusd": 51438000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 44303
+    },
+    "shadow": {
+      "attempts": 45821,
+      "diversions": 0,
+      "forecast_joins": 6048,
+      "intervened": 0,
+      "known_nusd": 51438000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 44303
+    },
+    "trend_selective": {
+      "attempts": 46050,
+      "diversions": 1047,
+      "forecast_joins": 2016,
+      "intervened": 1150,
+      "known_nusd": 51904000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 44527
+    },
+    "v1": {
+      "attempts": 46934,
+      "diversions": 14041,
+      "forecast_joins": 2016,
+      "intervened": 1586,
+      "known_nusd": 62245000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 45517
+    },
+    "v2": {
+      "attempts": 46135,
+      "diversions": 1502,
+      "forecast_joins": 2016,
+      "intervened": 1153,
+      "known_nusd": 52075000000,
+      "private": 9420,
+      "runs": 36,
+      "submitted": 47242,
+      "timely": 44615
+    }
+  },
+  "calibration_shadow_only": 0,
+  "independent": {
+    "attempts": 355894,
+    "diversions": 34634,
+    "forecast_joins": 8064,
+    "intervened": 5104,
+    "known_nusd": 526338000000,
+    "private": 75360,
+    "runs": 288,
+    "submitted": 377936,
+    "timely": 345018
+  },
+  "phase": "final",
+  "scope": "Synthetic logs. Verdict flags reconciled to cohorts. No hidden answers or physical bills audited.",
+  "shadow_reactive_matches": 36,
+  "source_sha256": "64b693ec4a27b3d50202054ed7dc38010dcb55700bd3cc793495f2111b42ef2c",
+  "status": "reconciled"
+}

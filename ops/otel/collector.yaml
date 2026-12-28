@@ -1,0 +1,21 @@
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: ${env:TS_OTLP_LISTEN:-127.0.0.1:4318}
+exporters:
+  debug:
+    verbosity: basic
+service:
+  telemetry:
+    metrics:
+      readers:
+        - pull:
+            exporter:
+              prometheus:
+                host: 127.0.0.1
+                port: ${env:TS_COLLECTOR_METRICS_PORT:-8888}
+  pipelines:
+    traces:
+      receivers: [otlp]
+      exporters: [debug]

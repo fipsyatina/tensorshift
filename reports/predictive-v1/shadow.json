@@ -1,0 +1,483 @@
+{
+  "evidence": "Separate synthetic MacBook example. Prices, calibration and 78% utilization are fixtures.",
+  "mode": "Offline decision replay. Served is the unchanged reactive simulation.",
+  "inputs": {
+    "targets": [
+      {
+        "target_id": "mac",
+        "kind": "apple_silicon",
+        "placement": "host",
+        "model_revision": "fixture-v1",
+        "quote_nusd": 3000000,
+        "runtime": "emulator",
+        "precision": "unknown",
+        "context": 2048,
+        "profile_version": "hardware-v1",
+        "price_version": "sim-v1",
+        "max_active": 1,
+        "queue_limit": 16,
+        "requirements": [
+          [
+            "unified",
+            1073741824
+          ]
+        ],
+        "allowlisted": false,
+        "ready": true,
+        "quality": 0.95,
+        "energy_bound_j": 35,
+        "energy_scope": "host",
+        "load_state": "unknown",
+        "backend_revision": null,
+        "tasks": [
+          "extract_order"
+        ]
+      },
+      {
+        "target_id": "gpu",
+        "kind": "nvidia",
+        "placement": "remote",
+        "model_revision": "fixture-v1",
+        "quote_nusd": 6000000,
+        "runtime": "emulator",
+        "precision": "unknown",
+        "context": 2048,
+        "profile_version": "hardware-v1",
+        "price_version": "sim-v1",
+        "max_active": 1,
+        "queue_limit": 16,
+        "requirements": [
+          [
+            "gpu-vram",
+            1073741824
+          ]
+        ],
+        "allowlisted": true,
+        "ready": true,
+        "quality": 0.95,
+        "energy_bound_j": 25,
+        "energy_scope": "gpu",
+        "load_state": "unknown",
+        "backend_revision": null,
+        "tasks": [
+          "extract_order"
+        ]
+      },
+      {
+        "target_id": "api",
+        "kind": "api",
+        "placement": "provider",
+        "model_revision": "opaque-v1",
+        "quote_nusd": 10000000,
+        "runtime": "emulator",
+        "precision": "unknown",
+        "context": 2048,
+        "profile_version": "hardware-v1",
+        "price_version": "sim-v1",
+        "max_active": 1,
+        "queue_limit": 16,
+        "requirements": [],
+        "allowlisted": true,
+        "ready": true,
+        "quality": 0.95,
+        "energy_bound_j": null,
+        "energy_scope": null,
+        "load_state": "unknown",
+        "backend_revision": null,
+        "tasks": [
+          "extract_order"
+        ]
+      }
+    ],
+    "readings": {
+      "mac": {
+        "target_id": "mac",
+        "observed_at": 1767268800,
+        "available_at": 1767268800,
+        "queue": 5,
+        "active": 1,
+        "wait_ms": 2250,
+        "service_ms": 450,
+        "memory": [
+          [
+            "unified",
+            3221225472
+          ]
+        ],
+        "utilization": [
+          [
+            "accelerator",
+            0.78
+          ]
+        ],
+        "rate_per_s": null,
+        "oldest_wait_ms": null,
+        "source": "simulated",
+        "profile_version": "hardware-v1",
+        "cadence_s": 1,
+        "reflected": []
+      },
+      "gpu": {
+        "target_id": "gpu",
+        "observed_at": 1767268800,
+        "available_at": 1767268800,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0,
+        "service_ms": 200,
+        "memory": [
+          [
+            "gpu-vram",
+            8589934592
+          ]
+        ],
+        "utilization": [],
+        "rate_per_s": null,
+        "oldest_wait_ms": null,
+        "source": "simulated",
+        "profile_version": "hardware-v1",
+        "cadence_s": 1,
+        "reflected": []
+      },
+      "api": {
+        "target_id": "api",
+        "observed_at": 1767268800,
+        "available_at": 1767268800,
+        "queue": 0,
+        "active": 0,
+        "wait_ms": 0,
+        "service_ms": 100,
+        "memory": [],
+        "utilization": [],
+        "rate_per_s": null,
+        "oldest_wait_ms": null,
+        "source": "simulated",
+        "profile_version": "hardware-v1",
+        "cadence_s": 1,
+        "reflected": []
+      }
+    },
+    "issued": {
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "issued_at": 1767268800,
+      "horizon_end": 1767269100,
+      "valid_until": 1767268830,
+      "context": {
+        "target": "mac",
+        "pool": "unified",
+        "profile": "hardware-v1",
+        "price": "sim-v1",
+        "policy": "reactive",
+        "allocation": "unchanged",
+        "queue_limit": 8,
+        "floor_bytes": 2147483648,
+        "deadline_ms": 10000,
+        "cadence_s": 15
+      },
+      "features": [
+        {
+          "observed_at": 1767268770,
+          "available_at": 1767268770,
+          "queue": 1,
+          "headroom_bytes": 4294967296,
+          "arrivals": 8,
+          "completions": 6,
+          "spend_nusd": 24000000,
+          "service_ms": 450,
+          "context": {
+            "target": "mac",
+            "pool": "unified",
+            "profile": "hardware-v1",
+            "price": "sim-v1",
+            "policy": "reactive",
+            "allocation": "unchanged",
+            "queue_limit": 8,
+            "floor_bytes": 2147483648,
+            "deadline_ms": 10000,
+            "cadence_s": 15
+          },
+          "deadline_misses": 0
+        },
+        {
+          "observed_at": 1767268785,
+          "available_at": 1767268785,
+          "queue": 3,
+          "headroom_bytes": 3758096384,
+          "arrivals": 8,
+          "completions": 6,
+          "spend_nusd": 24000000,
+          "service_ms": 450,
+          "context": {
+            "target": "mac",
+            "pool": "unified",
+            "profile": "hardware-v1",
+            "price": "sim-v1",
+            "policy": "reactive",
+            "allocation": "unchanged",
+            "queue_limit": 8,
+            "floor_bytes": 2147483648,
+            "deadline_ms": 10000,
+            "cadence_s": 15
+          },
+          "deadline_misses": 0
+        },
+        {
+          "observed_at": 1767268800,
+          "available_at": 1767268800,
+          "queue": 5,
+          "headroom_bytes": 3221225472,
+          "arrivals": 8,
+          "completions": 6,
+          "spend_nusd": 24000000,
+          "service_ms": 450,
+          "context": {
+            "target": "mac",
+            "pool": "unified",
+            "profile": "hardware-v1",
+            "price": "sim-v1",
+            "policy": "reactive",
+            "allocation": "unchanged",
+            "queue_limit": 8,
+            "floor_bytes": 2147483648,
+            "deadline_ms": 10000,
+            "cadence_s": 15
+          },
+          "deadline_misses": 0
+        }
+      ],
+      "estimator": "trend-v1",
+      "reason": null,
+      "peak_queue": 13,
+      "min_headroom_bytes": 1073741824,
+      "spend_nusd": 480000000,
+      "latency_ms": 6300,
+      "queue_breach_s": 30,
+      "memory_breach_s": 45
+    },
+    "calibration": [
+      [
+        "api",
+        1000,
+        970
+      ],
+      [
+        "gpu",
+        1000,
+        970
+      ],
+      [
+        "mac",
+        1000,
+        970
+      ]
+    ]
+  },
+  "decisions": {
+    "served": {
+      "policy": "reactive",
+      "privacy": "allowed",
+      "now": 1767268800,
+      "budget_nusd": 20000000,
+      "energy_cap_j": null,
+      "forecast_fresh": true,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": "mac",
+      "since": null,
+      "reason": "reactive",
+      "excluded": [],
+      "ranked": [
+        "mac",
+        "gpu",
+        "api"
+      ],
+      "energy_comparable": false
+    },
+    "shadow": {
+      "policy": "predictive",
+      "privacy": "allowed",
+      "now": 1767268800,
+      "budget_nusd": 20000000,
+      "energy_cap_j": null,
+      "forecast_fresh": true,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": "gpu",
+      "since": 1767268800,
+      "reason": "forecast_pressure",
+      "excluded": [
+        [
+          "mac",
+          "forecast_pressure"
+        ]
+      ],
+      "ranked": [
+        "gpu",
+        "api"
+      ],
+      "energy_comparable": false
+    },
+    "private": {
+      "policy": "predictive",
+      "privacy": "local_only",
+      "now": 1767268800,
+      "budget_nusd": 20000000,
+      "energy_cap_j": null,
+      "forecast_fresh": true,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": "mac",
+      "since": 1767268800,
+      "reason": "reactive",
+      "excluded": [
+        [
+          "api",
+          "privacy"
+        ],
+        [
+          "gpu",
+          "privacy"
+        ]
+      ],
+      "ranked": [
+        "mac"
+      ],
+      "energy_comparable": false
+    },
+    "stale": {
+      "policy": "predictive",
+      "privacy": "allowed",
+      "now": 1767268831,
+      "budget_nusd": 20000000,
+      "energy_cap_j": null,
+      "forecast_fresh": false,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": "mac",
+      "since": null,
+      "reason": "reactive",
+      "excluded": [],
+      "ranked": [
+        "mac",
+        "gpu",
+        "api"
+      ],
+      "energy_comparable": false
+    },
+    "energy_cap": {
+      "policy": "predictive",
+      "privacy": "allowed",
+      "now": 1767268800,
+      "budget_nusd": 20000000,
+      "energy_cap_j": 30.0,
+      "forecast_fresh": true,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": "gpu",
+      "since": 1767268800,
+      "reason": "reactive",
+      "excluded": [
+        [
+          "api",
+          "energy_unknown"
+        ],
+        [
+          "mac",
+          "energy"
+        ]
+      ],
+      "ranked": [
+        "gpu"
+      ],
+      "energy_comparable": false
+    },
+    "no_fit": {
+      "policy": "predictive",
+      "privacy": "allowed",
+      "now": 1767268800,
+      "budget_nusd": 1,
+      "energy_cap_j": null,
+      "forecast_fresh": true,
+      "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+      "target_id": null,
+      "since": 1767268800,
+      "reason": "no_route",
+      "excluded": [
+        [
+          "api",
+          "budget"
+        ],
+        [
+          "gpu",
+          "budget"
+        ],
+        [
+          "mac",
+          "budget"
+        ]
+      ],
+      "ranked": [],
+      "energy_comparable": false
+    }
+  },
+  "replay_matches": true,
+  "shadow_calls": 0,
+  "shadow_reservations": 0,
+  "external_sends": 0,
+  "later_unchanged_control": {
+    "forecast_id": "10ea8038-ef2d-5482-b311-e21791644c77",
+    "target": "mac",
+    "version": 1,
+    "status": "mature",
+    "estimator": "trend-v1",
+    "issued_at": 1767268800,
+    "horizon_end": 1767269100,
+    "as_of": 1767269100,
+    "abstention": null,
+    "observed": {
+      "queue": 11,
+      "memory": 1610612736,
+      "spend": 480000000,
+      "latency": 5400
+    },
+    "predicted": {
+      "queue": 13,
+      "memory": 1073741824,
+      "spend": 480000000,
+      "latency": 6300
+    },
+    "eligible": {
+      "queue": true,
+      "memory": true,
+      "spend": true,
+      "latency": true
+    },
+    "intervened": [],
+    "coverage": {
+      "queue": 1.0,
+      "memory": 1.0,
+      "spend": 1.0,
+      "latency": 1.0
+    },
+    "missing": [],
+    "pending_receipt": false,
+    "signed_errors": {
+      "queue": 2,
+      "memory": -536870912,
+      "spend": 0,
+      "latency": 900
+    },
+    "errors": {
+      "queue": 2,
+      "memory": 536870912,
+      "spend": 0,
+      "latency": 900
+    },
+    "predicted_breach_s": {
+      "queue": 30,
+      "memory": 45
+    },
+    "breach_s": {
+      "queue": 30,
+      "memory": 45
+    },
+    "deadline_misses": 0,
+    "deadline_ms": 10000
+  },
+  "unobserved_alternatives": "unknown"
+}

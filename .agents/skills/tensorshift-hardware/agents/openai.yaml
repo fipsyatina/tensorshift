@@ -1,0 +1,4 @@
+interface:
+  display_name: "TensorShift · Hardware and Energy"
+  short_description: "Verify device placement, capacity and energy accounting"
+  default_prompt: "Use $tensorshift-hardware to check locality and reconcile joules per timely verified result across hardware profiles."

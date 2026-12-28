@@ -1,0 +1,534 @@
+{
+  "collection_nusd": {
+    "calibration": 2600000000,
+    "test": 3959000000,
+    "validation": 1980000000
+  },
+  "comparison": {
+    "active": "fixed/mock-b",
+    "failed_gates": [
+      "quality_lower_bound",
+      "cost_upper_bound"
+    ],
+    "gates": {
+      "adaptive": {
+        "defined": true,
+        "integrity": true,
+        "latency": true,
+        "quality": true
+      },
+      "cheapest": {
+        "defined": true,
+        "integrity": true,
+        "latency": true,
+        "quality": true
+      },
+      "fixed": {
+        "defined": true,
+        "integrity": true,
+        "latency": true,
+        "quality": true
+      }
+    },
+    "paired_differences": {
+      "nusd_minus_cheaper_eligible": {
+        "ci95": [
+          3193499.62207105,
+          3654943.214528707
+        ],
+        "estimate": 3436515.143421826,
+        "undefined": 0
+      },
+      "nusd_minus_cheapest": {
+        "ci95": [
+          3193499.62207105,
+          3654943.214528707
+        ],
+        "estimate": 3436515.143421826,
+        "undefined": 0
+      },
+      "nusd_minus_fixed": {
+        "ci95": [
+          -3533662.949715969,
+          -3214247.7405635295
+        ],
+        "estimate": -3393887.3268770166,
+        "undefined": 0
+      },
+      "success_minus_fixed": {
+        "ci95": [
+          -0.04,
+          -0.005
+        ],
+        "estimate": -0.02,
+        "undefined": 0
+      }
+    },
+    "qualifying_baselines": [
+      "fixed",
+      "cheapest"
+    ],
+    "recommendation": "retain_fixed",
+    "replicates": 2000,
+    "seed": 13217
+  },
+  "remaining_nusd": 91461000000,
+  "results": {
+    "calibration": {
+      "mock-a": {
+        "all": {
+          "attempts": 200,
+          "cost_per_verified_nusd": 3157894.736842105,
+          "coverage": 1.0,
+          "failed_jobs": 10,
+          "fallbacks": 0,
+          "known_nusd": 600000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 5,
+          "semantic_failures": 5,
+          "submitted": 200,
+          "success_p95_ms": 77,
+          "success_rate": 0.95,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 190
+        },
+        "multi": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 3191489.361702128,
+          "coverage": 1.0,
+          "failed_jobs": 6,
+          "fallbacks": 0,
+          "known_nusd": 300000000,
+          "p95_ms": 75,
+          "rejections": 0,
+          "schema_failures": 3,
+          "semantic_failures": 3,
+          "submitted": 100,
+          "success_p95_ms": 76,
+          "success_rate": 0.94,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 94
+        },
+        "single": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 3125000.0,
+          "coverage": 1.0,
+          "failed_jobs": 4,
+          "fallbacks": 0,
+          "known_nusd": 300000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 2,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 79,
+          "success_rate": 0.96,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 96
+        }
+      },
+      "mock-b": {
+        "all": {
+          "attempts": 200,
+          "cost_per_verified_nusd": 10101010.1010101,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 0,
+          "known_nusd": 2000000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 2,
+          "semantic_failures": 0,
+          "submitted": 200,
+          "success_p95_ms": 77,
+          "success_rate": 0.99,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 198
+        },
+        "multi": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 10101010.1010101,
+          "coverage": 1.0,
+          "failed_jobs": 1,
+          "fallbacks": 0,
+          "known_nusd": 1000000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 0,
+          "submitted": 100,
+          "success_p95_ms": 77,
+          "success_rate": 0.99,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 99
+        },
+        "single": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 10101010.1010101,
+          "coverage": 1.0,
+          "failed_jobs": 1,
+          "fallbacks": 0,
+          "known_nusd": 1000000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 0,
+          "submitted": 100,
+          "success_p95_ms": 77,
+          "success_rate": 0.99,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 99
+        }
+      }
+    },
+    "test": {
+      "adaptive": {
+        "all": {
+          "attempts": 201,
+          "cost_per_verified_nusd": 6752577.319587629,
+          "coverage": 1.0,
+          "failed_jobs": 6,
+          "fallbacks": 1,
+          "known_nusd": 1310000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 3,
+          "semantic_failures": 4,
+          "submitted": 200,
+          "success_p95_ms": 78,
+          "success_rate": 0.97,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 194
+        },
+        "multi": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 10416666.666666666,
+          "coverage": 1.0,
+          "failed_jobs": 4,
+          "fallbacks": 0,
+          "known_nusd": 1000000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 2,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 78,
+          "success_rate": 0.96,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 96
+        },
+        "single": {
+          "attempts": 101,
+          "cost_per_verified_nusd": 3163265.3061224488,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 1,
+          "known_nusd": 310000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 79,
+          "success_rate": 0.98,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 98
+        }
+      },
+      "cheapest": {
+        "all": {
+          "attempts": 204,
+          "cost_per_verified_nusd": 3316062.1761658033,
+          "coverage": 1.0,
+          "failed_jobs": 7,
+          "fallbacks": 4,
+          "known_nusd": 640000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 4,
+          "semantic_failures": 7,
+          "submitted": 200,
+          "success_p95_ms": 79,
+          "success_rate": 0.965,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 193
+        },
+        "multi": {
+          "attempts": 103,
+          "cost_per_verified_nusd": 3473684.210526316,
+          "coverage": 1.0,
+          "failed_jobs": 5,
+          "fallbacks": 3,
+          "known_nusd": 330000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 3,
+          "semantic_failures": 5,
+          "submitted": 100,
+          "success_p95_ms": 79,
+          "success_rate": 0.95,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 95
+        },
+        "single": {
+          "attempts": 101,
+          "cost_per_verified_nusd": 3163265.3061224488,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 1,
+          "known_nusd": 310000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 79,
+          "success_rate": 0.98,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 98
+        }
+      },
+      "fixed": {
+        "all": {
+          "attempts": 203,
+          "cost_per_verified_nusd": 10146464.646464646,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 3,
+          "known_nusd": 2009000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 3,
+          "semantic_failures": 2,
+          "submitted": 200,
+          "success_p95_ms": 78,
+          "success_rate": 0.99,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 198
+        },
+        "multi": {
+          "attempts": 102,
+          "cost_per_verified_nusd": 10265306.122448979,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 2,
+          "known_nusd": 1006000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 2,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 78,
+          "success_rate": 0.98,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 98
+        },
+        "single": {
+          "attempts": 101,
+          "cost_per_verified_nusd": 10030000.0,
+          "coverage": 1.0,
+          "failed_jobs": 0,
+          "fallbacks": 1,
+          "known_nusd": 1003000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 0,
+          "submitted": 100,
+          "success_p95_ms": 78,
+          "success_rate": 1.0,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 100
+        }
+      }
+    },
+    "validation": {
+      "adaptive": {
+        "all": {
+          "attempts": 101,
+          "cost_per_verified_nusd": 6734693.87755102,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 1,
+          "known_nusd": 660000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 2,
+          "submitted": 100,
+          "success_p95_ms": 79,
+          "success_rate": 0.98,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 98
+        },
+        "multi": {
+          "attempts": 50,
+          "cost_per_verified_nusd": 10000000.0,
+          "coverage": 1.0,
+          "failed_jobs": 0,
+          "fallbacks": 0,
+          "known_nusd": 500000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 0,
+          "semantic_failures": 0,
+          "submitted": 50,
+          "success_p95_ms": 79,
+          "success_rate": 1.0,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 50
+        },
+        "single": {
+          "attempts": 51,
+          "cost_per_verified_nusd": 3333333.3333333335,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 1,
+          "known_nusd": 160000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 2,
+          "submitted": 50,
+          "success_p95_ms": 78,
+          "success_rate": 0.96,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 48
+        }
+      },
+      "cheapest": {
+        "all": {
+          "attempts": 102,
+          "cost_per_verified_nusd": 3298969.0721649486,
+          "coverage": 1.0,
+          "failed_jobs": 3,
+          "fallbacks": 2,
+          "known_nusd": 320000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 2,
+          "semantic_failures": 3,
+          "submitted": 100,
+          "success_p95_ms": 78,
+          "success_rate": 0.97,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 97
+        },
+        "multi": {
+          "attempts": 51,
+          "cost_per_verified_nusd": 3265306.1224489794,
+          "coverage": 1.0,
+          "failed_jobs": 1,
+          "fallbacks": 1,
+          "known_nusd": 160000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 1,
+          "submitted": 50,
+          "success_p95_ms": 77,
+          "success_rate": 0.98,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 49
+        },
+        "single": {
+          "attempts": 51,
+          "cost_per_verified_nusd": 3333333.3333333335,
+          "coverage": 1.0,
+          "failed_jobs": 2,
+          "fallbacks": 1,
+          "known_nusd": 160000000,
+          "p95_ms": 78,
+          "rejections": 0,
+          "schema_failures": 1,
+          "semantic_failures": 2,
+          "submitted": 50,
+          "success_p95_ms": 78,
+          "success_rate": 0.96,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 48
+        }
+      },
+      "fixed": {
+        "all": {
+          "attempts": 100,
+          "cost_per_verified_nusd": 10000000.0,
+          "coverage": 1.0,
+          "failed_jobs": 0,
+          "fallbacks": 0,
+          "known_nusd": 1000000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 0,
+          "semantic_failures": 0,
+          "submitted": 100,
+          "success_p95_ms": 77,
+          "success_rate": 1.0,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 100
+        },
+        "multi": {
+          "attempts": 50,
+          "cost_per_verified_nusd": 10000000.0,
+          "coverage": 1.0,
+          "failed_jobs": 0,
+          "fallbacks": 0,
+          "known_nusd": 500000000,
+          "p95_ms": 79,
+          "rejections": 0,
+          "schema_failures": 0,
+          "semantic_failures": 0,
+          "submitted": 50,
+          "success_p95_ms": 79,
+          "success_rate": 1.0,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 50
+        },
+        "single": {
+          "attempts": 50,
+          "cost_per_verified_nusd": 10000000.0,
+          "coverage": 1.0,
+          "failed_jobs": 0,
+          "fallbacks": 0,
+          "known_nusd": 500000000,
+          "p95_ms": 77,
+          "rejections": 0,
+          "schema_failures": 0,
+          "semantic_failures": 0,
+          "submitted": 50,
+          "success_p95_ms": 77,
+          "success_rate": 1.0,
+          "unknown_charges": 0,
+          "unverified_deliveries": 0,
+          "verified": 50
+        }
+      }
+    }
+  },
+  "spent_nusd": 8539000000,
+  "synthetic_receipts": 1311
+}
