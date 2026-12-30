@@ -34,12 +34,23 @@ git ls-files --error-unmatch reports/release/demo.cast
 .venv/bin/python -m pytest -q tests/test_public_evidence.py::test_strict_refusal
 ```
 
+### Routing Lab
+
+Use Node.js 22 or later for the JavaScript tests. The lab itself runs directly from local files. The [browser checks](routing_lab/README.md#verification) also use the locked Playwright package and locally installed Chrome.
+
+```sh
+.venv/bin/python -m routing_lab.build --check
+node --test routing_lab/metrics.test.cjs
+.venv/bin/python -m routing_lab > "$out/routing-lab.html"
+.venv/bin/python scripts/check-assets.py --file "$out/routing-lab.html"
+```
+
 ### Quality
 
 ```sh
 uv run --frozen ruff format --check .
 uv run --frozen ruff check .
-uv run --frozen mypy src research/r05 research/r07
+uv run --frozen mypy src research/r05 research/r07 routing_lab tests/test_routing_lab.py
 MYPYPATH=src uv run --frozen mypy --strict scripts/check-junit.py scripts/check-links.py scripts/check-assets.py scripts/check-roster.py scripts/restore-evidence.py scripts/public-evidence.py docs/figures/render.py tests/test_restore_evidence.py tests/test_public_*.py full_only
 uv run --frozen mypy --strict --explicit-package-bases integrations/multica_live tests/test_r08_live.py
 ```
@@ -77,7 +88,7 @@ test -z "$(git status --porcelain --untracked-files=normal)"
 
 ## Test profiles
 
-The [roster](evidence/test-roster.json) retains all 387 P01 core identities and the separate 16 bridge identities. Of the core cases, 379 stay in place. Seven checkout cases and the R07 archive drift test moved with their assertions to [full_only](full_only/). They need the complete original input set. Collect them here and use the original full environment for execution. Ordinary discovery still starts in `tests/` under the unchanged root configuration. P02 adds 35 public cases, including drift, interrupted recovery and strict command refusals. The focused refusal above repeats one of these.
+The [roster](evidence/test-roster.json) retains all 387 P01 core identities and the separate 16 bridge identities. Of the core cases, 379 stay in place. Seven checkout cases and the R07 archive drift test moved with their assertions to [full_only](full_only/). They need the complete original input set. Collect them here and use the original full environment for execution. Ordinary discovery still starts in `tests/` under the unchanged root configuration. P02 adds 35 public cases, including drift, interrupted recovery and strict command refusals. The focused refusal above repeats one of these. Seven [lab cases](tests/test_routing_lab.py) extend public discovery to 421 tests. The eight Node tests run separately.
 
 The [comparator](scripts/check-roster.py) matches every collected ID and successful JUnit case to that reviewed baseline, including parameters. Only the five uuid4 values regenerated on import by the frozen R08 bad-observation test are normalized, with their field names and prefixes preserved. Never refresh the list solely to silence a mismatch. Review each addition or move. Keep all private run logs outside version control.
 

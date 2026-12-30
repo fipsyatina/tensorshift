@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Routing Lab · TensorShift</title>
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <div class="brand">
+        <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+          <path fill="#90dbff" d="M1 6h34l-5 7H17L5 30H0l12-17H1z"/>
+          <path fill="#5a89ff" d="M19 16h10L19 30H9z"/>
+        </svg>
+        TensorShift
+      </div>
+      <span class="division">Routing Lab</span>
+      <span class="source">R04 · Offline simulation</span>
+      <button id="export" disabled>
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/>
+        </svg>Export CSV
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Compare routing policies</h1>
+      <p>Find the lowest simulated cost for the quality and response time you need.</p>
+    </div>
+    <p id="error" role="alert">Routing Lab needs JavaScript and the bundled R04 data. Open the complete local copy.</p>
+    <div id="lab" class="layout" hidden>
+      <aside class="card">
+        <div class="heading"><h2>Scenario</h2><button id="reset" class="link">Reset</button></div>
+        <fieldset>
+          <legend>Traffic mix</legend>
+          <div class="presets">
+            <button data-mix="1,1,1">Equal mix</button>
+            <button data-mix="1,0,0">Steady</button>
+            <button data-mix="0,1,0">Burst</button>
+            <button data-mix="0,0,1">Overload</button>
+          </div>
+          <details id="mix">
+            <summary>Custom weights</summary>
+            <p>Each weight sets the relative share of incoming traffic before filtering.</p>
+            <div class="weights">
+              <label>Steady <input type="number" min="0" max="100" step="1" id="steady" required></label>
+              <label>Burst <input type="number" min="0" max="100" step="1" id="burst" required></label>
+              <label>Overload <input type="number" min="0" max="100" step="1" id="overload" required></label>
+            </div>
+            <button id="apply">Apply weights</button>
+            <p role="alert" id="invalid" hidden>Use whole numbers from 0 to 100 and at least one positive weight.</p>
+          </details>
+        </fieldset>
+        <label for="cohort">Request group</label>
+        <select id="cohort">
+          <option value="all">All requests</option>
+          <option value="single">Single-item orders</option>
+          <option value="multi">Multi-item orders</option>
+          <option value="private">Private requests</option>
+        </select>
+        <div class="targets">
+          <h2>Service targets</h2>
+          <label for="quality">Min. timely &amp; correct <output id="q-label" for="quality"></output></label>
+          <input type="range" min="0" max="100" step="0.1" id="quality" value="94">
+          <label for="latency">Max. p95 latency <output id="l-label" for="latency"></output></label>
+          <input type="range" min="0" max="10000" step="50" id="latency" value="5000">
+          <p>p95 is the time by which 95% of requests ended, including denials at 0 ms.</p>
+        </div>
+      </aside>
+
+      <section class="card results" aria-labelledby="winner">
+        <div class="summary" aria-live="polite" aria-atomic="true">
+          <div>
+            <div class="eyebrow" id="summary-label">Lowest cost within targets</div>
+            <h2 id="winner"></h2>
+            <p id="matches"></p>
+          </div>
+          <div class="price">
+            <strong id="price"></strong>
+            <span>per 1,000 timely, correct answers</span>
+          </div>
+        </div>
+        <div class="context"><span id="scope"></span><span>Simulated USD</span></div>
+        <table aria-label="Policies by cost per 1,000 timely and verified answers">
+          <thead>
+            <tr><th>Policy</th><th>Timely &amp; correct</th><th>p95</th><th>Denied</th><th>Cost / 1k</th><th>Targets</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="hint">Select a policy to inspect its routes. Cost includes paid failures. A dash in the table means no timely, correct answers.</p>
+      </section>
+      <section id="detail" class="card breakdown" aria-labelledby="detail-title" tabindex="-1">
+        <div class="heading"><h2 id="detail-title" aria-live="polite">Route breakdown</h2><span id="sample"></span></div>
+        <p id="description"></p>
+        <div class="detail-body">
+          <div class="distribution">
+            <div id="bar" aria-hidden="true"></div>
+            <ul id="legend"></ul>
+          </div>
+          <div class="spend">
+            <strong id="spend"></strong>
+            <span>per 1,000 submitted requests</span>
+          </div>
+        </div>
+        <p id="delta"></p>
+        <button id="back" class="link">Back to selected policy ↑</button>
+      </section>
+    </div>
+    <details class="notes">
+      <summary>Data and calculation method</summary>
+      <p>TensorShift R04 simulated eight policies on the same 36 traces, with 12 traces per profile and 47,242 submissions per policy. Private requests could only run on the host. A timely answer passed independent verification within 10 seconds. Each attempt cost $0.001 on the Mac, $0.002 on the GPU or $0.004 via the API.</p>
+      <p>Weights change the contribution of recorded profiles. They do not generate new queues. Each profile is normalized by its total submissions before selecting a group. Rates and cost ratios use weighted totals. Latency uses the nearest rank across the weighted millisecond counts. Sample sizes are unweighted counts from profiles with positive weights.</p>
+      <p>Target checks use unrounded values. Equal lowest costs share first place. These descriptive comparisons do not repeat the study’s statistical tests or authorize deployment. R04 failed its cost gate. The gateway still uses fixed mock-b with local-only privacy.</p>
+      <p>Source in the repository · <code>reports/predictive-v2/runs.json.gz</code><br>SHA-256 · <code id="digest"></code></p>
+    </details>
+  </main>
+  <script src="data.js"></script>
+  <script src="metrics.js"></script>
+  <script src="view.js"></script>
+</body>
+</html>

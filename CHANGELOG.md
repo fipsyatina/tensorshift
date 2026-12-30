@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+* Compare eight simulated routing policies in the [offline lab](routing_lab/README.md). Set quality and latency targets, change the workload mix, inspect route shares and export a CSV. The lab uses the archived R04 results and leaves the gateway and wheel unchanged.
+
 ## 1.0.0rc1 · 2026-12-28 · local candidate
 
 * Run ten temporary synthetic examples or a protected, persistent text service in one trusted workspace.

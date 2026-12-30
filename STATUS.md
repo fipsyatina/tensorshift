@@ -1,5 +1,19 @@
 # TensorShift engineering status
 
+## Offline Routing Lab · 2026-12-30
+
+Working tree `feature/routing-lab` based on `394f091`. This follow-up to TS-052, TS-055 and TS-080 adds [offline comparisons](routing_lab/README.md) to the source checkout. The R04 protocol and results, gateway package, lock, profiles and installed wheel are unchanged. This is a descriptive reweighting of the existing 36 traces. There is no new experiment, live call, policy promotion or savings claim.
+
+The [documented example](README.md#try-the-routing-lab) changes the lowest qualifying price from $1.14123 to $1.14622 per thousand timely verified answers when the quality threshold rises from 94.0% to 94.7%. The API-only private cohort has zero successes, so its price is undefined. Exact-threshold tests exposed binary rounding at 57% and 94.7%. Converting the slider via integer tenths fixes both. A separate display case now shows <95.00% for steady multi-item results that round up to the threshold. The original asset roster rejected the added page as expected. The scanner now checks its digest separately and keeps the original seal intact.
+
+On macOS with uv 0.14.0, Python 3.13.18, PostgreSQL 16.16 and Node 24, the [contributor commands](CONTRIBUTING.md#local-checks) passed 421 core and 16 bridge cases with no skips. Eight full-only cases were collected without execution. The walkthrough confirmed 20,000,000 simulated nUSD and zero held after restart. The 478 available evidence paths, strict refusal, diagrams, isolated wheel, Ruff and mypy checks passed. Running mypy on the lab alone missed local type information. Including `src` as documented passed, including a clean-cache run.
+
+- `.venv/bin/python -m routing_lab.build --check` reconciled 96 latency histograms with the [archive](reports/predictive-v2/report.md).
+- `node --test routing_lab/metrics.test.cjs` passed eight tests, including 128 archived comparisons and a separately sorted 70/30 mixture.
+- `.venv/bin/python -m routing_lab.smoke` passed in offline Chrome for local and portable HTML at 1440 × 900 and 390 × 844. It checks keyboard input, mobile fit, empty matches, saved settings and CSV. The initial test read rendered text from a closed disclosure. Reading the digest from the DOM fixed the check.
+
+Hosted CI and other browser engines remain unverified. Next check the portable file in Safari. The [full P01 and R07 limits](evidence/README.md) still apply.
+
 ## Source snapshot for local review · 2026-12-28
 
 The current tree derives from P02 (TS-111–120), Git tree `70326042b15565fc2d2052e43b043e14d29a4604`. Only the source overview, contribution, disclosure, provenance, publication and status documents changed. Version `1.0.0rc1` still uses `fixed mock-b`, `local_only` and `127.0.0.1:8787`. The research did not establish a cost advantage for promotion.

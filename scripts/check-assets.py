@@ -21,6 +21,10 @@ ROOT = Path(__file__).resolve().parents[1]
 OMISSIONS = "fa02e7de6a75c45dcd04ed6f872760920e7b2108f150833629e10a224f42ffe4"
 # SHA-256 of sorted "<sha256>  <path>\n" records for 30 containers and 8 visual assets.
 REVIEWED = "d540a1b9198a8eb974008f6dc071eb434bd1793ffb76172e254834be53fe81c3"
+# New source pages have independent pins. Keep the 38 original assets sealed.
+ADDITIONS = {
+    "routing_lab/index.html": "ae6a354c20f367a8de10090e4edb735f6930482d39b8bb725286a4decb0abe12"
+}
 MAX_MEMBER = 220 * 1024**2  # The largest frozen JSONL expands to 188,891,192 bytes.
 CACHES = {".ruff_cache", ".mypy_cache", ".pytest_cache", "__pycache__", ".venv"}
 TRANSIENT = {"runs", "dist", ".git"}
@@ -220,12 +224,17 @@ class Scan:
                     or data[257:262] == b"ustar"
                 ):
                     reviewed[name] = digest
+        self.counts["reviewed_assets"] = len(reviewed)
+        for name, expected in ADDITIONS.items():
+            require(
+                reviewed.pop(name, None) == expected,
+                f"Missing or changed asset: {name}",
+            )
         records = "".join(f"{h}  {n}\n" for n, h in sorted(reviewed.items()))
         require(
             sha256(records.encode()).hexdigest() == REVIEWED,
             "Reviewed asset roster changed",
         )
-        self.counts["reviewed_assets"] = len(reviewed)
 
 
 def main() -> None:

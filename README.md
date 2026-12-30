@@ -2,6 +2,21 @@
 
 TensorShift routes LLM requests under privacy, deadline and budget constraints, then checks whether the extra spend bought more correct answers on time.
 
+## Try the routing lab
+
+Open [routing_lab/index.html](routing_lab/index.html) **from a local checkout** in your browser. The lab works offline without a server or installation. It compares eight routing policies on the same 47,242 simulated requests per policy from [R04](reports/predictive-v2/report.md).
+
+Keep **Equal mix**, **All requests** and a **5,000 ms** p95 limit. Focus the quality slider and press the right arrow seven times. The cheapest qualifying policy changes as the target rises.
+
+| Minimum timely and correct | Lowest-cost qualifying policy | Simulated USD per 1,000 timely, correct answers | All-request p95 |
+|---|---|---:|---:|
+| 94.0% | Reactive | $1.14123 | 4,849 ms |
+| 94.7% | Predictive v2 | $1.14622 | 4,770 ms |
+| 95.0% | Predictive v1 | $1.31912 | 3,709 ms |
+| 97.0% | None | — | — |
+
+Select a policy for its Mac, GPU, API and denial shares. Switch to **Private requests** to see why API only has zero spend and no price per success. Export all eight rows as CSV or [pack the lab into one HTML file](routing_lab/README.md#portable-copy). Changing the mix reweights archived runs. No new requests are sent.
+
 **Why keep the predictor offline?** In a [historical simulation](docs/evidence-index.md#r07-observer-study), checking the five-minute forecast every 5 seconds instead of 15 cut mean capped surprise detection delay by **4 seconds**. The faster observer still raised **9.54 unmatched alarm clusters per hour** against a limit of 4. The service stays on `fixed mock-b` with `local_only` privacy.
 
 ## Quick start

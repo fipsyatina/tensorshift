@@ -451,6 +451,13 @@
     "tests/test_public_evidence.py::test_public_resume",
     "tests/test_public_evidence.py::test_roster_rejects_drift",
     "tests/test_public_evidence.py::test_strict_refusal",
-    "tests/test_public_evidence.py::test_wrong_case_or_hidden_extra"
+    "tests/test_public_evidence.py::test_wrong_case_or_hidden_extra",
+    "tests/test_routing_lab.py::test_lab_matches_archive",
+    "tests/test_routing_lab.py::test_lab_rejects_source_drift",
+    "tests/test_routing_lab.py::test_lab_rejects_incomplete_evidence",
+    "tests/test_routing_lab.py::test_lab_rejects_unpaired_trace",
+    "tests/test_routing_lab.py::test_lab_rejects_report_drift",
+    "tests/test_routing_lab.py::test_lab_check_detects_stale_output",
+    "tests/test_routing_lab.py::test_portable_lab_contains_only_bundled_scripts"
   ]
 }
